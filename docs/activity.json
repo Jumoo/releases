@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T00:37:14.057Z",
+  "generatedAt": "2026-11-30T12:20:21.754Z",
   "packages": [
     {
       "package": "uSync",
@@ -124,12 +124,12 @@
       "category": "",
       "repo": "Jumoo/Jumoo.TranslationManager",
       "defaultBranch": "v17/main",
-      "lastReleaseTag": "v19.0.0-rc1",
-      "lastReleaseDate": "2026-11-12T14:16:16Z",
-      "lastReleaseUrl": "https://github.com/Jumoo/Jumoo.TranslationManager/releases/tag/v19.0.0-rc1",
-      "releaseBranch": "v19/main",
-      "commitsSince": 94,
-      "lastCommitDate": "2026-11-23T17:06:29Z"
+      "lastReleaseTag": "v18.6.0",
+      "lastReleaseDate": "2026-11-30T10:53:30Z",
+      "lastReleaseUrl": "https://github.com/Jumoo/Jumoo.TranslationManager/releases/tag/v18.6.0",
+      "releaseBranch": "v18/main",
+      "commitsSince": 0,
+      "lastCommitDate": "2026-11-30T10:53:30Z"
     },
     {
       "package": "Jumoo.TranslationManager.AI",

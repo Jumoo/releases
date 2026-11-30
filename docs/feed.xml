@@ -5,6 +5,84 @@
     <link>https://releases.jumoo.co.uk/</link>
     <description>Latest NuGet package releases from Jumoo</description>
     <item>
+      <title>Translation Manager 18.6.0</title>
+      <link>https://github.com/Jumoo/Jumoo.TranslationManager/releases/tag/v18.6.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager/releases/tag/v18.6.0</guid>
+      <pubDate>Mon, 30 Nov 2026 10:53:30 GMT</pubDate>
+      <description><![CDATA[- Add: the translation coverage report works for Library element sets. It lists the elements under the set's folder and links each one to the element editor. Publishing an element now records its version per culture, the same way publishing a document does, so an element translated before a later change shows as out of date
+- Add: a Content Status tab in the Translation section (`/dashboard/content-status`). For a set and language it lists every page as missing, out of date (with how many versions behind), in a job or up to date, with a tile per state that filters the list. Pages can be picked across pages and filters and sent to translation together, or sent one at a time from their row. Rows in a job have a View job button, and rows with changes in the pending queue have a button to view them. The report is built once and cached for five minutes; Refresh rebuilds it. The API is `GET sets/Coverage` (Jumoo/Jumoo.TranslationManager#181)
+- Add: per-set auto translate. Turn it on in a set's settings and pages queued on save or publish are sent to the set's default connector in the background. A page already in flight for the same language and set isn't sent again. Auto translate is skipped when the separate `Jumoo.TranslationManager.AutoTranslate` package is installed, so content isn't sent twice
+- Add: Translation Manager's core settings and notification settings can be edited and saved in the backoffice. They're stored in the database, and anything set in appsettings still wins and shows as "Set in appsettings.json". Saving reaches every server on a load-balanced site without a restart. "Translate on save" is renamed "Queue changes", which is what it does, and settings that nothing read (check interval, include empty, batch size) are gone from the page (Jumoo/Jumoo.TranslationManager#188)
+- Add: the starter set created on install has Quick translate on. The first working machine connector you save becomes its default connector, so Quick translate shows on content without editing the set (Jumoo/Jumoo.TranslationManager#179)
+- Add: the Translation view flags languages that have changes waiting in the pending queue
+- Add: the Connectors tree in Settings groups connectors under AI, Machine translation, File based and Translation services. A group only shows when two or more connectors are in it; a lone connector stays at the top level. A connector picks its group with `meta.group` on its `jumoo-tm-connector` manifest, and connectors released before that are grouped by alias. Packages can add their own group with a `jumoo-tm-connector-group` manifest (Jumoo/Jumoo.TranslationManager#242)
+- Fix: the sets list showed no main or target site names on each set's card, and for an unlicensed site the set lists returned every target site instead of only the first. The sites are ordered, trimmed and named on the sets that are returned again
+- Fix: reloading or linking straight to a set or connector settings page left the Translation Manager settings tree collapsed with nothing selected. The tree now opens down to that page and highlights it (Jumoo/Jumoo.TranslationManager#242)
+- Add: block values in the item view show as blocks, headed by the block's name and position and each block property, instead of a run of values with raw paths (Jumoo/Jumoo.TranslationManager#190)
+- Change: a pass over every Translation Manager screen - settings, sets, connectors, glossary, translation memory, the Translation section dashboard, jobs, items, the content app, bulk translation and the create, in-place and approve dialogs. Labels are localised and sentence case, statuses are coloured tags with icons, lists share empty states, paging and row actions, on/off settings are toggles, and the connector list is grouped compact rows (Jumoo/Jumoo.TranslationManager#192)
+- Fix: whether a translation is out of date is now worked out from a log of the source's publishes, not from Umbraco version ids. Publishing a page no longer makes it look newer than its translation straight away, invariant pages are tracked, and Translation Manager's own saves and publishes during approval (including the link updater and property copier, and saves inside an ambient scope) no longer count as changes to the source or get queued as editor changes
+- Fix: archiving a job that was never approved no longer makes its pages show as translated
+- Fix: the Quick translate button on the Translation view only shows when the page's set has Quick translate on and a default connector. Before, it always showed and failed otherwise
+- Fix: connectors that don't set an icon on the server (DeepL, the AI connectors) showed a plug in their settings header. They now show their own icon
+- Fix: sending pages from bulk translation could pull in child pages nobody picked. Only the picked pages are sent
+- Fix: approving a job for a page that had no version in the target language yet failed with "FailedPublishNothingToPublish" when the job came from the pending queue (or auto translate). The page's name now goes into the job with it, and falls back to the source name on approval (Jumoo/Jumoo.TranslationManager#248)
+- Fix: approving in the background reported every page as "Approved and published", even when one failed. The approval now runs in the background and reports what was approved and what failed, and failures are written to the log. With background approval turned on in the settings, the approve dialog's "Approve in background" toggle decides how each approval runs (Jumoo/Jumoo.TranslationManager#249)
+- Fix: Quick translate said the page was translated and published when the connector hadn't returned the translation yet (for example Passthrough). It now says the job was sent and is waiting, or is being approved (Jumoo/Jumoo.TranslationManager#250)
+- Fix: pages translated before upgrading showed as one version out of date (Jumoo/Jumoo.TranslationManager#251)
+- Fix: properties outside a group showed under "unknown" in the job list and item view, and the node name under "nodeProps". They show as Content and Properties. Bulk translation shows how many child pages "Include children" adds before you turn it on, and boxes with no heading no longer draw an empty header bar (Jumoo/Jumoo.TranslationManager#255)
+- Perf: the Translation view loads its status data once per page instead of once per language
+- Add: when Umbraco.AI is set up on the site and the Umbraco.AI connector (`Jumoo.TranslationManager.UmbracoAi`) isn't installed, the Connectors page has a banner across the top, and the bottom of the AI connector's settings page has a small "Using Umbraco.AI?" button. Both open a dialog about the connector, with a link to the setup guide. The `HideProviderBoxes` setting, which hides the connector adverts on the Connectors page, hides these too. Translation Manager checks for Umbraco.AI by type name and has no reference to it (Jumoo/Jumoo.TranslationManager#178)
+- Docs: the README and NuGet description name the Umbraco.AI connector, for sites that want to translate through their Umbraco.AI setup. The bundled AI connector is still the one most sites should use (Jumoo/Jumoo.TranslationManager#178)
+- Fix: saving a connector's settings deleted any stored setting the connector didn't show on its settings page. For example, DeepL's Map Glossaries setting was lost, and a disabled connector was turned back on the next time its settings were saved. Saving now updates only the settings that were sent and keeps the rest. A disabled connector also shows as disabled on its settings page (Jumoo/Jumoo.TranslationManager#221)
+- Build: the bundled DeepL connector is now 18.2.2, which shows all of its saved settings on the settings page, including Map Glossaries (Jumoo/Jumoo.TranslationManager.Issues#110)
+- Build: the bundled Google connector is now 18.0.2. Its Map Glossaries setting now shows on its settings page, and saving another setting no longer turns it off (Jumoo/Google.Connector#21)
+- Build: the bundled Xliff connector minimum is now 18.0.3
+- Build: Jumoo.Processing 18.4.2 (and `@jumoo/processing` 18.4.2), which puts much less load on the database during long runs. It adds columns to `Jumoo_Pipelines` when the site starts
+- Build: Jumoo.Json 18.0.4
+- Build: the bundled AI connector minimum is now 18.5.0
+- Build: dependency updates (vite, Microsoft.NET.Test.Sdk)
+
+]]></description>
+    </item>
+    <item>
+      <title>Translation Manager 17.12.0</title>
+      <link>https://github.com/Jumoo/Jumoo.TranslationManager/releases/tag/v17.12.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager/releases/tag/v17.12.0</guid>
+      <pubDate>Mon, 30 Nov 2026 10:53:29 GMT</pubDate>
+      <description><![CDATA[- Add: a Content Status tab in the Translation section (`/dashboard/content-status`). For a set and language it lists every page as missing, out of date (with how many versions behind), in a job or up to date, with a tile per state that filters the list. Pages can be picked across pages and filters and sent to translation together, or sent one at a time from their row. Rows in a job have a View job button, and rows with changes in the pending queue have a button to view them. The report is built once and cached for five minutes; Refresh rebuilds it. The API is `GET sets/Coverage` (Jumoo/Jumoo.TranslationManager#181)
+- Add: per-set auto translate. Turn it on in a set's settings and pages queued on save or publish are sent to the set's default connector in the background. A page already in flight for the same language and set isn't sent again. Auto translate is skipped when the separate `Jumoo.TranslationManager.AutoTranslate` package is installed, so content isn't sent twice
+- Add: Translation Manager's core settings and notification settings can be edited and saved in the backoffice. They're stored in the database, and anything set in appsettings still wins and shows as "Set in appsettings.json". Saving reaches every server on a load-balanced site without a restart. "Translate on save" is renamed "Queue changes", which is what it does, and settings that nothing read (check interval, include empty, batch size) are gone from the page (Jumoo/Jumoo.TranslationManager#188)
+- Add: the starter set created on install has Quick translate on. The first working machine connector you save becomes its default connector, so Quick translate shows on content without editing the set (Jumoo/Jumoo.TranslationManager#179)
+- Add: the Translation view flags languages that have changes waiting in the pending queue
+- Add: the Connectors tree in Settings groups connectors under AI, Machine translation, File based and Translation services. A group only shows when two or more connectors are in it; a lone connector stays at the top level. A connector picks its group with `meta.group` on its `jumoo-tm-connector` manifest, and connectors released before that are grouped by alias. Packages can add their own group with a `jumoo-tm-connector-group` manifest (Jumoo/Jumoo.TranslationManager#242)
+- Fix: the sets list showed no main or target site names on each set's card, and for an unlicensed site the set lists returned every target site instead of only the first. The sites are ordered, trimmed and named on the sets that are returned again
+- Fix: reloading or linking straight to a set or connector settings page left the Translation Manager settings tree collapsed with nothing selected. The tree now opens down to that page and highlights it (Jumoo/Jumoo.TranslationManager#242)
+- Add: block values in the item view show as blocks, headed by the block's name and position and each block property, instead of a run of values with raw paths (Jumoo/Jumoo.TranslationManager#190)
+- Change: a pass over every Translation Manager screen - settings, sets, connectors, glossary, translation memory, the Translation section dashboard, jobs, items, the content app, bulk translation and the create, in-place and approve dialogs. Labels are localised and sentence case, statuses are coloured tags with icons, lists share empty states, paging and row actions, on/off settings are toggles, and the connector list is grouped compact rows (Jumoo/Jumoo.TranslationManager#192)
+- Fix: whether a translation is out of date is now worked out from a log of the source's publishes, not from Umbraco version ids. Publishing a page no longer makes it look newer than its translation straight away, invariant pages are tracked, and Translation Manager's own saves and publishes during approval (including the link updater and property copier, and saves inside an ambient scope) no longer count as changes to the source or get queued as editor changes
+- Fix: archiving a job that was never approved no longer makes its pages show as translated
+- Fix: the Quick translate button on the Translation view only shows when the page's set has Quick translate on and a default connector. Before, it always showed and failed otherwise
+- Fix: connectors that don't set an icon on the server (DeepL, the AI connectors) showed a plug in their settings header. They now show their own icon
+- Fix: sending pages from bulk translation could pull in child pages nobody picked. Only the picked pages are sent
+- Fix: approving a job for a page that had no version in the target language yet failed with "FailedPublishNothingToPublish" when the job came from the pending queue (or auto translate). The page's name now goes into the job with it, and falls back to the source name on approval (Jumoo/Jumoo.TranslationManager#248)
+- Fix: approving in the background reported every page as "Approved and published", even when one failed. The approval now runs in the background and reports what was approved and what failed, and failures are written to the log. With background approval turned on in the settings, the approve dialog's "Approve in background" toggle decides how each approval runs (Jumoo/Jumoo.TranslationManager#249)
+- Fix: Quick translate said the page was translated and published when the connector hadn't returned the translation yet (for example Passthrough). It now says the job was sent and is waiting, or is being approved (Jumoo/Jumoo.TranslationManager#250)
+- Fix: pages translated before upgrading showed as one version out of date (Jumoo/Jumoo.TranslationManager#251)
+- Fix: properties outside a group showed under "unknown" in the job list and item view, and the node name under "nodeProps". They show as Content and Properties. Bulk translation shows how many child pages "Include children" adds before you turn it on, and boxes with no heading no longer draw an empty header bar (Jumoo/Jumoo.TranslationManager#255)
+- Perf: the Translation view loads its status data once per page instead of once per language
+- Add: when Umbraco.AI is set up on the site and the Umbraco.AI connector (`Jumoo.TranslationManager.UmbracoAi`) isn't installed, the Connectors page has a banner across the top, and the bottom of the AI connector's settings page has a small "Using Umbraco.AI?" button. Both open a dialog about the connector, with a link to the setup guide. The `HideProviderBoxes` setting, which hides the connector adverts on the Connectors page, hides these too. Translation Manager checks for Umbraco.AI by type name and has no reference to it (Jumoo/Jumoo.TranslationManager#178)
+- Docs: the README and NuGet description name the Umbraco.AI connector, for sites that want to translate through their Umbraco.AI setup. The bundled AI connector is still the one most sites should use (Jumoo/Jumoo.TranslationManager#178)
+- Fix: saving a connector's settings deleted any stored setting the connector didn't show on its settings page. For example, DeepL's Map Glossaries setting was lost, and a disabled connector was turned back on the next time its settings were saved. Saving now updates only the settings that were sent and keeps the rest. A disabled connector also shows as disabled on its settings page (Jumoo/Jumoo.TranslationManager#221)
+- Build: the bundled DeepL connector is now 17.4.2, which shows all of its saved settings on the settings page, including Map Glossaries (Jumoo/Jumoo.TranslationManager.Issues#110)
+- Build: the bundled Google connector is now 17.1.2. Its Map Glossaries setting now shows on its settings page, and saving another setting no longer turns it off (Jumoo/Google.Connector#21)
+- Build: the bundled AI connector minimum is now 17.8.0
+- Build: Jumoo.Processing 17.6.2 (and `@jumoo/processing` 17.6.2), which puts much less load on the database during long runs. It adds columns to `Jumoo_Pipelines` when the site starts
+- Build: Jumoo.Json 17.0.3
+- Build: dependency updates (vite, Microsoft.NET.Test.Sdk)
+
+]]></description>
+    </item>
+    <item>
       <title>uSync CLI 17.3.0</title>
       <link>https://github.com/Jumoo/uSync.CommandLine/releases/tag/v17.3.0</link>
       <guid isPermaLink="true">https://github.com/Jumoo/uSync.CommandLine/releases/tag/v17.3.0</guid>
@@ -974,49 +1052,6 @@ The `@jumoo/usync` npm package is published under the `next-19` tag.
   found" rather than being re-created from the previous step.
 
 ]]></description>
-    </item>
-    <item>
-      <title>Jumoo.Processing 17.6.0</title>
-      <link>https://github.com/Jumoo/Jumoo.Processing/releases/tag/release/v17.6.0</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.Processing/releases/tag/release/v17.6.0</guid>
-      <pubDate>Tue, 10 Nov 2026 20:03:27 GMT</pubDate>
-      <description><![CDATA[### Changed
-
-- Long runs with large results put much less load on the database. A pipeline's results are now
-  stored compressed in their own column, and are only written again when a step changes them. The
-  save after each step no longer reads the whole stored pipeline back first. On large uSync
-  publisher pushes this cut the rows written by about 90%, which makes write lock timeouts and
-  running out of memory much less likely.
-- The backoffice no longer downloads a pipeline's results after every step while it is running.
-  It gets them when the run stops, finishes, fails or waits for you.
-- Closing a run's dialog clears it with a single delete instead of reading the whole run first.
-- Background runs no longer write a full copy of the pipeline into the queue after every step.
-
-### Upgrading
-
-- A database migration adds the new columns to `Jumoo_Pipelines` when the site starts. Runs that
-  are in progress during the upgrade carry on, including any cancel already asked for. Finished
-  runs are left as they are and still read back with their results.
-- `ProcessPipeline` takes a new optional `omitRunningResults` query parameter. Callers that don't
-  send it get the whole pipeline, as before.
-- If a background run's pipeline is deleted between steps, the run now stops with "Pipeline not
-  found" rather than being re-created from the previous step.
-
-]]></description>
-    </item>
-    <item>
-      <title>uSync Commerce 17.1.2</title>
-      <link>https://github.com/Jumoo/uSync.Umbraco.Commerce/releases/tag/v17.1.2</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/uSync.Umbraco.Commerce/releases/tag/v17.1.2</guid>
-      <pubDate>Tue, 10 Nov 2026 15:53:15 GMT</pubDate>
-      <description><![CDATA[## What's Changed
-* Sync shipping method prices, and keep save events when the site calls AddUmbracoCommerce by @henryjump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/25
-* Recreate Commerce items that were deleted, when their file is imported by @henryjump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/26
-* Add changelog entries for #25 by @henryjump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/28
-* Changelog for 17.1.2 by @henryjump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/29
-
-
-**Full Changelog**: https://github.com/Jumoo/uSync.Umbraco.Commerce/compare/v17.1.1...v17.1.2]]></description>
     </item>
   </channel>
 </rss>
