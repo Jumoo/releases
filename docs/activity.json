@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T12:18:10.897Z",
+  "generatedAt": "2026-11-30T00:37:14.057Z",
   "packages": [
     {
       "package": "uSync",
@@ -375,8 +375,8 @@
       "lastReleaseDate": "2026-11-23T12:18:38Z",
       "lastReleaseUrl": "https://github.com/Jumoo/Jumoo.Processing/releases/tag/release/v18.4.2",
       "releaseBranch": "v18/main",
-      "commitsSince": 0,
-      "lastCommitDate": "2026-11-23T12:18:38Z"
+      "commitsSince": 8,
+      "lastCommitDate": "2026-11-29T22:38:36Z"
     },
     {
       "package": "Jumoo.Json",
@@ -388,8 +388,8 @@
       "lastReleaseDate": "2026-11-22T12:11:13Z",
       "lastReleaseUrl": "https://github.com/Jumoo/Jumoo.Json/releases/tag/v19.0.0-rc2",
       "releaseBranch": "v19/main",
-      "commitsSince": 0,
-      "lastCommitDate": "2026-11-22T12:11:13Z"
+      "commitsSince": 4,
+      "lastCommitDate": "2026-11-29T22:39:50Z"
     }
   ]
 }
