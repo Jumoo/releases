@@ -5,6 +5,229 @@
     <link>https://releases.jumoo.co.uk/</link>
     <description>Latest NuGet package releases from Jumoo</description>
     <item>
+      <title>uSync Commerce 18.1.0</title>
+      <link>https://github.com/Jumoo/uSync.Umbraco.Commerce/releases/tag/v18.1.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/uSync.Umbraco.Commerce/releases/tag/v18.1.0</guid>
+      <pubDate>Tue, 01 Dec 2026 12:11:04 GMT</pubDate>
+      <description><![CDATA[## What's Changed
+* Changelog for 17.1.2 by @henryjump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/29
+* Merge v17/main into v18/main (2026-11-16) by @henryjump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/32
+* Add uSync.Umbraco.Commerce.Complete push/pull package by @henryjump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/34
+* Fix gaps in Commerce export on save and template sort order import by @henryjump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/35
+* Build on demand, scan CodeQL weekly, update Dependabot monthly by @KevinJump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/36
+* Merge v17/main into v18/main (CI on demand) by @KevinJump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/37
+* Fix the Complete package's NuGet lock file on v18 by @KevinJump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/39
+* Install the pinned SDK before GitVersion by @KevinJump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/41
+* Merge v17 into v18 and point the Complete client at v18 by @KevinJump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/42
+* Changelog for 18.1.0 by @KevinJump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/44
+
+
+**Full Changelog**: https://github.com/Jumoo/uSync.Umbraco.Commerce/compare/v18.0.2...v18.1.0]]></description>
+    </item>
+    <item>
+      <title>LanguageWire Connector 18.0.4</title>
+      <link>https://github.com/Jumoo/LanguageWire.Connector/releases/tag/v18.0.4</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/LanguageWire.Connector/releases/tag/v18.0.4</guid>
+      <pubDate>Tue, 01 Dec 2026 12:09:55 GMT</pubDate>
+      <description><![CDATA[### Fixed
+
+- The connector's options now return the whitespace and inline-code settings under the keys
+  they are read from (`prependWhitespace`, `appendWhitespace`, `inlineCodes`), so saving the
+  settings keeps them and the Inline Codes field shows the saved value. Settings saved under
+  the old `prependSpaceBeforeTag` / `appendSpaceAfterTag` keys are still read (also in 17.1.5).
+
+### Changed
+
+- `vite` is updated to 8.3.8 and `vite-plugin-checker` to 1.0 (build only).
+
+]]></description>
+    </item>
+    <item>
+      <title>uSync Commerce 17.2.0</title>
+      <link>https://github.com/Jumoo/uSync.Umbraco.Commerce/releases/tag/v17.2.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/uSync.Umbraco.Commerce/releases/tag/v17.2.0</guid>
+      <pubDate>Tue, 01 Dec 2026 12:09:23 GMT</pubDate>
+      <description><![CDATA[## What's Changed
+* Add uSync.Umbraco.Commerce.Complete push/pull package by @henryjump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/34
+* Fix gaps in Commerce export on save and template sort order import by @henryjump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/35
+* Build on demand, scan CodeQL weekly, update Dependabot monthly by @KevinJump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/36
+* Install the pinned SDK before GitVersion by @KevinJump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/41
+* Changelog for 17.2.0 by @KevinJump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/43
+
+
+**Full Changelog**: https://github.com/Jumoo/uSync.Umbraco.Commerce/compare/v17.1.2...v17.2.0]]></description>
+    </item>
+    <item>
+      <title>GlobalLink Connector 18.0.3</title>
+      <link>https://github.com/Jumoo/Jumoo.TranslationManager.GlobalLink/releases/tag/v18.0.3</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.GlobalLink/releases/tag/v18.0.3</guid>
+      <pubDate>Tue, 01 Dec 2026 12:06:19 GMT</pubDate>
+      <description><![CDATA[### Fixed
+
+- The Copy source, Split HTML, Remove blanks and Inline codes settings are now returned with
+  the connector's options, so the settings screen shows the saved values instead of the
+  defaults. The XLIFF format option is returned as `xliffFormat`, the key the screen reads.
+
+
+**Full Changelog**: https://github.com/Jumoo/Jumoo.TranslationManager.GlobalLink/compare/v18.0.2...v18.0.3
+]]></description>
+    </item>
+    <item>
+      <title>CSV Connector 18.0.3</title>
+      <link>https://github.com/Jumoo/Jumoo.TranslationManager.CSV/releases/tag/v18.0.3</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.CSV/releases/tag/v18.0.3</guid>
+      <pubDate>Tue, 01 Dec 2026 12:05:18 GMT</pubDate>
+      <description><![CDATA[### Fixed
+
+- The date format set on the settings screen is now used in file names. The connector read
+  `dateTemplate` while the screen saves `fileDate`; it now reads `fileDate`, and still reads
+  `dateTemplate` for config set under the old key.
+- Uploaded files are saved under the configured folder. The upload path read its folder setting
+  from the wrong connector alias.
+- The default Include header line option reads `includeHeaderLine`, the key the screen and the
+  connector use.
+
+### Changed
+
+- The package no longer ships the backoffice client's build files (`package.json` and friends)
+  as content.
+- Dependency updates for the backoffice client (the npm-dependencies group).
+
+]]></description>
+    </item>
+    <item>
+      <title>GlobalLink Connector 17.1.4</title>
+      <link>https://github.com/Jumoo/Jumoo.TranslationManager.GlobalLink/releases/tag/v17.1.4</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.GlobalLink/releases/tag/v17.1.4</guid>
+      <pubDate>Tue, 01 Dec 2026 12:04:53 GMT</pubDate>
+      <description><![CDATA[### Fixed
+
+- The Copy source, Split HTML, Remove blanks and Inline codes settings are now returned with
+  the connector's options, so the settings screen shows the saved values instead of the
+  defaults. The XLIFF format option is returned as `xliffFormat`, the key the screen reads.
+
+
+**Full Changelog**: https://github.com/Jumoo/Jumoo.TranslationManager.GlobalLink/compare/v17.1.3...v17.1.4
+]]></description>
+    </item>
+    <item>
+      <title>uSync Complete 17.8.0</title>
+      <link>https://github.com/Jumoo/uSync.Complete/releases/tag/release/v17.8.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/uSync.Complete/releases/tag/release/v17.8.0</guid>
+      <pubDate>Tue, 01 Dec 2026 11:17:49 GMT</pubDate>
+      <description><![CDATA[
+- New: trusted servers. A Publisher server can accept pushes and pulls from
+  a list of named servers, each with its own key, set up from the new
+  Trusted tab in the Publisher section. Sites with no trusted servers set
+  work as before
+- New: the Info tab for content and media has a Publisher box showing how
+  the item compares with each push server, and a dependencies box listing
+  what would go with it, with links to each item
+- New: a Check button on the server Sync view shows what differs between
+  this site and the server before you sync
+- New: pushing a page or media item from the recycle bin sends it as a
+  delete, so the item is removed (media goes to the recycle bin) on the
+  target
+- New: a content push that includes config brings the page's relations from
+  custom relation types with it
+- New: user sync keeps an API user's kind and key. The
+  `IncludeClientCredentials` setting (off by default, per handler or
+  site-wide as `uSync:People:IncludeClientCredentials`) also syncs their
+  client credentials
+- New: JSON schema files for the Publisher and Exporter settings, so
+  appsettings.json gets completion and descriptions
+- Publisher reports say when the receiving site's views are compiled into
+  its build, and leave view files out, as copying them has no effect there
+- Push and Pull now show for namespaced entity types, such as Umbraco
+  Commerce's countries and store settings
+- Pushing to a server without a Publisher licence now shows a clear message
+- The compare tab now shows for media opened by key
+- Fix: Publisher's dependency lists stay current after items are moved,
+  relations change, or data types change
+- For developers: `UserSerializer`'s constructor takes two more parameters
+  (`IServiceScopeFactory`, `IConfiguration`)
+- Updated to uSync 17.6.4 and Jumoo.Processing 17.6.2
+]]></description>
+    </item>
+    <item>
+      <title>uSync Complete 18.5.0</title>
+      <link>https://github.com/Jumoo/uSync.Complete/releases/tag/release/v18.5.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/uSync.Complete/releases/tag/release/v18.5.0</guid>
+      <pubDate>Tue, 01 Dec 2026 11:17:48 GMT</pubDate>
+      <description><![CDATA[# v18.5.0
+
+Brings the v17.7.2 and v17.8.0 work forward to Umbraco 18. 18.5.0 adds
+trusted servers for Publisher, a Publisher view of each item on its Info
+tab, a Sync Check before you sync, and pushing deletes from the recycle bin.
+
+## Added
+
+- Trusted servers: a Publisher server can accept pushes and pulls from a
+  list of named servers, each with its own key. Set them up from the new
+  Trusted tab in the Publisher section: adding a server creates its key and
+  shows the config to put on the sending server. Sites with no trusted
+  servers set work as before.
+- The Info tab for content and media has a Publisher box showing how the
+  item compares with each push server (up to date, different, not on the
+  server), and a dependencies box listing what would go with it, with links
+  to each item.
+- A Check button on the server Sync view shows what differs between this
+  site and the server before you sync.
+- Pushing a page or media item from the recycle bin sends it as a delete,
+  so the item is removed on the target. Media goes to the target's recycle
+  bin.
+- A content push that includes config brings the page's relations from
+  custom relation types with it.
+- User sync keeps an API user's kind and key. The new
+  `IncludeClientCredentials` setting, off by default, also syncs their
+  client credentials. Set it on the user handler, or for every set as
+  `uSync:People:IncludeClientCredentials`.
+- JSON schema files for the Publisher and Exporter settings, so
+  appsettings.json gets completion and descriptions.
+
+## Changed
+
+- Push, pull and export runs write less to the database at each step, so
+  long runs finish sooner and their history takes up less space.
+- Publisher reports say when the receiving site's views are compiled into
+  its build, and leave view files out, as copying them has no effect there.
+- Pushing to a server without a Publisher licence now shows a clear message.
+- For developers: `UserSerializer`'s constructor takes two more parameters
+  (`IServiceScopeFactory`, `IConfiguration`).
+
+## Fixed
+
+- Push and Pull now show for namespaced entity types, such as Umbraco
+  Commerce's countries and store settings.
+- The compare tab now shows for media opened by key.
+- Publisher's dependency lists stay current after items are moved,
+  relations change, or data types change.
+
+## Updated
+
+- uSync 18.3.4.
+- Jumoo.Processing 18.4.2.
+
+## Requirements
+
+- Umbraco 18.
+- uSync 18.3.4 or later.
+- Jumoo.Processing 18.4.2 (installed automatically).
+]]></description>
+    </item>
+    <item>
+      <title>uSync Engage 17.1.1</title>
+      <link>https://github.com/Jumoo/uSync.Engage/releases/tag/v17.1.1</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/uSync.Engage/releases/tag/v17.1.1</guid>
+      <pubDate>Tue, 01 Dec 2026 09:25:15 GMT</pubDate>
+      <description><![CDATA[### Fixed
+
+- Pushing an A/B test project with uSync.Complete didn't send its tests' goals, so a test whose
+  goal wasn't on the other site yet arrived without one. The goal now goes with the test (#9).
+
+]]></description>
+    </item>
+    <item>
       <title>uSync Engage 17.1.0</title>
       <link>https://github.com/Jumoo/uSync.Engage/releases/tag/v17.1.0</link>
       <guid isPermaLink="true">https://github.com/Jumoo/uSync.Engage/releases/tag/v17.1.0</guid>
@@ -900,186 +1123,6 @@ First release of uSync.Complete for Umbraco 19, a release candidate for testing 
 - Targets Umbraco 19 and .NET 11. Built against Umbraco 19.0.0-rc1, uSync 19.0.0-rc1 and Jumoo.Processing 19.0.0-rc2.
 
 The `@jumoo/usync-expansions` and `@jumoo/usync-publisher-assets` npm packages are published under the `next-19` tag.
-]]></description>
-    </item>
-    <item>
-      <title>Translation Manager 19.0.0-rc1</title>
-      <link>https://github.com/Jumoo/Jumoo.TranslationManager/releases/tag/v19.0.0-rc1</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager/releases/tag/v19.0.0-rc1</guid>
-      <pubDate>Thu, 12 Nov 2026 14:16:16 GMT</pubDate>
-      <description><![CDATA[
-Release candidate for Umbraco 19. Includes everything in 18.5.0, merged forward from `v18/main`. The main Jumoo.TranslationManager package ships alongside the core packages, still bundling the v18 connectors, which run on Umbraco 19.0.0-rc1.
-
-- Build: Umbraco 19.0.0-rc1, Jumoo.Processing 19.0.0-rc2 (and `@jumoo/processing` ^19.0.0-rc2) and Jumoo.Json 19.0.0-rc1
-
-- Add: the translation coverage report works for Library element sets. It lists the elements under the set's folder and links each one to the element editor. Publishing an element now records its version per culture, the same way publishing a document does, so an element translated before a later change shows as out of date
-- Add: when Umbraco.AI is set up on the site and the Umbraco.AI connector (`Jumoo.TranslationManager.UmbracoAi`) isn't installed, the Connectors page has a banner across the top, and the bottom of the AI connector's settings page has a small "Using Umbraco.AI?" button. Both open a dialog about the connector, with a link to the setup guide. The `HideProviderBoxes` setting, which hides the connector adverts on the Connectors page, hides these too. Translation Manager checks for Umbraco.AI by type name and has no reference to it (Jumoo/Jumoo.TranslationManager#178)
-- Docs: the README and NuGet description name the Umbraco.AI connector, for sites that want to translate through their Umbraco.AI setup. The bundled AI connector is still the one most sites should use (Jumoo/Jumoo.TranslationManager#178)
-
-]]></description>
-    </item>
-    <item>
-      <title>Jumoo.Processing 19.0.0-rc2</title>
-      <link>https://github.com/Jumoo/Jumoo.Processing/releases/tag/release/v19.0.0-rc2</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.Processing/releases/tag/release/v19.0.0-rc2</guid>
-      <pubDate>Thu, 12 Nov 2026 13:02:06 GMT</pubDate>
-      <description><![CDATA[Second release candidate of Jumoo.Processing for Umbraco 19.
-
-> [!WARNING]
-> This is a release candidate for testing against Umbraco 19.0.0-rc1. Don't run it on a production site.
-
-Includes everything in 18.4.0, merged forward from `v18/main`. 19.0.0-rc1 didn't have it.
-
-### Changed
-
-- Long runs with large results put much less load on the database. A pipeline's results are now stored compressed in their own column, and are only written again when a step changes them.
-- The backoffice no longer downloads a pipeline's results after every step while it is running. It gets them when the run stops, finishes, fails or waits for you.
-
-### Upgrading
-
-- A database migration adds the new columns to `Jumoo_Pipelines` when the site starts. Runs in progress during the upgrade carry on.
-
-The `@jumoo/processing` npm package is published under the `next-19` tag.
-]]></description>
-    </item>
-    <item>
-      <title>uSync 19.0.0-rc1</title>
-      <link>https://github.com/KevinJump/uSync/releases/tag/v19.0.0-rc1</link>
-      <guid isPermaLink="true">https://github.com/KevinJump/uSync/releases/tag/v19.0.0-rc1</guid>
-      <pubDate>Thu, 12 Nov 2026 12:45:16 GMT</pubDate>
-      <description><![CDATA[Release candidate of uSync for Umbraco 19. It's built against Umbraco 19.0.0-rc1 on .NET 11.
-
-> [!WARNING]
-> This is a release candidate for testing against Umbraco 19.0.0-rc1. Don't run it on a production site.
-
-## Changes
-
-Includes everything in 18.2.1, 18.3.0 and 18.3.1, merged forward from `v18/main`. See those releases for details.
-
-- Built against Umbraco 19.0.0-rc1 and Jumoo.Json 19.0.0-rc1.
-
-The `@jumoo/usync` npm package is published under the `next-19` tag.
-
-**Full Changelog**: https://github.com/KevinJump/uSync/compare/v19.0.0-beta01...v19.0.0-rc1
-]]></description>
-    </item>
-    <item>
-      <title>Jumoo.Json 19.0.0-rc1</title>
-      <link>https://github.com/Jumoo/Jumoo.Json/releases/tag/v19.0.0-rc1</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.Json/releases/tag/v19.0.0-rc1</guid>
-      <pubDate>Thu, 12 Nov 2026 11:56:54 GMT</pubDate>
-      <description><![CDATA[## What's Changed
-* Move to Umbraco 19.0.0-rc1 by @KevinJump in https://github.com/Jumoo/Jumoo.Json/pull/37
-
-
-**Full Changelog**: https://github.com/Jumoo/Jumoo.Json/compare/v19.0.0-beta1...v19.0.0-rc1]]></description>
-    </item>
-    <item>
-      <title>AI Connector 17.8.0</title>
-      <link>https://github.com/Jumoo/Jumoo.TranslationManager.AI/releases/tag/v17.8.0</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.AI/releases/tag/v17.8.0</guid>
-      <pubDate>Wed, 11 Nov 2026 21:24:19 GMT</pubDate>
-      <description><![CDATA[### Changed
-
-- The job view is one compact box: translator, model, tokens, and how much of the job came
-  from translation memory, as a percentage with "x of y items". Errors and batch state are
-  one-line notices, and the prompt opens in a side panel.
-- The connector settings screen is split into a provider box and a Translation box, with
-  advanced settings behind a cog. API keys and secrets are password inputs, and a saved
-  model the provider no longer lists stays visible instead of switching to the first option.
-- New default models: `gpt-6-luna` for OpenAI, `gemini-3.6-flash` for Gemini,
-  `claude-sonnet-5-5` for Claude and `gpt-5.4-mini` for GitHub Models and Azure. The
-  previous Gemini and Claude defaults no longer work, so existing sites that saved them need
-  the model changing in the connector settings.
-- Batch jobs now record how much translation memory covered, so the job view shows it.
-
-### Fixed
-
-- The Claude translator's structured requests failed on current Claude models, which reject
-  a forced tool call, so every block fell back to one request per string.
-- The Azure batch deployment field was always disabled.
-- Azure AI Foundry saved its default model under the wrong setting.
-
-]]></description>
-    </item>
-    <item>
-      <title>AI Connector 18.5.0</title>
-      <link>https://github.com/Jumoo/Jumoo.TranslationManager.AI/releases/tag/v18.5.0</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.AI/releases/tag/v18.5.0</guid>
-      <pubDate>Wed, 11 Nov 2026 21:24:18 GMT</pubDate>
-      <description><![CDATA[### Added
-
-- The backoffice client types are published to npmjs.org as `@jumoo/translate-ai` from v18
-  builds too, so connectors that extend the AI translator settings can build against them
-  with `npm install @jumoo/translate-ai@^18`. Nightly builds publish under `next-18`.
-
-### Changed
-
-- The job view is one compact box: translator, model, tokens, and how much of the job came
-  from translation memory, as a percentage with "x of y items". Errors and batch state are
-  one-line notices, and the prompt opens in a side panel.
-- The connector settings screen is split into a provider box and a Translation box, with
-  advanced settings behind a cog. API keys and secrets are password inputs, and a saved
-  model the provider no longer lists stays visible instead of switching to the first option.
-- New default models: `gpt-6-luna` for OpenAI, `gemini-3.6-flash` for Gemini,
-  `claude-sonnet-5-5` for Claude and `gpt-5.4-mini` for GitHub Models and Azure. The
-  previous Gemini and Claude defaults no longer work, so existing sites that saved them need
-  the model changing in the connector settings.
-- Batch jobs now record how much translation memory covered, so the job view shows it.
-
-### Fixed
-
-- The Claude translator's structured requests failed on current Claude models, which reject
-  a forced tool call, so every block fell back to one request per string.
-- The Azure batch deployment field was always disabled.
-- Azure AI Foundry saved its default model under the wrong setting.
-
-]]></description>
-    </item>
-    <item>
-      <title>UmbracoAI Connector 18.0.0</title>
-      <link>https://github.com/Jumoo/Jumoo.TranslationManager.UmbracoAI/releases/tag/v18.0.0</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.UmbracoAI/releases/tag/v18.0.0</guid>
-      <pubDate>Wed, 11 Nov 2026 16:36:07 GMT</pubDate>
-      <description><![CDATA[### Changed
-
-- Targets Umbraco 18 (net10.0), Umbraco.AI 18.0.0 and `Jumoo.TranslationManager.AI` 18.4.1.
-  `Jumoo.UmbracoAI.Translations` moves to Umbraco 18 with it.
-- Backoffice client dependencies updated.
-]]></description>
-    </item>
-    <item>
-      <title>UmbracoAI Connector 17.3.0</title>
-      <link>https://github.com/Jumoo/Jumoo.TranslationManager.UmbracoAI/releases/tag/v17.3.0</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.UmbracoAI/releases/tag/v17.3.0</guid>
-      <pubDate>Wed, 11 Nov 2026 10:29:47 GMT</pubDate>
-      <description><![CDATA[### Added
-
-- `Jumoo.UmbracoAI.Translations`: a new package that installs Translation Manager, Umbraco.AI and this connector in one step. On first boot it makes the Umbraco AI connector the default for the starter translation set Translation Manager creates.
-]]></description>
-    </item>
-    <item>
-      <title>UmbracoAI Connector 17.2.0</title>
-      <link>https://github.com/Jumoo/Jumoo.TranslationManager.UmbracoAI/releases/tag/v17.2.0</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.UmbracoAI/releases/tag/v17.2.0</guid>
-      <pubDate>Wed, 11 Nov 2026 09:59:28 GMT</pubDate>
-      <description><![CDATA[### Changed
-
-- Requires `Jumoo.TranslationManager.AI` 17.6.0 or later (was 17.4.1).
-- `UmbracoAiTranslator`'s constructor takes three more dependencies
-  (`TranslationMemoryJobService`, `IHttpClientFactory`, `GlossaryService`) to match
-  `AITranslatorBase`. It's resolved through DI, so this only matters if you construct it yourself.
-
-### Fixed
-
-- The connector works with current Translation Manager again. It no longer throws
-  `MissingMethodException` at boot with Translation Manager 17.8.1 or later: it's now built
-  against `Jumoo.TranslationManager.AI` 17.6.0, after `AITranslatorBase`'s constructor changed.
-- Creating a job no longer fails with `Jumoo.TranslationManager.AI` 17.7 ("returned 1 translated
-  value(s) for N input value(s)"). The connector sends one Umbraco.AI request per string, so it
-  returns one result per input as the library requires.
-- Moved off Umbraco.AI's obsolete `GetChatResponseAsync(messages)` overload.
-
 ]]></description>
     </item>
   </channel>
