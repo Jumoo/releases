@@ -5,6 +5,88 @@
     <link>https://releases.jumoo.co.uk/</link>
     <description>Latest NuGet package releases from Jumoo</description>
     <item>
+      <title>uSync Engage 17.1.0</title>
+      <link>https://github.com/Jumoo/uSync.Engage/releases/tag/v17.1.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/uSync.Engage/releases/tag/v17.1.0</guid>
+      <pubDate>Mon, 30 Nov 2026 22:07:28 GMT</pubDate>
+      <description><![CDATA[Now needs uSync 17.6.4 or later.
+
+### Added
+
+- A/B test projects and tests are synced (#6). Only their set up is synced: variants, pages,
+  document types, goal and schedule. Results stay on each site.
+- Each variant's content moves between sites with it. Engage names a variant's content
+  segment after its numeric id, which is different on every site, so uSync files use the
+  variant's key and an import maps it back (#6).
+- Push and Pull for A/B test projects with uSync.Complete, from the project list in Engage.
+  The project's tests go with it while "Include children" is on (#8).
+
+### Fixed
+
+- A variant added in Engage was missing from the export until the site restarted, and its
+  content was written with the site's numeric segment (#7).
+- Deleting an A/B test in Engage didn't write a delete marker, so the next import brought it
+  back (#7).
+- The content of an A/B test's pages wasn't exported again when Engage added or removed a
+  variant's values (#7).
+- A/B test variants were written in a different order on each site, so a report kept
+  showing a change (#7).
+- The uSync progress view showed `aBProjects` and `aBTests` instead of the A/B handler names (#7).
+
+### Changed
+
+- `IEngageSyncHandler.EngageItemsChangedAsync` now returns the items it exported or marked
+  as deleted (#7).
+
+]]></description>
+    </item>
+    <item>
+      <title>uSync 18.3.4</title>
+      <link>https://github.com/KevinJump/uSync/releases/tag/v18.3.4</link>
+      <guid isPermaLink="true">https://github.com/KevinJump/uSync/releases/tag/v18.3.4</guid>
+      <pubDate>Mon, 30 Nov 2026 16:38:53 GMT</pubDate>
+      <description><![CDATA[## What's Changed
+* Add uSync.Files and use it for the folder integrity health check by @KevinJump in https://github.com/KevinJump/uSync/pull/1294
+* Add the missing 18.3.2 changelog entry by @KevinJump in https://github.com/KevinJump/uSync/pull/1299
+* Keep property changes when an import also moves the item by @KevinJump in https://github.com/KevinJump/uSync/pull/1301
+* Merge v17/main into v18/main (2026-11-26) by @KevinJump in https://github.com/KevinJump/uSync/pull/1302
+* Send recycle bin items as deletes, and delete content and media to the bin by @KevinJump in https://github.com/KevinJump/uSync/pull/1304
+* Rename uSync.Files to uSync.FolderChecks by @KevinJump in https://github.com/KevinJump/uSync/pull/1305
+* Show folder check details in the backoffice health check by @KevinJump in https://github.com/KevinJump/uSync/pull/1306
+* Merge v17/main into v18/main (2026-11-27) by @KevinJump in https://github.com/KevinJump/uSync/pull/1307
+* Show why a sync action failed in the dashboard by @KevinJump in https://github.com/KevinJump/uSync/pull/1309
+* Merge v17/main into v18/main (2026-11-27) by @KevinJump in https://github.com/KevinJump/uSync/pull/1310
+* Add segment mappers to translate content segment aliases by @KevinJump in https://github.com/KevinJump/uSync/pull/1312
+* Sort segment values by segment as well as culture by @KevinJump in https://github.com/KevinJump/uSync/pull/1313
+* Validate the action up front and log only the parsed value by @KevinJump in https://github.com/KevinJump/uSync/pull/1314
+* Report a delete of an item already in the recycle bin as no change by @KevinJump in https://github.com/KevinJump/uSync/pull/1315
+* Merge v17/main into v18/main (2026-11-30) by @KevinJump in https://github.com/KevinJump/uSync/pull/1316
+* Update changelog for v18.3.4 release by @KevinJump in https://github.com/KevinJump/uSync/pull/1318
+
+
+**Full Changelog**: https://github.com/KevinJump/uSync/compare/v18.3.3...v18.3.4]]></description>
+    </item>
+    <item>
+      <title>uSync 17.6.4</title>
+      <link>https://github.com/KevinJump/uSync/releases/tag/v17.6.4</link>
+      <guid isPermaLink="true">https://github.com/KevinJump/uSync/releases/tag/v17.6.4</guid>
+      <pubDate>Mon, 30 Nov 2026 16:38:51 GMT</pubDate>
+      <description><![CDATA[## What's Changed
+* Add uSync.Files and use it for the folder integrity health check by @KevinJump in https://github.com/KevinJump/uSync/pull/1294
+* Keep property changes when an import also moves the item by @KevinJump in https://github.com/KevinJump/uSync/pull/1301
+* Send recycle bin items as deletes, and delete content and media to the bin by @KevinJump in https://github.com/KevinJump/uSync/pull/1304
+* Rename uSync.Files to uSync.FolderChecks by @KevinJump in https://github.com/KevinJump/uSync/pull/1305
+* Show folder check details in the backoffice health check by @KevinJump in https://github.com/KevinJump/uSync/pull/1306
+* Show why a sync action failed in the dashboard by @KevinJump in https://github.com/KevinJump/uSync/pull/1309
+* Add segment mappers to translate content segment aliases by @KevinJump in https://github.com/KevinJump/uSync/pull/1312
+* Sort segment values by segment as well as culture by @KevinJump in https://github.com/KevinJump/uSync/pull/1313
+* Validate the action up front and log only the parsed value by @KevinJump in https://github.com/KevinJump/uSync/pull/1314
+* Report a delete of an item already in the recycle bin as no change by @KevinJump in https://github.com/KevinJump/uSync/pull/1315
+
+
+**Full Changelog**: https://github.com/KevinJump/uSync/compare/v17.6.3...v17.6.4]]></description>
+    </item>
+    <item>
       <title>Translation Manager 18.6.0</title>
       <link>https://github.com/Jumoo/Jumoo.TranslationManager/releases/tag/v18.6.0</link>
       <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager/releases/tag/v18.6.0</guid>
@@ -997,59 +1079,6 @@ The `@jumoo/usync` npm package is published under the `next-19` tag.
   value(s) for N input value(s)"). The connector sends one Umbraco.AI request per string, so it
   returns one result per input as the library requires.
 - Moved off Umbraco.AI's obsolete `GetChatResponseAsync(messages)` overload.
-
-]]></description>
-    </item>
-    <item>
-      <title>uSync CLI 17.1.0</title>
-      <link>https://github.com/Jumoo/uSync.CommandLine/releases/tag/v17.1.0</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/uSync.CommandLine/releases/tag/v17.1.0</guid>
-      <pubDate>Wed, 11 Nov 2026 08:48:52 GMT</pubDate>
-      <description><![CDATA[## What's Changed
-* Fix usync-ping last attempt result and readme ping example by @KevinJump in https://github.com/Jumoo/uSync.CommandLine/pull/22
-* Report progress and failures from usync-import/export, update packages by @KevinJump in https://github.com/Jumoo/uSync.CommandLine/pull/23
-
-
-**Full Changelog**: https://github.com/Jumoo/uSync.CommandLine/compare/v17.0.0...v17.1.0]]></description>
-    </item>
-    <item>
-      <title>uSync Complete 17.7.2</title>
-      <link>https://github.com/Jumoo/uSync.Complete/releases/tag/release/v17.7.2</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/uSync.Complete/releases/tag/release/v17.7.2</guid>
-      <pubDate>Tue, 10 Nov 2026 22:16:59 GMT</pubDate>
-      <description><![CDATA[- Push, pull and export runs write less to the database at each step, so
-  long runs finish sooner and their history takes up less space
-- Updated to Jumoo.Processing 17.6.0
-]]></description>
-    </item>
-    <item>
-      <title>Jumoo.Processing 18.4.0</title>
-      <link>https://github.com/Jumoo/Jumoo.Processing/releases/tag/release/v18.4.0</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.Processing/releases/tag/release/v18.4.0</guid>
-      <pubDate>Tue, 10 Nov 2026 20:19:28 GMT</pubDate>
-      <description><![CDATA[Includes the changes in 17.6.0, merged forward from `v17/main`.
-
-### Changed
-
-- Long runs with large results put much less load on the database. A pipeline's results are now
-  stored compressed in their own column, and are only written again when a step changes them. The
-  save after each step no longer reads the whole stored pipeline back first. On large uSync
-  publisher pushes this cut the rows written by about 90%, which makes write lock timeouts and
-  running out of memory much less likely.
-- The backoffice no longer downloads a pipeline's results after every step while it is running.
-  It gets them when the run stops, finishes, fails or waits for you.
-- Closing a run's dialog clears it with a single delete instead of reading the whole run first.
-- Background runs no longer write a full copy of the pipeline into the queue after every step.
-
-### Upgrading
-
-- A database migration adds the new columns to `Jumoo_Pipelines` when the site starts. Runs that
-  are in progress during the upgrade carry on, including any cancel already asked for. Finished
-  runs are left as they are and still read back with their results.
-- `ProcessPipeline` takes a new optional `omitRunningResults` query parameter. Callers that don't
-  send it get the whole pipeline, as before.
-- If a background run's pipeline is deleted between steps, the run now stops with "Pipeline not
-  found" rather than being re-created from the previous step.
 
 ]]></description>
     </item>

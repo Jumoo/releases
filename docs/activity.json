@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T12:20:21.754Z",
+  "generatedAt": "2026-12-01T00:48:16.147Z",
   "packages": [
     {
       "package": "uSync",
@@ -7,12 +7,12 @@
       "category": "",
       "repo": "KevinJump/uSync",
       "defaultBranch": "v17/main",
-      "lastReleaseTag": "v18.3.3",
-      "lastReleaseDate": "2026-11-24T14:43:24Z",
-      "lastReleaseUrl": "https://github.com/KevinJump/uSync/releases/tag/v18.3.3",
+      "lastReleaseTag": "v18.3.4",
+      "lastReleaseDate": "2026-11-30T16:38:53Z",
+      "lastReleaseUrl": "https://github.com/KevinJump/uSync/releases/tag/v18.3.4",
       "releaseBranch": "v18/main",
-      "commitsSince": 28,
-      "lastCommitDate": "2026-11-27T17:29:52Z"
+      "commitsSince": 0,
+      "lastCommitDate": "2026-11-30T16:38:53Z"
     },
     {
       "package": "uSync.Complete",
@@ -111,12 +111,12 @@
       "category": "uSync Addon",
       "repo": "Jumoo/uSync.Engage",
       "defaultBranch": "v17/main",
-      "lastReleaseTag": "v17.0.0",
-      "lastReleaseDate": "2026-11-17T11:58:00Z",
-      "lastReleaseUrl": "https://github.com/Jumoo/uSync.Engage/releases/tag/v17.0.0",
+      "lastReleaseTag": "v17.1.0",
+      "lastReleaseDate": "2026-11-30T22:07:28Z",
+      "lastReleaseUrl": "https://github.com/Jumoo/uSync.Engage/releases/tag/v17.1.0",
       "releaseBranch": "v17/main",
-      "commitsSince": 2,
-      "lastCommitDate": "2026-11-18T14:28:23Z"
+      "commitsSince": 0,
+      "lastCommitDate": "2026-11-30T22:07:28Z"
     },
     {
       "package": "Jumoo.TranslationManager",
