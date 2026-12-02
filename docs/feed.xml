@@ -5,6 +5,63 @@
     <link>https://releases.jumoo.co.uk/</link>
     <description>Latest NuGet package releases from Jumoo</description>
     <item>
+      <title>AI Connector 19.0.0-rc1</title>
+      <link>https://github.com/Jumoo/Jumoo.TranslationManager.AI/releases/tag/v19.0.0-rc1</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.AI/releases/tag/v19.0.0-rc1</guid>
+      <pubDate>Tue, 01 Dec 2026 23:00:52 GMT</pubDate>
+      <description><![CDATA[
+First release of the 19 line, for Umbraco 19 and Translation Manager 19. Includes everything
+in 18.5.0.
+
+### Changed
+
+- Targets `net11.0` (.NET 11 SDK) and Umbraco 19.
+- Depends on `Jumoo.TranslationManager.Core`, `.Serializers` and `.Connectors` 19.0.0-rc1
+  (range `[19.0.0-rc1,20.0.0)`) and `Umbraco.Cms.Api.Management` 19.0.0-rc2.
+- Backoffice client built against `@umbraco-cms/backoffice` 19.0.0-rc2 and
+  `@jumoo/translate` 19.0.0-rc1.
+- The client now resolves `@umbraco-cms` packages from npmjs instead of the Umbraco MyGet
+  prerelease feed.
+
+]]></description>
+    </item>
+    <item>
+      <title>uSync 19.0.0-rc3</title>
+      <link>https://github.com/KevinJump/uSync/releases/tag/v19.0.0-rc3</link>
+      <guid isPermaLink="true">https://github.com/KevinJump/uSync/releases/tag/v19.0.0-rc3</guid>
+      <pubDate>Tue, 01 Dec 2026 12:39:23 GMT</pubDate>
+      <description><![CDATA[## What's Changed
+* Update uSync.Extend lock file for the Jumoo.Json bump (v18) by @KevinJump in https://github.com/KevinJump/uSync/pull/1292
+* Add uSync.Files and use it for the folder integrity health check by @KevinJump in https://github.com/KevinJump/uSync/pull/1294
+* Skip the management API services when the back office is off by @KevinJump in https://github.com/KevinJump/uSync/pull/1296
+* Merge v18/main into v19/main (2026-11-24) by @KevinJump in https://github.com/KevinJump/uSync/pull/1297
+* Update changelog for v18.3.3 release by @KevinJump in https://github.com/KevinJump/uSync/pull/1298
+* Add the missing 18.3.2 changelog entry by @KevinJump in https://github.com/KevinJump/uSync/pull/1299
+* Keep property changes when an import also moves the item by @KevinJump in https://github.com/KevinJump/uSync/pull/1301
+* Merge v17/main into v18/main (2026-11-26) by @KevinJump in https://github.com/KevinJump/uSync/pull/1302
+* Merge v18/main into v19/main (2026-11-26) by @KevinJump in https://github.com/KevinJump/uSync/pull/1303
+* Send recycle bin items as deletes, and delete content and media to the bin by @KevinJump in https://github.com/KevinJump/uSync/pull/1304
+* Rename uSync.Files to uSync.FolderChecks by @KevinJump in https://github.com/KevinJump/uSync/pull/1305
+* Show folder check details in the backoffice health check by @KevinJump in https://github.com/KevinJump/uSync/pull/1306
+* Merge v17/main into v18/main (2026-11-27) by @KevinJump in https://github.com/KevinJump/uSync/pull/1307
+* Merge v18/main into v19/main (2026-11-27) by @KevinJump in https://github.com/KevinJump/uSync/pull/1308
+* Show why a sync action failed in the dashboard by @KevinJump in https://github.com/KevinJump/uSync/pull/1309
+* Merge v17/main into v18/main (2026-11-27) by @KevinJump in https://github.com/KevinJump/uSync/pull/1310
+* Merge v18/main into v19/main (2026-11-27) by @KevinJump in https://github.com/KevinJump/uSync/pull/1311
+* Add segment mappers to translate content segment aliases by @KevinJump in https://github.com/KevinJump/uSync/pull/1312
+* Sort segment values by segment as well as culture by @KevinJump in https://github.com/KevinJump/uSync/pull/1313
+* Validate the action up front and log only the parsed value by @KevinJump in https://github.com/KevinJump/uSync/pull/1314
+* Report a delete of an item already in the recycle bin as no change by @KevinJump in https://github.com/KevinJump/uSync/pull/1315
+* Merge v17/main into v18/main (2026-11-30) by @KevinJump in https://github.com/KevinJump/uSync/pull/1316
+* Merge v18/main into v19/main (2026-11-30) by @KevinJump in https://github.com/KevinJump/uSync/pull/1317
+* Update changelog for v18.3.4 release by @KevinJump in https://github.com/KevinJump/uSync/pull/1318
+* Merge v18/main into v19/main (2026-12-01) by @KevinJump in https://github.com/KevinJump/uSync/pull/1319
+* Update changelog for v19.0.0-rc3 release by @KevinJump in https://github.com/KevinJump/uSync/pull/1320
+
+
+**Full Changelog**: https://github.com/KevinJump/uSync/compare/v19.0.0-rc2...v19.0.0-rc3]]></description>
+    </item>
+    <item>
       <title>uSync Commerce 18.1.0</title>
       <link>https://github.com/Jumoo/uSync.Umbraco.Commerce/releases/tag/v18.1.0</link>
       <guid isPermaLink="true">https://github.com/Jumoo/uSync.Umbraco.Commerce/releases/tag/v18.1.0</guid>
@@ -1092,38 +1149,6 @@ still unreleased on the 18.x line.
 * @henryjump made their first contribution in https://github.com/Jumoo/uSync.Forms/pull/80
 
 **Full Changelog**: https://github.com/Jumoo/uSync.Forms/compare/v18.1.0...v19.0.0-rc1]]></description>
-    </item>
-    <item>
-      <title>Maintenance Mode 19.0.0-rc1</title>
-      <link>https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/releases/tag/v19.0.0-rc1</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/releases/tag/v19.0.0-rc1</guid>
-      <pubDate>Thu, 12 Nov 2026 14:45:57 GMT</pubDate>
-      <description><![CDATA[Release candidate for Umbraco 19, built against Umbraco 19.0.0-rc1 on .NET 11. Use the 18.x releases on Umbraco 18.
-
-## What's Changed
-* Move to Umbraco 19.0.0-rc1 by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/141
-
-**Full Changelog**: https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/compare/v19.0.0-beta01...v19.0.0-rc1
-]]></description>
-    </item>
-    <item>
-      <title>uSync Complete 19.0.0-rc1</title>
-      <link>https://github.com/Jumoo/uSync.Complete/releases/tag/release/v19.0.0-rc1</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/uSync.Complete/releases/tag/release/v19.0.0-rc1</guid>
-      <pubDate>Thu, 12 Nov 2026 14:27:28 GMT</pubDate>
-      <description><![CDATA[# v19.0.0-rc1
-
-First release of uSync.Complete for Umbraco 19, a release candidate for testing against Umbraco 19.0.0-rc1. It includes everything up to 18.4.1.
-
-> [!WARNING]
-> This is a release candidate. Don't run it on a production site.
-
-## Changed
-
-- Targets Umbraco 19 and .NET 11. Built against Umbraco 19.0.0-rc1, uSync 19.0.0-rc1 and Jumoo.Processing 19.0.0-rc2.
-
-The `@jumoo/usync-expansions` and `@jumoo/usync-publisher-assets` npm packages are published under the `next-19` tag.
-]]></description>
     </item>
   </channel>
 </rss>

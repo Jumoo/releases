@@ -1,5 +1,31 @@
 [
   {
+    "package": "Jumoo.TranslationManager.AI",
+    "title": "AI Connector",
+    "category": "Translation Connectors",
+    "repo": "Jumoo/Jumoo.TranslationManager.AI",
+    "version": "19.0.0-rc1",
+    "publishedAt": "2026-12-01T23:00:52Z",
+    "nugetUrl": "https://www.nuget.org/packages/Jumoo.TranslationManager.AI/19.0.0-rc1",
+    "githubUrl": "https://github.com/Jumoo/Jumoo.TranslationManager.AI/releases/tag/v19.0.0-rc1",
+    "notes": "\nFirst release of the 19 line, for Umbraco 19 and Translation Manager 19. Includes everything\nin 18.5.0.\n\n### Changed\n\n- Targets `net11.0` (.NET 11 SDK) and Umbraco 19.\n- Depends on `Jumoo.TranslationManager.Core`, `.Serializers` and `.Connectors` 19.0.0-rc1\n  (range `[19.0.0-rc1,20.0.0)`) and `Umbraco.Cms.Api.Management` 19.0.0-rc2.\n- Backoffice client built against `@umbraco-cms/backoffice` 19.0.0-rc2 and\n  `@jumoo/translate` 19.0.0-rc1.\n- The client now resolves `@umbraco-cms` packages from npmjs instead of the Umbraco MyGet\n  prerelease feed.\n\n",
+    "prerelease": true,
+    "umbracoMajor": 19
+  },
+  {
+    "package": "uSync",
+    "title": "uSync",
+    "category": "",
+    "repo": "KevinJump/uSync",
+    "version": "19.0.0-rc3",
+    "publishedAt": "2026-12-01T12:39:23Z",
+    "nugetUrl": "https://www.nuget.org/packages/uSync/19.0.0-rc3",
+    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v19.0.0-rc3",
+    "notes": "## What's Changed\n* Update uSync.Extend lock file for the Jumoo.Json bump (v18) by @KevinJump in https://github.com/KevinJump/uSync/pull/1292\n* Add uSync.Files and use it for the folder integrity health check by @KevinJump in https://github.com/KevinJump/uSync/pull/1294\n* Skip the management API services when the back office is off by @KevinJump in https://github.com/KevinJump/uSync/pull/1296\n* Merge v18/main into v19/main (2026-11-24) by @KevinJump in https://github.com/KevinJump/uSync/pull/1297\n* Update changelog for v18.3.3 release by @KevinJump in https://github.com/KevinJump/uSync/pull/1298\n* Add the missing 18.3.2 changelog entry by @KevinJump in https://github.com/KevinJump/uSync/pull/1299\n* Keep property changes when an import also moves the item by @KevinJump in https://github.com/KevinJump/uSync/pull/1301\n* Merge v17/main into v18/main (2026-11-26) by @KevinJump in https://github.com/KevinJump/uSync/pull/1302\n* Merge v18/main into v19/main (2026-11-26) by @KevinJump in https://github.com/KevinJump/uSync/pull/1303\n* Send recycle bin items as deletes, and delete content and media to the bin by @KevinJump in https://github.com/KevinJump/uSync/pull/1304\n* Rename uSync.Files to uSync.FolderChecks by @KevinJump in https://github.com/KevinJump/uSync/pull/1305\n* Show folder check details in the backoffice health check by @KevinJump in https://github.com/KevinJump/uSync/pull/1306\n* Merge v17/main into v18/main (2026-11-27) by @KevinJump in https://github.com/KevinJump/uSync/pull/1307\n* Merge v18/main into v19/main (2026-11-27) by @KevinJump in https://github.com/KevinJump/uSync/pull/1308\n* Show why a sync action failed in the dashboard by @KevinJump in https://github.com/KevinJump/uSync/pull/1309\n* Merge v17/main into v18/main (2026-11-27) by @KevinJump in https://github.com/KevinJump/uSync/pull/1310\n* Merge v18/main into v19/main (2026-11-27) by @KevinJump in https://github.com/KevinJump/uSync/pull/1311\n* Add segment mappers to translate content segment aliases by @KevinJump in https://github.com/KevinJump/uSync/pull/1312\n* Sort segment values by segment as well as culture by @KevinJump in https://github.com/KevinJump/uSync/pull/1313\n* Validate the action up front and log only the parsed value by @KevinJump in https://github.com/KevinJump/uSync/pull/1314\n* Report a delete of an item already in the recycle bin as no change by @KevinJump in https://github.com/KevinJump/uSync/pull/1315\n* Merge v17/main into v18/main (2026-11-30) by @KevinJump in https://github.com/KevinJump/uSync/pull/1316\n* Merge v18/main into v19/main (2026-11-30) by @KevinJump in https://github.com/KevinJump/uSync/pull/1317\n* Update changelog for v18.3.4 release by @KevinJump in https://github.com/KevinJump/uSync/pull/1318\n* Merge v18/main into v19/main (2026-12-01) by @KevinJump in https://github.com/KevinJump/uSync/pull/1319\n* Update changelog for v19.0.0-rc3 release by @KevinJump in https://github.com/KevinJump/uSync/pull/1320\n\n\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v19.0.0-rc2...v19.0.0-rc3",
+    "prerelease": true,
+    "umbracoMajor": 19
+  },
+  {
     "package": "uSync.Umbraco.Commerce",
     "title": "uSync Commerce",
     "category": "uSync Addon",
@@ -14851,10 +14877,10 @@
     "category": "",
     "repo": "KevinJump/uSync",
     "version": "11.2.1",
-    "publishedAt": "2023-06-07T08:23:12Z",
+    "publishedAt": "2023-06-07T08:22:52.74+00:00",
     "nugetUrl": "https://www.nuget.org/packages/uSync/11.2.1",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v11.2.1",
-    "notes": "This is a minor patch release of uSync. addressing some minor issues. \r\n\r\n## What's Changed\r\n* Fix #501 - Download fails when root folder is outside of site root. by @KevinJump in https://github.com/KevinJump/uSync/pull/502\r\n* Add Publisher dependency flag (so we can choose to check dependencies on saved or published items)\r\n* Fix - Media path should be generic when `UmbracoMediaPath` is used. \r\n\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v11.2.0...v11.2.1",
+    "githubUrl": "https://github.com/KevinJump/uSync/releases",
+    "notes": null,
     "prerelease": false,
     "umbracoMajor": 11
   },
