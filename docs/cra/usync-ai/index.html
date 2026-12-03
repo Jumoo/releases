@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>uSync AI security and user information — Jumoo Releases</title>
+  <meta name="description" content="EU Cyber Resilience Act user information for uSync AI: manufacturer, vulnerability contact, support period, secure use and SBOMs." />
+  <meta name="robots" content="noindex" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap" />
+  <link rel="stylesheet" href="../../style.css" />
+  <link rel="stylesheet" href="../../cra.css" />
+</head>
+<body>
+  <header>
+    <div class="site-header-top">
+      <a href="../../index.html"><img class="site-icon" src="../../jumoo-icon.png" alt="Jumoo" /></a>
+      <nav class="site-nav site-nav-top">
+        <a href="../../index.html">releases</a>
+        <a href="../../versions.html">versions</a>
+        <a href="../../cra/" class="current">security</a>
+      </nav>
+    </div>
+  </header>
+  <main class="cra">
+<!--history-banner-->
+    <p class="cra-banner">Draft. This page is being prepared for the EU Cyber Resilience Act and is not yet the published user information for this product.</p>
+    <p class="cra-meta">Regulation (EU) 2024/2847 (Cyber Resilience Act), Annex II</p>
+    <h1>uSync AI: security and user information</h1>
+<p class="cra-meta">This text applies from 2026-12-03.</p>
+    <section id="item-1">
+      <h2><span class="cra-n">1</span>Manufacturer</h2>
+      <p><mark class="placeholder">[REGISTERED COMPANY NAME]</mark> (trading as Jumoo)<br>
+      <mark class="placeholder">[REGISTERED OFFICE POSTAL ADDRESS]</mark><br>
+      Email: <a href="mailto:info@jumoo.co.uk">info@jumoo.co.uk</a> · Website: <a href="https://jumoo.co.uk">jumoo.co.uk</a></p>
+    </section>
+
+    <section id="item-2">
+      <h2><span class="cra-n">2</span>Reporting a vulnerability</h2>
+      <p>Single point of contact: <a href="mailto:security@jumoo.co.uk">security@jumoo.co.uk</a>. You can also write to the postal address under 1.</p>
+      <p>Coordinated vulnerability disclosure policy: <a href="https://github.com/Jumoo/uSync.AI/security/policy">SECURITY.md</a> · Published advisories: <a href="https://github.com/Jumoo/uSync.AI/security/advisories">Jumoo/uSync.AI</a></p>
+    </section>
+
+    <section id="item-3">
+      <h2><span class="cra-n">3</span>Product identification</h2>
+      <p>uSync AI. Add-on for uSync, distributed as a NuGet package</p>
+      <p>Each release is identified exactly by its NuGet package id and version. The package major version matches the Umbraco major it runs on. Latest release for each supported major:</p>
+      <div class="cra-table"><table>
+        <tr><th>NuGet package</th><th>v17 (LTS)</th></tr>
+        <tr><td><a href="../../package.html?name=uSync.AI">uSync.AI</a><br><span class="cra-meta"><a href="https://github.com/Jumoo/uSync.AI">Jumoo/uSync.AI</a></span></td><td><a href="https://www.nuget.org/packages/uSync.AI/17.0.1">17.0.1</a></td></tr>
+      </table></div>
+      <p class="cra-meta">Every release and its notes: <a href="../../package.html?name=uSync.AI">release history</a>.</p>
+    </section>
+
+    <section id="item-4">
+      <h2><span class="cra-n">4</span>Intended purpose and security properties</h2>
+<p><mark class="placeholder">[TEXT NOT WRITTEN]</mark></p>
+    </section>
+
+    <section id="item-5">
+      <h2><span class="cra-n">5</span>Known risks</h2>
+<p><mark class="placeholder">[TEXT NOT WRITTEN]</mark></p>
+    </section>
+
+    <section id="item-6">
+      <h2><span class="cra-n">6</span>EU declaration of conformity</h2>
+      <p><a href="declaration/">https://releases.jumoo.co.uk/cra/usync-ai/declaration/</a></p>
+    </section>
+
+    <section id="item-7">
+      <h2><span class="cra-n">7</span>Support period</h2>
+      <p>Type of support: bug fixes and security updates until the end of standard support, then security updates only until the end of the support period. Vulnerabilities are fixed in the latest release of each supported major, and updating to it within a major is free, with or without a current licence.</p>
+      <div class="cra-table"><table>
+        <tr><th>Version</th><th>Type</th><th>Standard support ends</th><th>Support period ends</th></tr>
+        <tr><td>17.x</td><td>LTS</td><td>November 2027</td><td>November 2028</td></tr>
+      </table></div>
+      <p class="cra-meta">Versions not listed have reached the end of their support period. Full schedule: <a href="https://docs.jumoo.co.uk/SupportLifecycles">docs.jumoo.co.uk/SupportLifecycles</a>.</p>
+    </section>
+
+    <section id="item-8">
+      <h2><span class="cra-n">8</span>Secure use, updates and removal</h2>
+
+      <h3>(a) Secure set-up and use</h3>
+<p><mark class="placeholder">[TEXT NOT WRITTEN]</mark></p>
+      <h3>(b) How changes to the product can affect the security of data</h3>
+<p><mark class="placeholder">[TEXT NOT WRITTEN]</mark></p>
+      <h3>(c) Installing security updates</h3>
+<p>Install the latest release for your major with <code>dotnet add package uSync.AI --version &lt;version&gt;</code> (the versions are in the table under 3), then build and deploy the site as usual.</p>
+
+      <h3>(d) Removing the product and its data</h3>
+<p><mark class="placeholder">[TEXT NOT WRITTEN]</mark></p>
+      <h3>(e) Automatic security updates</h3>
+      <p>Not provided. NuGet packages change only when the site's developer installs a new version, so there is no automatic update to turn off.</p>
+      <h3>(f) Information for integrators</h3>
+<p>The product is used as supplied inside an Umbraco site. There is no separate integration guide.</p>
+    </section>
+
+    <section id="item-9">
+      <h2><span class="cra-n">9</span>Software bill of materials</h2>
+      <p>CycloneDX JSON, one file for the NuGet dependency graph and one for the backoffice client's runtime npm dependencies where there is a client.</p>
+      <div class="cra-table"><table>
+        <tr><th>Release</th><th>SBOM</th></tr>
+        <tr><td>uSync.AI 17.0.1</td><td>None attached to this release. Ask <a href="mailto:security@jumoo.co.uk">security@jumoo.co.uk</a>.</td></tr>
+      </table></div>
+    </section>
+
+  </main>
+  <footer>
+    <a class="footer-logo" href="https://jumoo.co.uk"><img src="../../jumoo-logo.png" alt="Jumoo" /></a>
+  </footer>
+</body>
+</html>

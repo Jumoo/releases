@@ -1,0 +1,132 @@
+{
+  "uSync": {
+    "id": "usync",
+    "title": "uSync",
+    "status": "draft"
+  },
+  "uSync.Complete": {
+    "id": "usync-complete",
+    "title": "uSync.Complete",
+    "status": "draft"
+  },
+  "uSync.Forms": {
+    "id": "usync-forms",
+    "title": "uSync Forms",
+    "status": "draft"
+  },
+  "uSync.Umbraco.Commerce": {
+    "id": "usync-commerce",
+    "title": "uSync Commerce",
+    "status": "draft"
+  },
+  "uSync.Cli": {
+    "id": "usync-cli",
+    "title": "uSync CLI",
+    "status": "draft"
+  },
+  "uSync.Hangfire": {
+    "id": "usync-hangfire",
+    "title": "uSync Hangfire",
+    "status": "draft"
+  },
+  "uSync.AI": {
+    "id": "usync-ai",
+    "title": "uSync AI",
+    "status": "draft"
+  },
+  "uSync.Engage": {
+    "id": "usync-engage",
+    "title": "uSync Engage",
+    "status": "draft"
+  },
+  "uSync.Automate": {
+    "id": "usync-automate",
+    "title": "uSync Automate",
+    "status": "draft"
+  },
+  "Jumoo.TranslationManager": {
+    "id": "translation-manager",
+    "title": "Translation Manager",
+    "status": "draft"
+  },
+  "Jumoo.TranslationManager.AI": {
+    "id": "translation-manager-connectors",
+    "title": "Translation Manager connectors",
+    "status": "draft"
+  },
+  "Jumoo.TranslationManager.CSV": {
+    "id": "translation-manager-connectors",
+    "title": "Translation Manager connectors",
+    "status": "draft"
+  },
+  "Jumoo.TranslationManager.UmbracoAI": {
+    "id": "translation-manager-connectors",
+    "title": "Translation Manager connectors",
+    "status": "draft"
+  },
+  "Jumoo.TranslationManager.SmartCat": {
+    "id": "translation-manager-connectors",
+    "title": "Translation Manager connectors",
+    "status": "draft"
+  },
+  "Jumoo.TranslationManager.Publicis": {
+    "id": "translation-manager-connectors",
+    "title": "Translation Manager connectors",
+    "status": "draft"
+  },
+  "Jumoo.TranslationManager.DeepL": {
+    "id": "translation-manager-connectors",
+    "title": "Translation Manager connectors",
+    "status": "draft"
+  },
+  "Jumoo.TranslationManager.Google": {
+    "id": "translation-manager-connectors",
+    "title": "Translation Manager connectors",
+    "status": "draft"
+  },
+  "Jumoo.TranslationManager.Xliff": {
+    "id": "translation-manager-connectors",
+    "title": "Translation Manager connectors",
+    "status": "draft"
+  },
+  "Jumoo.TranslationManager.Microsoft": {
+    "id": "translation-manager-connectors",
+    "title": "Translation Manager connectors",
+    "status": "draft"
+  },
+  "Jumoo.TranslationManager.Passthrough": {
+    "id": "translation-manager-connectors",
+    "title": "Translation Manager connectors",
+    "status": "draft"
+  },
+  "Jumoo.TranslationManager.CrowdIn": {
+    "id": "translation-manager-connectors",
+    "title": "Translation Manager connectors",
+    "status": "draft"
+  },
+  "Jumoo.TranslationManager.LanguageWire": {
+    "id": "translation-manager-connectors",
+    "title": "Translation Manager connectors",
+    "status": "draft"
+  },
+  "Jumoo.TranslationManager.GlobalLink": {
+    "id": "translation-manager-connectors",
+    "title": "Translation Manager connectors",
+    "status": "draft"
+  },
+  "Jumoo.TranslationManager.Automate": {
+    "id": "translation-manager-automate",
+    "title": "Translation Manager Automate",
+    "status": "draft"
+  },
+  "Jumoo.Processing": {
+    "id": "jumoo-processing",
+    "title": "Jumoo.Processing",
+    "status": "draft"
+  },
+  "Jumoo.Json": {
+    "id": "jumoo-json",
+    "title": "Jumoo.Json",
+    "status": "draft"
+  }
+}
