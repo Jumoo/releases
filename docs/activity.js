@@ -182,11 +182,20 @@ function renderUntaggedNote(untagged) {
   wrap.className = "stats-section-subtitle";
   wrap.innerHTML = `<span class="badge badge-untagged">no tagged releases</span> ${untagged
     .map((p) => escapeHtml(p.title))
-    .join(", ")} — auto-release/tagging isn't set up for these, so commits-since-release can't be measured.`;
+    .join(", ")} — no tagged release on their LTS branch (or auto-release/tagging isn't set up), so commits-since-release can't be measured.`;
   return wrap;
 }
 
+// The LTS branch most packages share (e.g. v17/main) - only packages on a
+// different one get an "on <branch>" note, so the common case stays quiet.
+function commonBranch(rows) {
+  const counts = new Map();
+  for (const r of rows) if (r.ltsBranch) counts.set(r.ltsBranch, (counts.get(r.ltsBranch) ?? 0) + 1);
+  return [...counts.entries()].sort((a, b) => b[1] - a[1])[0]?.[0] ?? null;
+}
+
 function renderActivityTable(rows) {
+  const usualBranch = commonBranch(rows);
   const table = document.createElement("table");
   table.className = "stats-table activity-table";
   const tbody = document.createElement("tbody");
@@ -196,7 +205,7 @@ function renderActivityTable(rows) {
         <th>Package</th>
         <th>Last release</th>
         <th>Release date</th>
-        <th title="Commits on the default branch since the last tagged release">Commits since</th>
+        <th title="Commits on the LTS branch since the last release cut from it">Commits since</th>
         <th>Last commit</th>
       </tr>
     </thead>
@@ -206,22 +215,19 @@ function renderActivityTable(rows) {
   for (const p of rows) {
     const tr = document.createElement("tr");
     const releaseCell = p.lastReleaseTag
-      ? `<a href="${escapeHtml(p.lastReleaseUrl)}" target="_blank" rel="noopener">${escapeHtml(p.lastReleaseTag)}</a>`
+      ? p.lastReleaseUrl
+        ? `<a href="${escapeHtml(p.lastReleaseUrl)}" target="_blank" rel="noopener">${escapeHtml(p.lastReleaseTag)}</a>`
+        : escapeHtml(p.lastReleaseTag)
       : '<span class="badge badge-untagged">untagged</span>';
 
-    // Flag when the release was cut from a branch other than the repo's
-    // current default (e.g. a v18.0.1 release cut from v18/main on a repo
-    // whose default is the v17/main LTS branch) - the commit count below is
-    // against that release branch, not the default one.
-    const branchNote =
-      p.releaseBranch && p.releaseBranch !== p.defaultBranch
-        ? ` <span class="branch-note" title="Released from ${escapeHtml(p.releaseBranch)} - the repo's default branch is ${escapeHtml(p.defaultBranch)}">on ${escapeHtml(p.releaseBranch)}</span>`
-        : "";
+    const branchNote = p.ltsBranch && p.ltsBranch !== usualBranch
+      ? ` <span class="branch-note" title="Last release cut from ${escapeHtml(p.ltsBranch)}">on ${escapeHtml(p.ltsBranch)}</span>`
+      : "";
 
     const commitsCell =
       p.commitsSince === null
         ? "—"
-        : `<span title="${escapeHtml(String(p.commitsSince))} commit(s) on ${escapeHtml(p.releaseBranch ?? "")} since ${escapeHtml(p.lastReleaseTag ?? "")}">${p.commitsSince}</span>`;
+        : `<span title="${escapeHtml(String(p.commitsSince))} commit(s) on ${escapeHtml(p.ltsBranch ?? "")} since ${escapeHtml(p.lastReleaseTag ?? "")}">${p.commitsSince}</span>`;
 
     tr.innerHTML = `
       <td><a href="package.html?name=${encodeURIComponent(p.package)}">${escapeHtml(p.title)}</a></td>
@@ -261,7 +267,7 @@ async function loadActivity() {
 
     const { details, body } = section(
       "Commit activity",
-      "How far each package's default branch has drifted since its last tagged release"
+      "How far each package's LTS branch (e.g. v17/main) has drifted since the last release cut from it. Newer lines (v18, v19 pre-releases) aren't counted here."
     );
     body.appendChild(renderUntaggedNote(untagged));
     body.appendChild(renderActivityTable([...tagged, ...untagged]));

@@ -44,13 +44,20 @@ Categories listed there are shown in that order, before any unlisted categories 
 
 ## Activity page
 
-`activity.html` lists, per package, how many commits sit on the branch its last release was actually cut from, since that release — a quick way to spot packages that are overdue a release. Releases aren't always cut from the repo's current default branch: a package might default to an LTS branch (e.g. `v17/main`) while its latest tagged release shipped from a newer one (e.g. `v18.0.1` off `v18/main`) — comparing against the wrong branch would produce a meaningless count once the two have diverged. So for each package the fetch script:
+`activity.html` lists, per package, how many commits sit on its LTS branch since the last release cut from that branch — a quick way to spot packages that are overdue a release. The LTS branch is the repo's default branch (e.g. `v17/main`). Newer lines (`v18/main`, v19 pre-releases) are left out on purpose, so the counts aren't muddled by several versions in flight. For each package the fetch script:
 
-1. Fetches the most recent GitHub release (if any) and the repo's branches.
-2. Finds which branch that release's tag actually sits on — the branch where the tag is a direct ancestor, picking the closest one (fewest commits ahead) if more than one qualifies.
-3. Uses that branch (not necessarily the repo's `default_branch`) to get the commit count and last commit date.
+1. Fetches the repo's default branch and its GitHub releases.
+2. Picks the newest stable release whose major matches the branch (`v17/main` → 17.x; all stable releases for packages versioned independently of Umbraco) and whose tag is an ancestor of the branch.
+3. Counts the commits on the branch since that tag.
 
-The site flags a package with "on `<branch>`" next to its release when that release branch differs from the repo's current default, so it's clear at a glance when the two disagree. Packages whose repo has no GitHub release at all (no auto-release/tagging configured) are called out separately as "no tagged releases" instead of a commit count, since there's no tag to measure from.
+Packages on a different LTS branch from the rest get an "on `<branch>`" note. Packages with no matching release are called out as "no tagged releases".
+
+## Partner `.Issues` repos
+
+When a package sets `issuesRepo` (private code repo, public `*.Issues` repo):
+
+- Release links, the repo link and release notes point at the public repo. The private repo's notes are only used for versions with no public release (e.g. pre-releases).
+- Issues are counted from the public repo; PRs are counted from the code repo via `/pulls`, so the token needs pull-request read access there.
 
 ## Private repos
 
@@ -58,7 +65,7 @@ Release notes for private repos are fetched using a GitHub token and shown publi
 
 Setup:
 
-1. Create a fine-grained GitHub PAT scoped to `Contents: read` on the private repos listed in `data/packages.json`.
+1. Create a fine-grained GitHub PAT scoped to `Contents: read` and `Pull requests: read` on the private repos listed in `data/packages.json`.
 2. Add it as a repository secret named `RELEASES_GH_TOKEN` (Settings → Secrets and variables → Actions).
 
 ## Local development

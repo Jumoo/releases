@@ -90,6 +90,25 @@ async function fetchIssuesAndPrs(repo, buckets) {
   return latestUpdatedAt;
 }
 
+// PRs on a package whose issues live in a separate public `*.Issues` repo
+// are raised on the (private) code repo, so count them from there.
+async function fetchPulls(repo, buckets) {
+  let page = 1;
+  for (;;) {
+    const url = `https://api.github.com/repos/${repo}/pulls?state=all&per_page=100&page=${page}`;
+    const { json: pulls } = await fetchJson(url);
+    if (pulls.length === 0) break;
+
+    for (const pr of pulls) {
+      buckets.get(monthKey(pr.created_at)).prsOpened++;
+      if (pr.merged_at) buckets.get(monthKey(pr.merged_at)).prsMerged++;
+    }
+
+    if (pulls.length < 100) break;
+    page++;
+  }
+}
+
 // Weekly commit counts for the last 52 weeks - GitHub computes this
 // server-side and can return 202 (still generating) on a cold cache, so
 // retry a few times.
@@ -142,6 +161,7 @@ async function seedPackage(pkg) {
   const bucketsProxy = { get, has: () => true };
 
   const latestUpdatedAt = await fetchIssuesAndPrs(issuesRepo, bucketsProxy);
+  if (issuesRepo !== pkg.githubRepo) await fetchPulls(pkg.githubRepo, bucketsProxy);
   await fetchCommitActivity(pkg.githubRepo, bucketsProxy);
   fillGaps(buckets);
 

@@ -178,30 +178,47 @@ function normalizeVersion(tag) {
   return match ? match[1] : tag;
 }
 
+// Packages whose code repo is private publish their public-facing release
+// notes on the partner `*.Issues` repo (`issuesRepo`). Links and notes on the
+// site should point there, not at the private repo visitors can't open.
+function publicRepo(pkg) {
+  return pkg.issuesRepo ?? pkg.githubRepo;
+}
+
+function releasesByVersion(githubReleases) {
+  const map = new Map();
+  for (const gh of githubReleases) map.set(normalizeVersion(gh.tag), gh);
+  return map;
+}
+
 async function buildReleases(pkg) {
-  console.log(`Fetching ${pkg.nugetId} / ${pkg.githubRepo}...`);
-  const [nugetVersions, githubReleases] = await Promise.all([
+  const pubRepo = publicRepo(pkg);
+  console.log(`Fetching ${pkg.nugetId} / ${pkg.githubRepo}${pubRepo !== pkg.githubRepo ? ` (public: ${pubRepo})` : ""}...`);
+  const [nugetVersions, githubReleases, publicReleases] = await Promise.all([
     fetchNugetVersions(pkg),
     fetchGithubReleases(pkg.githubRepo),
+    pubRepo !== pkg.githubRepo ? fetchGithubReleases(pubRepo) : Promise.resolve([]),
   ]);
 
-  const releasesByVersion = new Map();
-  for (const gh of githubReleases) {
-    releasesByVersion.set(normalizeVersion(gh.tag), gh);
-  }
+  const codeByVersion = releasesByVersion(githubReleases);
+  const publicByVersion = releasesByVersion(publicReleases);
 
   return nugetVersions.map((nv) => {
-    const gh = releasesByVersion.get(nv.version);
+    // Prefer the public release; fall back to the code repo's (private)
+    // notes when no public one was published for this version.
+    const pub = publicByVersion.get(nv.version);
+    const code = codeByVersion.get(nv.version);
+    const gh = pub ?? code;
     return {
       package: pkg.nugetId,
       title: pkg.title || pkg.nugetId,
       category: pkg.category || "",
-      repo: pkg.githubRepo,
+      repo: pubRepo,
       version: nv.version,
       publishedAt: gh?.publishedAt ?? nv.published,
       nugetUrl: nv.nugetUrl,
-      githubUrl: gh?.htmlUrl ?? `https://github.com/${pkg.githubRepo}/releases`,
-      notes: gh?.body ?? null,
+      githubUrl: pub?.htmlUrl ?? (pubRepo === pkg.githubRepo ? code?.htmlUrl : null) ?? `https://github.com/${pubRepo}/releases`,
+      notes: pub?.body ?? code?.body ?? null,
       prerelease: gh?.prerelease ?? nv.version.includes("-"),
       dependencies: nv.dependencies,
     };
@@ -409,42 +426,13 @@ async function fetchGithubRepoInfo(repo) {
   }
 }
 
-// The most recent GitHub release (by publish date, including pre-releases -
-// unlike releases/latest, which skips pre-releases). Returns null for repos
-// that haven't tagged a GitHub release yet (no auto-release/tagging set up).
-async function fetchLatestGithubRelease(repo) {
-  try {
-    const releases = await fetchJson(
-      `https://api.github.com/repos/${repo}/releases?per_page=1`,
-      githubHeaders()
-    );
-    const r = releases[0];
-    if (!r) return null;
-    return { tag: r.tag_name, publishedAt: r.published_at, htmlUrl: r.html_url };
-  } catch (err) {
-    console.warn(`  GitHub latest release fetch failed for ${repo}: ${err.message}`);
-    return null;
-  }
-}
-
-async function fetchBranches(repo) {
-  try {
-    return await fetchJson(`https://api.github.com/repos/${repo}/branches?per_page=100`, githubHeaders());
-  } catch (err) {
-    console.warn(`  GitHub branches fetch failed for ${repo}: ${err.message}`);
-    return [];
-  }
-}
-
 async function fetchCompare(repo, base, head) {
   const url = `https://api.github.com/repos/${repo}/compare/${encodeURIComponent(base)}...${encodeURIComponent(head)}`;
   const res = await fetch(url, { headers: githubHeaders() });
   if (res.ok) return res.json();
 
-  // A tag and a mainline branch with unrelated histories (e.g. an orphaned
-  // branch, or a tag cut from a different mainline) 404 with "no common
-  // ancestor" - that's findReleaseBranch ruling out a candidate, not a
-  // fetch error, so don't warn about it.
+  // A tag cut from a different mainline with unrelated history 404s with
+  // "no common ancestor" - that's a candidate being ruled out, not an error.
   const body = await res.json().catch(() => null);
   if (res.status === 404 && /no common ancestor/i.test(body?.message ?? "")) {
     return null;
@@ -453,77 +441,80 @@ async function fetchCompare(repo, base, head) {
   return null;
 }
 
-// Only consider long-lived mainline branches ("main", "master", "v17/main",
-// etc.) as release branches. Short-lived branches (dependabot bumps, fix/*,
-// feature/*) often sit just a commit or two past an old tag purely because
-// they were cut recently and abandoned there - without this filter they'd
-// win the "fewest commits ahead" tie-break below even though they're not
-// where the package is actually maintained.
-function isMainlineBranch(name) {
-  return /^(main|master)$/i.test(name) || /^v?\d+(\.\d+)?\/(main|master)$/i.test(name);
+// The Umbraco major an LTS branch name carries ("v17/main" -> 17), or null
+// for a plain "main"/"master".
+function branchMajor(branch) {
+  const m = branch.match(/^v?(\d+)(?:\.\d+)?\//i);
+  return m ? Number(m[1]) : null;
 }
 
-// Releases aren't always cut from the repo's current default branch (e.g. a
-// package on an LTS default like v17/main can still ship a v18.0.1 release
-// off v18/main). Comparing a tag against the wrong branch produces a
-// meaningless commit count once the branches have diverged, so instead find
-// which mainline branch the tag actually sits on: the branch where the tag
-// is a direct ancestor (behind_by === 0), picking the one with the fewest
-// commits ahead if more than one qualifies (the most immediate/closest
-// branch).
-async function findReleaseBranch(repo, tag, branches) {
-  const candidates = await Promise.all(
-    branches.filter((b) => isMainlineBranch(b.name)).map(async (b) => {
-      const compare = await fetchCompare(repo, tag, b.name);
-      if (!compare || compare.behind_by !== 0) return null;
-      const lastCommit = compare.commits?.at(-1);
-      return {
-        branch: b.name,
-        aheadBy: compare.ahead_by ?? 0,
-        lastCommitDate: lastCommit?.commit?.committer?.date ?? lastCommit?.commit?.author?.date ?? null,
-      };
-    })
-  );
-  const found = candidates.filter(Boolean).sort((a, b) => a.aheadBy - b.aheadBy);
-  return found[0] ?? null;
+// How many candidate tags to try against the branch before giving up.
+const MAX_BASE_CANDIDATES = 5;
+
+// Finds the newest stable release cut from the LTS branch: tags whose major
+// matches the branch ("v17/main" -> 17.x), newest version first, taking the
+// first whose tag is a direct ancestor of the branch (behind_by === 0).
+// Newer majors (v18/main, v19 RCs) are left out on purpose - with several
+// lines in flight the activity table only measures the LTS line.
+async function findLtsBase(repo, branch, githubReleases) {
+  const major = branchMajor(branch);
+  const stable = githubReleases
+    .filter((r) => !r.prerelease)
+    .map((r) => ({ ...r, version: normalizeVersion(r.tag) }))
+    .filter((r) => /^\d+\.\d+\.\d+/.test(r.version))
+    .sort((a, b) => compareVersions(b.version, a.version));
+  // Packages versioned independently of Umbraco (e.g. uSync.Hangfire) have
+  // no release matching the branch major - fall back to all stable releases.
+  const sameMajor = stable.filter((r) => major === null || majorOf(r.version) === major);
+  const candidates = (sameMajor.length > 0 ? sameMajor : stable).slice(0, MAX_BASE_CANDIDATES);
+
+  for (const release of candidates) {
+    const compare = await fetchCompare(repo, release.tag, branch);
+    if (!compare || compare.behind_by !== 0) continue;
+    const lastCommit = compare.commits?.at(-1);
+    return {
+      release,
+      aheadBy: compare.ahead_by ?? 0,
+      lastCommitDate: lastCommit?.commit?.committer?.date ?? lastCommit?.commit?.author?.date ?? null,
+    };
+  }
+  return null;
 }
 
-// For each package, how far the branch its last release was actually cut
-// from has drifted since - surfaces packages that aren't set up with
-// auto-release/tagging (no releases at all) alongside ones that are just
-// due a release.
+// For each package, how many commits sit on its LTS branch (the repo's
+// default, e.g. v17/main) since the last release cut from that branch.
+// Packages with no release on that line are flagged as untagged.
 async function buildActivity(packages) {
   const out = [];
   for (const pkg of packages) {
     console.log(`Fetching activity for ${pkg.nugetId} / ${pkg.githubRepo}...`);
-    const [repoInfo, latestRelease, branches] = await Promise.all([
+    const pubRepo = publicRepo(pkg);
+    const [repoInfo, githubReleases, publicReleases] = await Promise.all([
       fetchGithubRepoInfo(pkg.githubRepo),
-      fetchLatestGithubRelease(pkg.githubRepo),
-      fetchBranches(pkg.githubRepo),
+      fetchGithubReleases(pkg.githubRepo),
+      pubRepo !== pkg.githubRepo ? fetchGithubReleases(pubRepo) : Promise.resolve([]),
     ]);
 
     if (!repoInfo) continue;
 
-    const releaseBranch = latestRelease
-      ? await findReleaseBranch(pkg.githubRepo, latestRelease.tag, branches)
-      : null;
+    const base = await findLtsBase(pkg.githubRepo, repoInfo.defaultBranch, githubReleases);
+    const publicRelease = base && releasesByVersion(publicReleases).get(base.release.version);
 
     out.push({
       package: pkg.nugetId,
       title: pkg.title || pkg.nugetId,
       category: pkg.category || "",
-      repo: pkg.githubRepo,
-      defaultBranch: repoInfo.defaultBranch,
-      lastReleaseTag: latestRelease?.tag ?? null,
-      lastReleaseDate: latestRelease?.publishedAt ?? null,
-      lastReleaseUrl: latestRelease?.htmlUrl ?? null,
-      releaseBranch: releaseBranch?.branch ?? null,
-      commitsSince: releaseBranch?.aheadBy ?? null,
-      // compare's commit list is empty when ahead_by is 0 (nothing to list),
-      // so fall back to the release date itself in that case.
+      repo: pubRepo,
+      ltsBranch: repoInfo.defaultBranch,
+      lastReleaseTag: base?.release.tag ?? null,
+      lastReleaseDate: base?.release.publishedAt ?? null,
+      lastReleaseUrl: publicRelease?.htmlUrl ?? (pubRepo === pkg.githubRepo ? base?.release.htmlUrl : null) ?? null,
+      commitsSince: base?.aheadBy ?? null,
+      // compare's commit list is empty when ahead_by is 0, so fall back to
+      // the release date itself in that case.
       lastCommitDate:
-        releaseBranch?.lastCommitDate ??
-        (releaseBranch?.aheadBy === 0 ? latestRelease?.publishedAt : null) ??
+        base?.lastCommitDate ??
+        (base?.aheadBy === 0 ? base.release.publishedAt : null) ??
         repoInfo.lastCommitDate,
     });
   }

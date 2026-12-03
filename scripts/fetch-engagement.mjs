@@ -119,6 +119,31 @@ async function fetchIssuesAndPrs(repo, windowStart, buckets) {
   }
 }
 
+// PRs on a package whose issues live in a separate public `*.Issues` repo
+// are raised on the (private) code repo, so they're counted from there via
+// /pulls (needs only pull-request read on the token, not issues read).
+// Sorted by most recently updated, so paging stops once past the window.
+async function fetchPulls(repo, windowStart, buckets) {
+  let page = 1;
+  for (;;) {
+    const url = `https://api.github.com/repos/${repo}/pulls?state=all&sort=updated&direction=desc&per_page=100&page=${page}`;
+    const { json: pulls } = await fetchJson(url);
+    if (pulls.length === 0) break;
+
+    for (const pr of pulls) {
+      const openedMonth = monthKey(pr.created_at);
+      if (buckets.has(openedMonth)) buckets.get(openedMonth).prsOpened++;
+      if (pr.merged_at) {
+        const mergedMonth = monthKey(pr.merged_at);
+        if (buckets.has(mergedMonth)) buckets.get(mergedMonth).prsMerged++;
+      }
+    }
+
+    if (pulls.length < 100 || pulls.at(-1).updated_at < windowStart) break;
+    page++;
+  }
+}
+
 // Weekly commit counts for the last 52 weeks - naturally covers (and
 // exceeds) WINDOW_MONTHS, so this is always a full replace of the window's
 // commit counts, never a partial one.
@@ -140,7 +165,8 @@ async function fetchCommitActivity(repo, buckets) {
   throw new Error(`gave up waiting on commit stats for ${repo}`);
 }
 
-const ISSUE_FIELDS = ["issuesOpened", "issuesClosed", "prsOpened", "prsMerged"];
+const ISSUE_FIELDS = ["issuesOpened", "issuesClosed"];
+const PR_FIELDS = ["prsOpened", "prsMerged"];
 const COMMIT_FIELDS = ["commits"];
 
 // Issues and commits are fetched independently so one failing (e.g. a token
@@ -159,8 +185,20 @@ async function refreshPackage(pkg, months) {
   try {
     await fetchIssuesAndPrs(issuesRepo, windowStart, buckets);
     refreshedFields.push(...ISSUE_FIELDS);
+    if (issuesRepo === pkg.githubRepo) refreshedFields.push(...PR_FIELDS);
   } catch (err) {
     console.warn(`  Failed to refresh issues for ${issuesRepo}: ${err.message}`);
+  }
+
+  // Split repos: PRs happen on the code repo, so add those on top of any
+  // the issues repo had.
+  if (issuesRepo !== pkg.githubRepo) {
+    try {
+      await fetchPulls(pkg.githubRepo, windowStart, buckets);
+      refreshedFields.push(...PR_FIELDS);
+    } catch (err) {
+      console.warn(`  Failed to refresh PRs for ${pkg.githubRepo}: ${err.message}`);
+    }
   }
 
   try {
