@@ -27,8 +27,8 @@ in 18.5.0.
     </item>
     <item>
       <title>uSync 19.0.0-rc3</title>
-      <link>https://github.com/KevinJump/uSync/releases/tag/v19.0.0-rc3</link>
-      <guid isPermaLink="true">https://github.com/KevinJump/uSync/releases/tag/v19.0.0-rc3</guid>
+      <link>https://github.com/Jumoo/uSync/releases/tag/v19.0.0-rc3</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/uSync/releases/tag/v19.0.0-rc3</guid>
       <pubDate>Tue, 01 Dec 2026 12:39:23 GMT</pubDate>
       <description><![CDATA[## What's Changed
 * Update uSync.Extend lock file for the Jumoo.Json bump (v18) by @KevinJump in https://github.com/KevinJump/uSync/pull/1292
@@ -322,8 +322,8 @@ tab, a Sync Check before you sync, and pushing deletes from the recycle bin.
     </item>
     <item>
       <title>uSync 18.3.4</title>
-      <link>https://github.com/KevinJump/uSync/releases/tag/v18.3.4</link>
-      <guid isPermaLink="true">https://github.com/KevinJump/uSync/releases/tag/v18.3.4</guid>
+      <link>https://github.com/Jumoo/uSync/releases/tag/v18.3.4</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/uSync/releases/tag/v18.3.4</guid>
       <pubDate>Mon, 30 Nov 2026 16:38:53 GMT</pubDate>
       <description><![CDATA[## What's Changed
 * Add uSync.Files and use it for the folder integrity health check by @KevinJump in https://github.com/KevinJump/uSync/pull/1294
@@ -348,8 +348,8 @@ tab, a Sync Check before you sync, and pushing deletes from the recycle bin.
     </item>
     <item>
       <title>uSync 17.6.4</title>
-      <link>https://github.com/KevinJump/uSync/releases/tag/v17.6.4</link>
-      <guid isPermaLink="true">https://github.com/KevinJump/uSync/releases/tag/v17.6.4</guid>
+      <link>https://github.com/Jumoo/uSync/releases/tag/v17.6.4</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/uSync/releases/tag/v17.6.4</guid>
       <pubDate>Mon, 30 Nov 2026 16:38:51 GMT</pubDate>
       <description><![CDATA[## What's Changed
 * Add uSync.Files and use it for the folder integrity health check by @KevinJump in https://github.com/KevinJump/uSync/pull/1294
@@ -478,8 +478,8 @@ The workflows that use it are in [usync-actions: docs/getting-started-deploy-cal
     </item>
     <item>
       <title>uSync 18.3.3</title>
-      <link>https://github.com/KevinJump/uSync/releases/tag/v18.3.3</link>
-      <guid isPermaLink="true">https://github.com/KevinJump/uSync/releases/tag/v18.3.3</guid>
+      <link>https://github.com/Jumoo/uSync/releases/tag/v18.3.3</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/uSync/releases/tag/v18.3.3</guid>
       <pubDate>Tue, 24 Nov 2026 14:43:24 GMT</pubDate>
       <description><![CDATA[## What's Changed
 * Skip the management API services when the back office is off by @KevinJump in https://github.com/KevinJump/uSync/pull/1296
@@ -636,8 +636,8 @@ The workflows that use it are in [usync-actions: docs/getting-started-deploy-cal
     </item>
     <item>
       <title>uSync 19.0.0-rc2</title>
-      <link>https://github.com/KevinJump/uSync/releases/tag/v19.0.0-rc2</link>
-      <guid isPermaLink="true">https://github.com/KevinJump/uSync/releases/tag/v19.0.0-rc2</guid>
+      <link>https://github.com/Jumoo/uSync/releases/tag/v19.0.0-rc2</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/uSync/releases/tag/v19.0.0-rc2</guid>
       <pubDate>Mon, 23 Nov 2026 11:37:34 GMT</pubDate>
       <description><![CDATA[## What's Changed
 * Refresh the README with new screenshots and setup notes by @KevinJump in https://github.com/KevinJump/uSync/pull/1214
@@ -704,8 +704,8 @@ The workflows that use it are in [usync-actions: docs/getting-started-deploy-cal
     </item>
     <item>
       <title>uSync 18.3.2</title>
-      <link>https://github.com/KevinJump/uSync/releases/tag/v18.3.2</link>
-      <guid isPermaLink="true">https://github.com/KevinJump/uSync/releases/tag/v18.3.2</guid>
+      <link>https://github.com/Jumoo/uSync/releases/tag/v18.3.2</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/uSync/releases/tag/v18.3.2</guid>
       <pubDate>Mon, 23 Nov 2026 11:37:32 GMT</pubDate>
       <description><![CDATA[## What's Changed
 * Refresh the README with new screenshots and setup notes by @KevinJump in https://github.com/KevinJump/uSync/pull/1214
@@ -761,8 +761,8 @@ The workflows that use it are in [usync-actions: docs/getting-started-deploy-cal
     </item>
     <item>
       <title>uSync 17.6.3</title>
-      <link>https://github.com/KevinJump/uSync/releases/tag/v17.6.3</link>
-      <guid isPermaLink="true">https://github.com/KevinJump/uSync/releases/tag/v17.6.3</guid>
+      <link>https://github.com/Jumoo/uSync/releases/tag/v17.6.3</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/uSync/releases/tag/v17.6.3</guid>
       <pubDate>Mon, 23 Nov 2026 11:28:46 GMT</pubDate>
       <description><![CDATA[## What's Changed
 * Refresh the README with new screenshots and setup notes by @KevinJump in https://github.com/KevinJump/uSync/pull/1214

@@ -20,7 +20,7 @@
     "version": "19.0.0-rc3",
     "publishedAt": "2026-12-01T12:39:23Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/19.0.0-rc3",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v19.0.0-rc3",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v19.0.0-rc3",
     "notes": "## What's Changed\n* Update uSync.Extend lock file for the Jumoo.Json bump (v18) by @KevinJump in https://github.com/KevinJump/uSync/pull/1292\n* Add uSync.Files and use it for the folder integrity health check by @KevinJump in https://github.com/KevinJump/uSync/pull/1294\n* Skip the management API services when the back office is off by @KevinJump in https://github.com/KevinJump/uSync/pull/1296\n* Merge v18/main into v19/main (2026-11-24) by @KevinJump in https://github.com/KevinJump/uSync/pull/1297\n* Update changelog for v18.3.3 release by @KevinJump in https://github.com/KevinJump/uSync/pull/1298\n* Add the missing 18.3.2 changelog entry by @KevinJump in https://github.com/KevinJump/uSync/pull/1299\n* Keep property changes when an import also moves the item by @KevinJump in https://github.com/KevinJump/uSync/pull/1301\n* Merge v17/main into v18/main (2026-11-26) by @KevinJump in https://github.com/KevinJump/uSync/pull/1302\n* Merge v18/main into v19/main (2026-11-26) by @KevinJump in https://github.com/KevinJump/uSync/pull/1303\n* Send recycle bin items as deletes, and delete content and media to the bin by @KevinJump in https://github.com/KevinJump/uSync/pull/1304\n* Rename uSync.Files to uSync.FolderChecks by @KevinJump in https://github.com/KevinJump/uSync/pull/1305\n* Show folder check details in the backoffice health check by @KevinJump in https://github.com/KevinJump/uSync/pull/1306\n* Merge v17/main into v18/main (2026-11-27) by @KevinJump in https://github.com/KevinJump/uSync/pull/1307\n* Merge v18/main into v19/main (2026-11-27) by @KevinJump in https://github.com/KevinJump/uSync/pull/1308\n* Show why a sync action failed in the dashboard by @KevinJump in https://github.com/KevinJump/uSync/pull/1309\n* Merge v17/main into v18/main (2026-11-27) by @KevinJump in https://github.com/KevinJump/uSync/pull/1310\n* Merge v18/main into v19/main (2026-11-27) by @KevinJump in https://github.com/KevinJump/uSync/pull/1311\n* Add segment mappers to translate content segment aliases by @KevinJump in https://github.com/KevinJump/uSync/pull/1312\n* Sort segment values by segment as well as culture by @KevinJump in https://github.com/KevinJump/uSync/pull/1313\n* Validate the action up front and log only the parsed value by @KevinJump in https://github.com/KevinJump/uSync/pull/1314\n* Report a delete of an item already in the recycle bin as no change by @KevinJump in https://github.com/KevinJump/uSync/pull/1315\n* Merge v17/main into v18/main (2026-11-30) by @KevinJump in https://github.com/KevinJump/uSync/pull/1316\n* Merge v18/main into v19/main (2026-11-30) by @KevinJump in https://github.com/KevinJump/uSync/pull/1317\n* Update changelog for v18.3.4 release by @KevinJump in https://github.com/KevinJump/uSync/pull/1318\n* Merge v18/main into v19/main (2026-12-01) by @KevinJump in https://github.com/KevinJump/uSync/pull/1319\n* Update changelog for v19.0.0-rc3 release by @KevinJump in https://github.com/KevinJump/uSync/pull/1320\n\n\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v19.0.0-rc2...v19.0.0-rc3",
     "prerelease": true,
     "umbracoMajor": 19
@@ -163,7 +163,7 @@
     "version": "18.3.4",
     "publishedAt": "2026-11-30T16:38:53Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/18.3.4",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v18.3.4",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v18.3.4",
     "notes": "## What's Changed\n* Add uSync.Files and use it for the folder integrity health check by @KevinJump in https://github.com/KevinJump/uSync/pull/1294\n* Add the missing 18.3.2 changelog entry by @KevinJump in https://github.com/KevinJump/uSync/pull/1299\n* Keep property changes when an import also moves the item by @KevinJump in https://github.com/KevinJump/uSync/pull/1301\n* Merge v17/main into v18/main (2026-11-26) by @KevinJump in https://github.com/KevinJump/uSync/pull/1302\n* Send recycle bin items as deletes, and delete content and media to the bin by @KevinJump in https://github.com/KevinJump/uSync/pull/1304\n* Rename uSync.Files to uSync.FolderChecks by @KevinJump in https://github.com/KevinJump/uSync/pull/1305\n* Show folder check details in the backoffice health check by @KevinJump in https://github.com/KevinJump/uSync/pull/1306\n* Merge v17/main into v18/main (2026-11-27) by @KevinJump in https://github.com/KevinJump/uSync/pull/1307\n* Show why a sync action failed in the dashboard by @KevinJump in https://github.com/KevinJump/uSync/pull/1309\n* Merge v17/main into v18/main (2026-11-27) by @KevinJump in https://github.com/KevinJump/uSync/pull/1310\n* Add segment mappers to translate content segment aliases by @KevinJump in https://github.com/KevinJump/uSync/pull/1312\n* Sort segment values by segment as well as culture by @KevinJump in https://github.com/KevinJump/uSync/pull/1313\n* Validate the action up front and log only the parsed value by @KevinJump in https://github.com/KevinJump/uSync/pull/1314\n* Report a delete of an item already in the recycle bin as no change by @KevinJump in https://github.com/KevinJump/uSync/pull/1315\n* Merge v17/main into v18/main (2026-11-30) by @KevinJump in https://github.com/KevinJump/uSync/pull/1316\n* Update changelog for v18.3.4 release by @KevinJump in https://github.com/KevinJump/uSync/pull/1318\n\n\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v18.3.3...v18.3.4",
     "prerelease": false,
     "umbracoMajor": 18
@@ -176,7 +176,7 @@
     "version": "17.6.4",
     "publishedAt": "2026-11-30T16:38:51Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/17.6.4",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v17.6.4",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v17.6.4",
     "notes": "## What's Changed\n* Add uSync.Files and use it for the folder integrity health check by @KevinJump in https://github.com/KevinJump/uSync/pull/1294\n* Keep property changes when an import also moves the item by @KevinJump in https://github.com/KevinJump/uSync/pull/1301\n* Send recycle bin items as deletes, and delete content and media to the bin by @KevinJump in https://github.com/KevinJump/uSync/pull/1304\n* Rename uSync.Files to uSync.FolderChecks by @KevinJump in https://github.com/KevinJump/uSync/pull/1305\n* Show folder check details in the backoffice health check by @KevinJump in https://github.com/KevinJump/uSync/pull/1306\n* Show why a sync action failed in the dashboard by @KevinJump in https://github.com/KevinJump/uSync/pull/1309\n* Add segment mappers to translate content segment aliases by @KevinJump in https://github.com/KevinJump/uSync/pull/1312\n* Sort segment values by segment as well as culture by @KevinJump in https://github.com/KevinJump/uSync/pull/1313\n* Validate the action up front and log only the parsed value by @KevinJump in https://github.com/KevinJump/uSync/pull/1314\n* Report a delete of an item already in the recycle bin as no change by @KevinJump in https://github.com/KevinJump/uSync/pull/1315\n\n\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v17.6.3...v17.6.4",
     "prerelease": false,
     "umbracoMajor": 17
@@ -241,7 +241,7 @@
     "version": "18.3.3",
     "publishedAt": "2026-11-24T14:43:24Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/18.3.3",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v18.3.3",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v18.3.3",
     "notes": "## What's Changed\n* Skip the management API services when the back office is off by @KevinJump in https://github.com/KevinJump/uSync/pull/1296\n* Update changelog for v18.3.3 release by @KevinJump in https://github.com/KevinJump/uSync/pull/1298\n\n\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v18.3.2...v18.3.3",
     "prerelease": false,
     "umbracoMajor": 18
@@ -358,7 +358,7 @@
     "version": "19.0.0-rc2",
     "publishedAt": "2026-11-23T11:37:34Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/19.0.0-rc2",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v19.0.0-rc2",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v19.0.0-rc2",
     "notes": "## What's Changed\n* Refresh the README with new screenshots and setup notes by @KevinJump in https://github.com/KevinJump/uSync/pull/1214\n* Bump vite from 8.3.5 to 8.3.6 in /uSync.History/history-client in the npm-dependencies group by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1216\n* Bump vite from 8.3.5 to 8.3.6 in /uSync.Backoffice.Management.Client/usync-assets in the npm-dependencies group by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1217\n* Bump the nuget-dependencies group with 3 updates by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1218\n* Bump Microsoft.SourceLink.GitHub from 10.0.404 to 11.0.100 by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1219\n* Merge v17/main into v18/main (2026-11-17) by @henryjump in https://github.com/KevinJump/uSync/pull/1222\n* Build on demand, scan CodeQL weekly, update Dependabot monthly by @KevinJump in https://github.com/KevinJump/uSync/pull/1224\n* Merge v17/main into v18/main (CI on demand) by @KevinJump in https://github.com/KevinJump/uSync/pull/1229\n* Merge v18/main into v19/main (CI on demand) by @KevinJump in https://github.com/KevinJump/uSync/pull/1231\n* Bump coverlet.collector from 8.0.1 to 10.1.1 by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1230\n* Bump vite-plugin-checker from 0.14.5 to 1.0.0 in /uSync.History/history-client by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1227\n* Bump the npm-dependencies group in /uSync.Backoffice.Management.Client/usync-assets with 3 updates by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1226\n* Bump the npm-dependencies group across 1 directory with 2 updates by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1225\n* Ignore signalr 11 and Clean majors in dependabot by @KevinJump in https://github.com/KevinJump/uSync/pull/1232\n* Merge v17/main into v18/main (2026-11-18) by @KevinJump in https://github.com/KevinJump/uSync/pull/1233\n* Merge v18/main into v19/main (2026-11-18) by @KevinJump in https://github.com/KevinJump/uSync/pull/1234\n* Compare content schedule dates against UTC by @KevinJump in https://github.com/KevinJump/uSync/pull/1251\n* uSync.History retention settings by @KevinJump in https://github.com/KevinJump/uSync/pull/1252\n* KeepTemplates: match site-only templates by whole alias by @KevinJump in https://github.com/KevinJump/uSync/pull/1254\n* Delete markers for dictionary item descendants by @KevinJump in https://github.com/KevinJump/uSync/pull/1253\n* Serializable payloads for uSync webhook events by @KevinJump in https://github.com/KevinJump/uSync/pull/1255\n* Merge v17/main into v18/main (2026-11-19) by @KevinJump in https://github.com/KevinJump/uSync/pull/1256\n* Merge v17/main into v18/main (2026-11-19) by @KevinJump in https://github.com/KevinJump/uSync/pull/1257\n* Merge v18/main into v19/main (2026-11-19) by @KevinJump in https://github.com/KevinJump/uSync/pull/1258\n* Document type round-trip regression tests by @KevinJump in https://github.com/KevinJump/uSync/pull/1259\n* Merge v17/main into v18/main (2026-11-19) by @KevinJump in https://github.com/KevinJump/uSync/pull/1260\n* Merge v18/main into v19/main (2026-11-19) by @KevinJump in https://github.com/KevinJump/uSync/pull/1261\n* Keep usync.once when the startup import has errors by @KevinJump in https://github.com/KevinJump/uSync/pull/1262\n* Startup import status in the key-value store plus a StartupStatus endpoint by @KevinJump in https://github.com/KevinJump/uSync/pull/1263\n* Results view: change-type summary, errors-only filter and search by @KevinJump in https://github.com/KevinJump/uSync/pull/1264\n* Add Time Machine (timeline) to the add-ons view by @KevinJump in https://github.com/KevinJump/uSync/pull/1265\n* Add import failed webhook event and summary counts to bulk webhook payloads by @KevinJump in https://github.com/KevinJump/uSync/pull/1266\n* Merge v17/main into v18/main (2026-11-20) by @KevinJump in https://github.com/KevinJump/uSync/pull/1267\n* Merge v18/main into v19/main (2026-11-20) by @KevinJump in https://github.com/KevinJump/uSync/pull/1268\n* Reduce disk IO and DB calls in save cleanup, export and preview by @KevinJump in https://github.com/KevinJump/uSync/pull/1269\n* Use the entity cache for mapper dependency lookups and reuse report nodes by @KevinJump in https://github.com/KevinJump/uSync/pull/1270\n* Skip the sibling name search for items under parents the import created by @KevinJump in https://github.com/KevinJump/uSync/pull/1271\n* Merge v17/main into v18/main (2026-11-21) by @KevinJump in https://github.com/KevinJump/uSync/pull/1272\n* Give mappers the entity cache from the mapper collection by @KevinJump in https://github.com/KevinJump/uSync/pull/1273\n* Merge v17/main into v18/main (2026-11-21) by @KevinJump in https://github.com/KevinJump/uSync/pull/1274\n* Merge v18/main into v19/main (2026-11-21) by @KevinJump in https://github.com/KevinJump/uSync/pull/1275\n* Report key conflicts clearly when Umbraco won't change a key by @KevinJump in https://github.com/KevinJump/uSync/pull/1276\n* Add KeyConflict: Map, an opt-in per-site key map by @KevinJump in https://github.com/KevinJump/uSync/pull/1277\n* Merge v17/main into v18/main (2026-11-21) by @KevinJump in https://github.com/KevinJump/uSync/pull/1278\n* Merge v18/main into v19/main (2026-11-21) by @KevinJump in https://github.com/KevinJump/uSync/pull/1279\n* Use CountChildren in the key map import test by @KevinJump in https://github.com/KevinJump/uSync/pull/1280\n* Merge v17/main into v18/main (2026-11-21) by @KevinJump in https://github.com/KevinJump/uSync/pull/1281\n* Merge v18/main into v19/main (2026-11-21) by @KevinJump in https://github.com/KevinJump/uSync/pull/1282\n* Cut allocations on the import, export and report paths by @KevinJump in https://github.com/KevinJump/uSync/pull/1283\n* Cut more allocations in xml merging, tracking and file loading by @KevinJump in https://github.com/KevinJump/uSync/pull/1284\n* Merge v17/main into v18/main (2026-11-21) by @KevinJump in https://github.com/KevinJump/uSync/pull/1285\n* Merge v18/main into v19/main (2026-11-21) by @KevinJump in https://github.com/KevinJump/uSync/pull/1286\n* Update Jumoo.Json to 18.0.4 by @KevinJump in https://github.com/KevinJump/uSync/pull/1287\n* Update Jumoo.Json to 19.0.0-rc2 by @KevinJump in https://github.com/KevinJump/uSync/pull/1288\n* Leave languages out of the key map by @KevinJump in https://github.com/KevinJump/uSync/pull/1289\n* Merge v17/main into v18/main (2026-11-23) by @KevinJump in https://github.com/KevinJump/uSync/pull/1290\n* Merge v18/main into v19/main (2026-11-23) by @KevinJump in https://github.com/KevinJump/uSync/pull/1291\n* Update uSync.Extend lock file for the Jumoo.Json bump (v19) by @KevinJump in https://github.com/KevinJump/uSync/pull/1293\n\n\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v19.0.0-rc1...v19.0.0-rc2",
     "prerelease": true,
     "umbracoMajor": 19
@@ -371,7 +371,7 @@
     "version": "18.3.2",
     "publishedAt": "2026-11-23T11:37:32Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/18.3.2",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v18.3.2",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v18.3.2",
     "notes": "## What's Changed\n* Refresh the README with new screenshots and setup notes by @KevinJump in https://github.com/KevinJump/uSync/pull/1214\n* Bump vite from 8.3.5 to 8.3.6 in /uSync.History/history-client in the npm-dependencies group by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1216\n* Bump vite from 8.3.5 to 8.3.6 in /uSync.Backoffice.Management.Client/usync-assets in the npm-dependencies group by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1217\n* Bump the nuget-dependencies group with 3 updates by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1218\n* Bump Microsoft.SourceLink.GitHub from 10.0.404 to 11.0.100 by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1219\n* Merge v17/main into v18/main (2026-11-17) by @henryjump in https://github.com/KevinJump/uSync/pull/1222\n* Build on demand, scan CodeQL weekly, update Dependabot monthly by @KevinJump in https://github.com/KevinJump/uSync/pull/1224\n* Merge v17/main into v18/main (CI on demand) by @KevinJump in https://github.com/KevinJump/uSync/pull/1229\n* Bump coverlet.collector from 8.0.1 to 10.1.1 by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1230\n* Bump vite-plugin-checker from 0.14.5 to 1.0.0 in /uSync.History/history-client by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1227\n* Bump the npm-dependencies group in /uSync.Backoffice.Management.Client/usync-assets with 3 updates by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1226\n* Bump the npm-dependencies group across 1 directory with 2 updates by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1225\n* Ignore signalr 11 and Clean majors in dependabot by @KevinJump in https://github.com/KevinJump/uSync/pull/1232\n* Merge v17/main into v18/main (2026-11-18) by @KevinJump in https://github.com/KevinJump/uSync/pull/1233\n* Compare content schedule dates against UTC by @KevinJump in https://github.com/KevinJump/uSync/pull/1251\n* uSync.History retention settings by @KevinJump in https://github.com/KevinJump/uSync/pull/1252\n* KeepTemplates: match site-only templates by whole alias by @KevinJump in https://github.com/KevinJump/uSync/pull/1254\n* Delete markers for dictionary item descendants by @KevinJump in https://github.com/KevinJump/uSync/pull/1253\n* Serializable payloads for uSync webhook events by @KevinJump in https://github.com/KevinJump/uSync/pull/1255\n* Merge v17/main into v18/main (2026-11-19) by @KevinJump in https://github.com/KevinJump/uSync/pull/1256\n* Merge v17/main into v18/main (2026-11-19) by @KevinJump in https://github.com/KevinJump/uSync/pull/1257\n* Document type round-trip regression tests by @KevinJump in https://github.com/KevinJump/uSync/pull/1259\n* Merge v17/main into v18/main (2026-11-19) by @KevinJump in https://github.com/KevinJump/uSync/pull/1260\n* Keep usync.once when the startup import has errors by @KevinJump in https://github.com/KevinJump/uSync/pull/1262\n* Startup import status in the key-value store plus a StartupStatus endpoint by @KevinJump in https://github.com/KevinJump/uSync/pull/1263\n* Results view: change-type summary, errors-only filter and search by @KevinJump in https://github.com/KevinJump/uSync/pull/1264\n* Add Time Machine (timeline) to the add-ons view by @KevinJump in https://github.com/KevinJump/uSync/pull/1265\n* Add import failed webhook event and summary counts to bulk webhook payloads by @KevinJump in https://github.com/KevinJump/uSync/pull/1266\n* Merge v17/main into v18/main (2026-11-20) by @KevinJump in https://github.com/KevinJump/uSync/pull/1267\n* Reduce disk IO and DB calls in save cleanup, export and preview by @KevinJump in https://github.com/KevinJump/uSync/pull/1269\n* Use the entity cache for mapper dependency lookups and reuse report nodes by @KevinJump in https://github.com/KevinJump/uSync/pull/1270\n* Skip the sibling name search for items under parents the import created by @KevinJump in https://github.com/KevinJump/uSync/pull/1271\n* Merge v17/main into v18/main (2026-11-21) by @KevinJump in https://github.com/KevinJump/uSync/pull/1272\n* Give mappers the entity cache from the mapper collection by @KevinJump in https://github.com/KevinJump/uSync/pull/1273\n* Merge v17/main into v18/main (2026-11-21) by @KevinJump in https://github.com/KevinJump/uSync/pull/1274\n* Report key conflicts clearly when Umbraco won't change a key by @KevinJump in https://github.com/KevinJump/uSync/pull/1276\n* Add KeyConflict: Map, an opt-in per-site key map by @KevinJump in https://github.com/KevinJump/uSync/pull/1277\n* Merge v17/main into v18/main (2026-11-21) by @KevinJump in https://github.com/KevinJump/uSync/pull/1278\n* Use CountChildren in the key map import test by @KevinJump in https://github.com/KevinJump/uSync/pull/1280\n* Merge v17/main into v18/main (2026-11-21) by @KevinJump in https://github.com/KevinJump/uSync/pull/1281\n* Cut allocations on the import, export and report paths by @KevinJump in https://github.com/KevinJump/uSync/pull/1283\n* Cut more allocations in xml merging, tracking and file loading by @KevinJump in https://github.com/KevinJump/uSync/pull/1284\n* Merge v17/main into v18/main (2026-11-21) by @KevinJump in https://github.com/KevinJump/uSync/pull/1285\n* Update Jumoo.Json to 18.0.4 by @KevinJump in https://github.com/KevinJump/uSync/pull/1287\n* Leave languages out of the key map by @KevinJump in https://github.com/KevinJump/uSync/pull/1289\n* Merge v17/main into v18/main (2026-11-23) by @KevinJump in https://github.com/KevinJump/uSync/pull/1290\n* Update uSync.Extend lock file for the Jumoo.Json bump (v18) by @KevinJump in https://github.com/KevinJump/uSync/pull/1292\n\n\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v18.3.1...v18.3.2",
     "prerelease": false,
     "umbracoMajor": 18
@@ -384,7 +384,7 @@
     "version": "17.6.3",
     "publishedAt": "2026-11-23T11:28:46Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/17.6.3",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v17.6.3",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v17.6.3",
     "notes": "## What's Changed\n* Refresh the README with new screenshots and setup notes by @KevinJump in https://github.com/KevinJump/uSync/pull/1214\n* Bump vite from 8.3.5 to 8.3.6 in /uSync.History/history-client in the npm-dependencies group by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1216\n* Bump vite from 8.3.5 to 8.3.6 in /uSync.Backoffice.Management.Client/usync-assets in the npm-dependencies group by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1217\n* Bump the nuget-dependencies group with 3 updates by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1218\n* Bump Microsoft.SourceLink.GitHub from 10.0.404 to 11.0.100 by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1219\n* Build on demand, scan CodeQL weekly, update Dependabot monthly by @KevinJump in https://github.com/KevinJump/uSync/pull/1224\n* Bump coverlet.collector from 8.0.1 to 10.1.1 by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1230\n* Bump vite-plugin-checker from 0.14.5 to 1.0.0 in /uSync.History/history-client by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1227\n* Bump the npm-dependencies group in /uSync.Backoffice.Management.Client/usync-assets with 3 updates by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1226\n* Bump the npm-dependencies group across 1 directory with 2 updates by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1225\n* Ignore signalr 11 and Clean majors in dependabot by @KevinJump in https://github.com/KevinJump/uSync/pull/1232\n* Compare content schedule dates against UTC by @KevinJump in https://github.com/KevinJump/uSync/pull/1251\n* uSync.History retention settings by @KevinJump in https://github.com/KevinJump/uSync/pull/1252\n* KeepTemplates: match site-only templates by whole alias by @KevinJump in https://github.com/KevinJump/uSync/pull/1254\n* Delete markers for dictionary item descendants by @KevinJump in https://github.com/KevinJump/uSync/pull/1253\n* Serializable payloads for uSync webhook events by @KevinJump in https://github.com/KevinJump/uSync/pull/1255\n* Document type round-trip regression tests by @KevinJump in https://github.com/KevinJump/uSync/pull/1259\n* Keep usync.once when the startup import has errors by @KevinJump in https://github.com/KevinJump/uSync/pull/1262\n* Startup import status in the key-value store plus a StartupStatus endpoint by @KevinJump in https://github.com/KevinJump/uSync/pull/1263\n* Results view: change-type summary, errors-only filter and search by @KevinJump in https://github.com/KevinJump/uSync/pull/1264\n* Add Time Machine (timeline) to the add-ons view by @KevinJump in https://github.com/KevinJump/uSync/pull/1265\n* Add import failed webhook event and summary counts to bulk webhook payloads by @KevinJump in https://github.com/KevinJump/uSync/pull/1266\n* Reduce disk IO and DB calls in save cleanup, export and preview by @KevinJump in https://github.com/KevinJump/uSync/pull/1269\n* Use the entity cache for mapper dependency lookups and reuse report nodes by @KevinJump in https://github.com/KevinJump/uSync/pull/1270\n* Skip the sibling name search for items under parents the import created by @KevinJump in https://github.com/KevinJump/uSync/pull/1271\n* Give mappers the entity cache from the mapper collection by @KevinJump in https://github.com/KevinJump/uSync/pull/1273\n* Report key conflicts clearly when Umbraco won't change a key by @KevinJump in https://github.com/KevinJump/uSync/pull/1276\n* Add KeyConflict: Map, an opt-in per-site key map by @KevinJump in https://github.com/KevinJump/uSync/pull/1277\n* Use CountChildren in the key map import test by @KevinJump in https://github.com/KevinJump/uSync/pull/1280\n* Cut allocations on the import, export and report paths by @KevinJump in https://github.com/KevinJump/uSync/pull/1283\n* Cut more allocations in xml merging, tracking and file loading by @KevinJump in https://github.com/KevinJump/uSync/pull/1284\n* Leave languages out of the key map by @KevinJump in https://github.com/KevinJump/uSync/pull/1289\n\n\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v17.6.2...v17.6.3",
     "prerelease": false,
     "umbracoMajor": 17
@@ -709,7 +709,7 @@
     "version": "19.0.0-rc1",
     "publishedAt": "2026-11-12T12:45:16Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/19.0.0-rc1",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v19.0.0-rc1",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v19.0.0-rc1",
     "notes": "Release candidate of uSync for Umbraco 19. It's built against Umbraco 19.0.0-rc1 on .NET 11.\n\n> [!WARNING]\n> This is a release candidate for testing against Umbraco 19.0.0-rc1. Don't run it on a production site.\n\n## Changes\n\nIncludes everything in 18.2.1, 18.3.0 and 18.3.1, merged forward from `v18/main`. See those releases for details.\n\n- Built against Umbraco 19.0.0-rc1 and Jumoo.Json 19.0.0-rc1.\n\nThe `@jumoo/usync` npm package is published under the `next-19` tag.\n\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v19.0.0-beta01...v19.0.0-rc1\n",
     "prerelease": true,
     "umbracoMajor": 19
@@ -1086,7 +1086,7 @@
     "version": "17.6.2",
     "publishedAt": "2026-11-09T10:51:21Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/17.6.2",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v17.6.2",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v17.6.2",
     "notes": "## What's Changed\n* Don't throw when a dependency lookup tries a non-container key as a folder by @KevinJump in https://github.com/KevinJump/uSync/pull/1202\n* Read the incoming template in a content preview from the file by @KevinJump in https://github.com/KevinJump/uSync/pull/1203\n* Label file groups in reports, and don't head a file change 'No changes' by @KevinJump in https://github.com/KevinJump/uSync/pull/1204\n* Name failed imports after the item, not its file by @KevinJump in https://github.com/KevinJump/uSync/pull/1205\n* Bump eslint from 10.13.0 to 10.14.0 in /uSync.Backoffice.Management.Client/usync-assets in the npm-dependencies group by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1201\n\n\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v17.6.1...v17.6.2",
     "prerelease": false,
     "umbracoMajor": 17
@@ -1203,7 +1203,7 @@
     "version": "18.3.1",
     "publishedAt": "2026-11-07T21:12:40Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/18.3.1",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v18.3.1",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v18.3.1",
     "notes": "## What's Changed\n* Let callers choose where item previews come from by @KevinJump in https://github.com/KevinJump/uSync/pull/1192\n* Preview with the handler set the import uses by @KevinJump in https://github.com/KevinJump/uSync/pull/1193\n* Let callers set the preview's side headlines by @KevinJump in https://github.com/KevinJump/uSync/pull/1194\n* Source on the left and side colours in the item previews by @KevinJump in https://github.com/KevinJump/uSync/pull/1195\n* Don't throw when a dependency lookup tries a non-container key as a folder by @KevinJump in https://github.com/KevinJump/uSync/pull/1202\n* Read the incoming template in a content preview from the file by @KevinJump in https://github.com/KevinJump/uSync/pull/1203\n* Label file groups in reports, and don't head a file change 'No changes' by @KevinJump in https://github.com/KevinJump/uSync/pull/1204\n* Name failed imports after the item, not its file by @KevinJump in https://github.com/KevinJump/uSync/pull/1205\n* Bump eslint from 10.13.0 to 10.14.0 in /uSync.Backoffice.Management.Client/usync-assets in the npm-dependencies group by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1201\n* Merge v17/main into v18/main (2026-11-07) by @KevinJump in https://github.com/KevinJump/uSync/pull/1206\n* Resync usync-assets package-lock.json (v18) by @KevinJump in https://github.com/KevinJump/uSync/pull/1208\n* Update changelog for v18.3.1 release by @KevinJump in https://github.com/KevinJump/uSync/pull/1210\n\n\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v18.3.0...v18.3.1",
     "prerelease": false,
     "umbracoMajor": 18
@@ -1268,7 +1268,7 @@
     "version": "13.4.0-final",
     "publishedAt": "2026-11-04T12:27:10Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/13.4.0-final",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v13.4.0-final",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v13.4.0-final",
     "notes": "This is a final release of uSync for Umbraco v13. It rolls up the fixes made since v13.3.2.\n\nIt is marked as a pre-release (`-final`), so NuGet won't pick it as the default update. If you're on Umbraco v13 and want these fixes, install `13.4.0-final` explicitly.\n\n## What's Changed\n* Check \"ShouldImport\" on all report steps by @KevinJump in https://github.com/KevinJump/uSync/pull/817\n* Use `Clear(key)` instead of `ClearByKey(key)` for exact-key cache removal by @AndersKaae in https://github.com/KevinJump/uSync/pull/1022\n* Make the bad file name list configurable (`AdditionalBadNames`, `IncludeWindowsReservedNames`) by @NikRimington in https://github.com/KevinJump/uSync/pull/1084\n* Fix content import ordering overflowing past 1000 siblings (mis-parented nodes) by @AndersKaae in https://github.com/KevinJump/uSync/pull/1118\n* Keep JSON booleans and numbers in block values as they are by @KevinJump in https://github.com/KevinJump/uSync/pull/1196\n* Match content and media by name when the name has spaces or symbols by @KevinJump in https://github.com/KevinJump/uSync/pull/1197 and https://github.com/KevinJump/uSync/pull/1199\n\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v13.3.2...v13.4.0-final\n",
     "prerelease": true,
     "umbracoMajor": 13
@@ -1281,7 +1281,7 @@
     "version": "17.6.1",
     "publishedAt": "2026-11-03T16:41:14Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/17.6.1",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v17.6.1",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v17.6.1",
     "notes": "## What's Changed\n* Let callers choose where item previews come from by @KevinJump in https://github.com/KevinJump/uSync/pull/1192\n* Preview with the handler set the import uses by @KevinJump in https://github.com/KevinJump/uSync/pull/1193\n* Let callers set the preview's side headlines by @KevinJump in https://github.com/KevinJump/uSync/pull/1194\n* Source on the left and side colours in the item previews by @KevinJump in https://github.com/KevinJump/uSync/pull/1195\n\n\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v17.6.0...v17.6.1",
     "prerelease": false,
     "umbracoMajor": 17
@@ -1333,7 +1333,7 @@
     "version": "18.3.0",
     "publishedAt": "2026-11-03T12:08:26Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/18.3.0",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v18.3.0",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v18.3.0",
     "notes": "## What's Changed\n* Preview content and media imports with the real property editors by @KevinJump in https://github.com/KevinJump/uSync/pull/1168\n* Move the backoffice clients to configureClient by @KevinJump in https://github.com/KevinJump/uSync/pull/1186\n* Merge v17/main into v18/main (2026-11-02) by @KevinJump in https://github.com/KevinJump/uSync/pull/1187\n* Preview data type and content type imports with the real property editors by @KevinJump in https://github.com/KevinJump/uSync/pull/1166\n* Return a failed preview instead of a 500 when the dry run throws by @KevinJump in https://github.com/KevinJump/uSync/pull/1189\n* Merge v17/main into v18/main (2026-11-03) by @KevinJump in https://github.com/KevinJump/uSync/pull/1190\n* Update changelog for v18.3.0 release by @KevinJump in https://github.com/KevinJump/uSync/pull/1191\n\n\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v18.2.1...v18.3.0",
     "prerelease": false,
     "umbracoMajor": 18
@@ -1463,7 +1463,7 @@
     "version": "18.2.1",
     "publishedAt": "2026-11-01T21:48:00Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/18.2.1",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v18.2.1",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v18.2.1",
     "notes": "## Release notes\n\n- **The uSync API now needs the uSync section.** The API uses the uSync section policy, so a user without that section can no longer call it (#1157).\n- **Culture and segment limited exports keep the right values.** Invariant items no longer lose their values, cleared culture values now sync, and values from other cultures or segments no longer leak in (#1183).\n- **Partial exports only claim shared values when they contain them.** `DefaultValues` is no longer stamped without the shared values (#1180).\n- **Items with a clean marker stay in the import order.** Deleting at the root could otherwise stop those items importing (#1182).\n- **Member type compositions now import** (#1149).\n- **Export all skips content outside the Include paths** (#1176).\n- **SignalR respects client negotiation settings** (#1169).\n- **Blueprint folder names can contain spaces** (#1153).\n\n## What's Changed\n* Publish @jumoo/usync to npmjs.org with trusted publishing by @KevinJump in https://github.com/KevinJump/uSync/pull/1143\n* Merge v17/main into v18/main (2026-10-26) by @KevinJump in https://github.com/KevinJump/uSync/pull/1146\n* Show 18.x as the dashboard version fallback on v18 by @henryjump in https://github.com/KevinJump/uSync/pull/1148\n* Import member type compositions (#1149) by @KevinJump in https://github.com/KevinJump/uSync/pull/1151\n* Keep the spaces in a blueprint folder name created on import by @KevinJump in https://github.com/KevinJump/uSync/pull/1153\n* Merge v17/main into v18/main (2026-10-28) by @KevinJump in https://github.com/KevinJump/uSync/pull/1154\n* Secure the uSync API with the uSync section policy by @KevinJump in https://github.com/KevinJump/uSync/pull/1157\n* Label PRs with their expected release (v17) by @KevinJump in https://github.com/KevinJump/uSync/pull/1159\n* Forward the release label workflow from v17 into v18 by @KevinJump in https://github.com/KevinJump/uSync/pull/1160\n* fix: respect SignalR skip client negotiation setting by @timoschraa in https://github.com/KevinJump/uSync/pull/1169\n* Merge v17/main into v18/main (2026-10-29) by @KevinJump in https://github.com/KevinJump/uSync/pull/1171\n* Bump actions/checkout from 4 to 7 by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1167\n* Bump Microsoft.SourceLink.GitHub from 10.0.402 to 10.0.403 by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1147\n* Bump vite from 8.3.4 to 8.3.5 in /uSync.History/history-client in the npm-dependencies group across 1 directory by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1145\n* Bump vite from 8.3.4 to 8.3.5 in /uSync.Backoffice.Management.Client/usync-assets in the npm-dependencies group across 1 directory by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1144\n* Merge v17/main into v18/main (2026-10-30) by @KevinJump in https://github.com/KevinJump/uSync/pull/1173\n* Add regression tests for CreateOnly content in reports by @KevinJump in https://github.com/KevinJump/uSync/pull/1175\n* Skip content outside the Include paths on export all by @KevinJump in https://github.com/KevinJump/uSync/pull/1176\n* Merge v17/main into v18/main (2026-10-30) by @KevinJump in https://github.com/KevinJump/uSync/pull/1177\n* Add regression tests for tab alias clashes and line endings by @KevinJump in https://github.com/KevinJump/uSync/pull/1179\n* Keep items that have a clean marker in the import order by @KevinJump in https://github.com/KevinJump/uSync/pull/1182\n* Only stamp DefaultValues when shared values are written by @johnkhigginson in https://github.com/KevinJump/uSync/pull/1181\n* Stop partial exports losing or misplacing property values by @KevinJump in https://github.com/KevinJump/uSync/pull/1184\n* Merge v17/main into v18/main (2026-11-01) by @KevinJump in https://github.com/KevinJump/uSync/pull/1185\n\n## New Contributors\n* @timoschraa made their first contribution in https://github.com/KevinJump/uSync/pull/1169\n* @johnkhigginson made their first contribution in https://github.com/KevinJump/uSync/pull/1181\n\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v18.2.0...v18.2.1\n",
     "prerelease": false,
     "umbracoMajor": 18
@@ -1476,7 +1476,7 @@
     "version": "17.5.2",
     "publishedAt": "2026-11-01T21:41:37Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/17.5.2",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v17.5.2",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v17.5.2",
     "notes": "## Release notes\n\nSupports Umbraco 17.3 to 17.8.\n\n- **Culture and segment limited exports keep the right values.** Invariant items no longer lose their values, cleared culture values now sync, and values from other cultures or segments no longer leak in (#1183).\n- **Partial exports only claim shared values when they contain them.** `DefaultValues` is no longer stamped without the shared values (#1180).\n- **Items with a clean marker stay in the import order.** Deleting at the root could otherwise stop those items importing (#1182).\n- **Export all skips content outside the Include paths** (#1176).\n- **SignalR respects client negotiation settings** (#1169).\n- **Blueprint folder names can contain spaces** (#1153).\n\n## What's Changed\n* Keep the spaces in a blueprint folder name created on import by @KevinJump in https://github.com/KevinJump/uSync/pull/1153\n* Label PRs with their expected release (v17) by @KevinJump in https://github.com/KevinJump/uSync/pull/1159\n* fix: respect SignalR skip client negotiation setting by @timoschraa in https://github.com/KevinJump/uSync/pull/1169\n* Bump actions/checkout from 4 to 7 by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1167\n* Bump Microsoft.SourceLink.GitHub from 10.0.402 to 10.0.403 by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1147\n* Bump vite from 8.3.4 to 8.3.5 in /uSync.History/history-client in the npm-dependencies group across 1 directory by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1145\n* Bump vite from 8.3.4 to 8.3.5 in /uSync.Backoffice.Management.Client/usync-assets in the npm-dependencies group across 1 directory by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1144\n* Add regression tests for CreateOnly content in reports by @KevinJump in https://github.com/KevinJump/uSync/pull/1175\n* Skip content outside the Include paths on export all by @KevinJump in https://github.com/KevinJump/uSync/pull/1176\n* Add regression tests for tab alias clashes and line endings by @KevinJump in https://github.com/KevinJump/uSync/pull/1179\n* Keep items that have a clean marker in the import order by @KevinJump in https://github.com/KevinJump/uSync/pull/1182\n* Only stamp DefaultValues when shared values are written by @johnkhigginson in https://github.com/KevinJump/uSync/pull/1181\n* Stop partial exports losing or misplacing property values by @KevinJump in https://github.com/KevinJump/uSync/pull/1184\n\n## New Contributors\n* @timoschraa made their first contribution in https://github.com/KevinJump/uSync/pull/1169\n* @johnkhigginson made their first contribution in https://github.com/KevinJump/uSync/pull/1181\n\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v17.5.1...v17.5.2\n",
     "prerelease": false,
     "umbracoMajor": 17
@@ -1580,7 +1580,7 @@
     "version": "19.0.0-beta01",
     "publishedAt": "2026-10-28T17:03:19Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/19.0.0-beta01",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v19.0.0-beta01",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v19.0.0-beta01",
     "notes": "This is the first beta of uSync for Umbraco v19. It's built against Umbraco 19.0.0-beta1 on .NET 11.\n\n> [!WARNING]\n> This is a beta for testing against the Umbraco 19 betas. Don't run it on a production site.\n\n## Changes\n\n### uSync has its own Synchronisation section\n\nuSync now opens in its own **Synchronisation** section instead of the Settings tree.\n\n![The uSync dashboard in the Synchronisation section](https://github.com/KevinJump/uSync/releases/download/v19.0.0-beta01/usync19-section.png)\n\n- On first boot, uSync gives the new section to the **Administrators** group. Other groups don't get it automatically, so add it to any group that needs uSync (Users > User groups > Sections).\n- Users who don't have the section but do have **Settings** still see uSync in the Settings tree.\n- To go back to the old layout, set `uSync:Settings:MoveToSection` to `false`.\n- The uSync API now uses the same check. A user needs the Settings or Synchronisation section to call it. Before, any user with the Content section could call it. (#1156)\n\n### Migrating old editors as you copy a legacy folder\n\nWhen uSync finds a folder from an earlier version (e.g. `uSync/v18`), the Migrate tab lets you copy it into `uSync/v19`:\n\n![The Migrate tab showing a legacy uSync/v18 folder](https://github.com/KevinJump/uSync/releases/download/v19.0.0-beta01/usync19-migrate-tab.png)\n\nUmbraco 19 replaces some editors, and the copy can now migrate them. The dialog lists the migrations that apply to your files and how many data types each one changes. You choose which ones run:\n\n![The copy dialog listing the Multi Node Tree Picker, single media picker and single dropdown migrations](https://github.com/KevinJump/uSync/releases/download/v19.0.0-beta01/usync19-migrate-modal.png)\n\n- **Multi Node Tree Pickers** move to the Document, Media or Member picker that matches the tree they pick from. Start node, dynamic root, allowed types and min/max items carry over, and stored media values are converted to the media picker format.\n- **Single media pickers** (a Media Picker that doesn't allow multiple items) move to the new Single Media Picker.\n- **Single dropdowns** move to the new Single Dropdown.\n\nThe migrations rewrite the files as they're copied, so the import that follows is a normal import. The editor changes, so templates and models will see a different model type. Values inside blocks and rich text aren't converted yet. (#1155)\n\n### Importing pre-v19 data type config\n\nImporting data types from older files (without the Migrate tab) now follows Umbraco 19's own migration. The config is updated and, where the config calls for it, the data type moves onto the new editor (e.g. a Media Picker with `multiple: false` becomes a Single Media Picker). The new v19 picker editors also have their own value and dependency mappers.\n\n### Other changes\n\n- Imports run as the user who started them, or the background user. Content is saved and published as the writer in the file, or the importing user, rather than always the super user.\n- Segment values sync as overrides of their culture. Duplicate block expose entries in old segment-era values are cleaned up on import.\n- A content schedule's invariant-for-variant flag is now exported and imported.\n- Library elements used in blocks are tracked as dependencies.\n- Blueprints are exported again when they or their folder are moved. Importing a blueprint for a content type that can't have blueprints now fails with a clear message.\n- Publish failure messages name the properties that failed validation.\n- SignalR and the uSync API accept Umbraco 19's cookie-based backoffice login.\n- `@jumoo/usync` (the client types other packages build against) is now published to npmjs.org. v19 prereleases use the `next-19` tag. (#1143)\n\n## Breaking\n\n- Members marked obsolete for removal in v18 or v19 have been removed. If your code builds on uSync's services, handlers, mappers or serializers, check the [changelog](https://github.com/KevinJump/uSync/blob/v19/main/CHANGELOG.md) for the full list and their replacements. Members marked for v20 are still there. (#1161)\n\n## Known issues\n\n- uSync still uses `Constants.Security.SuperUserId`, which Umbraco 19 marks obsolete. It works on 19.0.0-beta1 and will be updated in a later release. (#1162)\n\n## What's Changed\n* Publish @jumoo/usync to npmjs.org with trusted publishing by @KevinJump in https://github.com/KevinJump/uSync/pull/1143\n* Merge v17/main into v18/main (2026-10-26) by @KevinJump in https://github.com/KevinJump/uSync/pull/1146\n* Show 18.x as the dashboard version fallback on v18 by @henryjump in https://github.com/KevinJump/uSync/pull/1148\n* Migrate deprecated editors in the legacy flow by @KevinJump in https://github.com/KevinJump/uSync/pull/1155\n* Show uSync in its own section by default by @KevinJump in https://github.com/KevinJump/uSync/pull/1156\n* Label PRs with their expected release by @KevinJump in https://github.com/KevinJump/uSync/pull/1158\n* Remove members marked obsolete for v18 and v19 by @KevinJump in https://github.com/KevinJump/uSync/pull/1161\n\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v18.2.0...v19.0.0-beta01\n",
     "prerelease": true,
     "umbracoMajor": 19
@@ -1593,7 +1593,7 @@
     "version": "17.5.1",
     "publishedAt": "2026-10-28T11:28:13Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/17.5.1",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v17.5.1",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v17.5.1",
     "notes": "## Release notes\n\nSupports Umbraco 17.3 to 17.8.\n\n- **Member type compositions now import.** Member types lost their compositions on import, with no error reported (#1149).\n\n## What's Changed\n* Publish @jumoo/usync to npmjs.org with trusted publishing by @KevinJump in https://github.com/KevinJump/uSync/pull/1143\n* Import member type compositions (#1149) by @KevinJump in https://github.com/KevinJump/uSync/pull/1151\n\n\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v17.5.0...v17.5.1\n",
     "prerelease": false,
     "umbracoMajor": 17
@@ -1710,7 +1710,7 @@
     "version": "18.2.0",
     "publishedAt": "2026-10-26T15:30:35Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/18.2.0",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v18.2.0",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v18.2.0",
     "notes": "## What's Changed\n* Add Playwright end-to-end tests for the uSync dashboard by @KevinJump in https://github.com/KevinJump/uSync/pull/1111\n* Correct the nightly feed checkout comment by @KevinJump in https://github.com/KevinJump/uSync/pull/1114\n* Correct the nightly feed checkout comment by @KevinJump in https://github.com/KevinJump/uSync/pull/1115\n* Clean up the uSync swagger doc: ImportSingle response and setting defaults by @KevinJump in https://github.com/KevinJump/uSync/pull/1116\n* Use Clear(key) for exact-key cache removal by @KevinJump in https://github.com/KevinJump/uSync/pull/1117\n* Fix import ordering overflow past 1000 siblings by @KevinJump in https://github.com/KevinJump/uSync/pull/1119\n* Merge v17/main into v18/main (2026-10-13) by @KevinJump in https://github.com/KevinJump/uSync/pull/1120\n* Bump source-map-js from 1.2.1 to 1.2.2 in /uSync.History/history-client by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1112\n* Bump prosemirror-view from 1.41.9 to 1.42.6 in /uSync.History/history-client by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1113\n* Bump dompurify and monaco-editor in /uSync.History/history-client by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1109\n* Bump source-map-js from 1.2.1 to 1.2.2 in /uSync.Backoffice.Management.Client/usync-assets by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1121\n* Merge v17/main into v18/main (2026-10-13) by @KevinJump in https://github.com/KevinJump/uSync/pull/1122\n* Match URL-encoded localLink tags in RTE dependencies by @KevinJump in https://github.com/KevinJump/uSync/pull/1133\n* Log the server role at startup and document 17.8 election by @KevinJump in https://github.com/KevinJump/uSync/pull/1134\n* Reconnect the uSync SignalR hub automatically by @KevinJump in https://github.com/KevinJump/uSync/pull/1135\n* Clean URL alias rows for the old key on a content key change by @KevinJump in https://github.com/KevinJump/uSync/pull/1136\n* Bump actions/checkout from 4 to 7 by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1123\n* Bump the nuget-dependencies group with 4 updates by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1131\n* Bump the npm-dependencies group in /uSync.Backoffice.Management.Client/usync-assets with 5 updates by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1124\n* Bump the npm-dependencies group in /uSync.History/history-client with 4 updates by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1125\n* Bump @rollup/plugin-node-resolve from 15.3.1 to 16.0.3 in /uSync.History/history-client by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1128\n* Bump vite-plugin-dts from 4.5.4 to 5.1.2 in /uSync.Backoffice.Management.Client/usync-assets by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1126\n* Bump chalk from 5.6.2 to 6.0.1 in /uSync.History/history-client by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1127\n* Bump eslint from 10.12.0 to 10.13.0 in /uSync.Backoffice.Management.Client/usync-assets in the npm-dependencies group by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1138\n* Merge v17/main into v17/17.5.0 by @KevinJump in https://github.com/KevinJump/uSync/pull/1139\n* uSync 17.5.0: Umbraco 17.8 readiness by @KevinJump in https://github.com/KevinJump/uSync/pull/1137\n* Bump dompurify from 3.4.15 to 3.4.17 in /uSync.Backoffice.Management.Client/usync-assets by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1140\n* Bump dompurify from 3.4.16 to 3.4.17 in /uSync.History/history-client by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1141\n* Merge v17/main into v18/main (2026-10-26) by @KevinJump in https://github.com/KevinJump/uSync/pull/1142\n\n\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v18.1.5...v18.2.0",
     "prerelease": false,
     "umbracoMajor": 18
@@ -1931,7 +1931,7 @@
     "version": "17.5.0",
     "publishedAt": "2026-10-26T11:30:52Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/17.5.0",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v17.5.0",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v17.5.0",
     "notes": "## Release notes\n\nSupports Umbraco 17.3 to 17.8.\n\n- **Umbraco 17.8: startup import on load-balanced sites.** From Umbraco 17.8 the server role is elected before uSync's startup import. On a load-balanced site using Umbraco's default election, `ImportAtStartup` now runs only on the elected SchedulingPublisher (or a Single server), not on every server. Sites that pin every server to SchedulingPublisher with a custom `IServerRoleAccessor` are unaffected. uSync now logs the server role on startup.\n- **Rich text dependencies** now include links written as `%7BlocalLink:…%7D` (URL-encoded braces).\n- **Live progress reconnects** after a server restart or network drop.\n- **Key changes** now also remove the old key's URL alias rows.\n\n## What's Changed\n* Build once, on Linux, in the prerelease, release and PR workflows by @KevinJump in https://github.com/KevinJump/uSync/pull/1105\n* Stamp the nightly version as the informational version in prerelease builds by @KevinJump in https://github.com/KevinJump/uSync/pull/1107\n* Add Playwright end-to-end tests for the uSync dashboard by @KevinJump in https://github.com/KevinJump/uSync/pull/1111\n* Correct the nightly feed checkout comment by @KevinJump in https://github.com/KevinJump/uSync/pull/1114\n* Clean up the uSync swagger doc: ImportSingle response and setting defaults by @KevinJump in https://github.com/KevinJump/uSync/pull/1116\n* Use Clear(key) for exact-key cache removal by @KevinJump in https://github.com/KevinJump/uSync/pull/1117\n* Fix import ordering overflow past 1000 siblings by @KevinJump in https://github.com/KevinJump/uSync/pull/1119\n* Bump source-map-js from 1.2.1 to 1.2.2 in /uSync.History/history-client by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1112\n* Bump prosemirror-view from 1.41.9 to 1.42.6 in /uSync.History/history-client by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1113\n* Bump dompurify and monaco-editor in /uSync.History/history-client by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1109\n* Bump source-map-js from 1.2.1 to 1.2.2 in /uSync.Backoffice.Management.Client/usync-assets by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1121\n* Match URL-encoded localLink tags in RTE dependencies by @KevinJump in https://github.com/KevinJump/uSync/pull/1133\n* Log the server role at startup and document 17.8 election by @KevinJump in https://github.com/KevinJump/uSync/pull/1134\n* Reconnect the uSync SignalR hub automatically by @KevinJump in https://github.com/KevinJump/uSync/pull/1135\n* Clean URL alias rows for the old key on a content key change by @KevinJump in https://github.com/KevinJump/uSync/pull/1136\n* Bump actions/checkout from 4 to 7 by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1123\n* Bump the nuget-dependencies group with 4 updates by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1131\n* Bump the npm-dependencies group in /uSync.Backoffice.Management.Client/usync-assets with 5 updates by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1124\n* Bump the npm-dependencies group in /uSync.History/history-client with 4 updates by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1125\n* Bump @rollup/plugin-node-resolve from 15.3.1 to 16.0.3 in /uSync.History/history-client by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1128\n* Bump vite-plugin-dts from 4.5.4 to 5.1.2 in /uSync.Backoffice.Management.Client/usync-assets by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1126\n* Bump chalk from 5.6.2 to 6.0.1 in /uSync.History/history-client by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1127\n* Bump eslint from 10.12.0 to 10.13.0 in /uSync.Backoffice.Management.Client/usync-assets in the npm-dependencies group by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1138\n* Merge v17/main into v17/17.5.0 by @KevinJump in https://github.com/KevinJump/uSync/pull/1139\n* uSync 17.5.0: Umbraco 17.8 readiness by @KevinJump in https://github.com/KevinJump/uSync/pull/1137\n* Bump dompurify from 3.4.15 to 3.4.17 in /uSync.Backoffice.Management.Client/usync-assets by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1140\n* Bump dompurify from 3.4.16 to 3.4.17 in /uSync.History/history-client by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1141\n\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v17.4.3...v17.5.0\n",
     "prerelease": false,
     "umbracoMajor": 17
@@ -2321,7 +2321,7 @@
     "version": "18.1.5",
     "publishedAt": "2026-09-30T18:09:24Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/18.1.5",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v18.1.5",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v18.1.5",
     "notes": "## Fixes\n\n* Imported block values match what Umbraco publishes, so invariant block editors holding culture-variant elements no longer show pending changes after import (#1098)\n* Keep the published cache current after content type imports on Umbraco 18.0–18.1: refresh the types that use a changed composition, and treat variance-only changes as structural. No effect from Umbraco 18.2 on (#1102)\n* Export culture codes in standard casing (`da-DK`), so files no longer change when Umbraco is upgraded (#1101)\n* The uSync History client loads the uSync client by its package name, so it resolves on case-sensitive file systems (#1105)\n\n## Build and CI\n\n* Build the release, the nightly prerelease and the PR build once, in one job, on Linux (#1105)\n* Allow prerelease builds from any branch to publish to the nightly feed (#1099)\n* Stamp the nightly version as the informational version in prerelease builds (#1107)\n* Bump brace-expansion in usync-assets (#1100)\n\nForward merges from v17/main: #1103, #1104, #1106, #1108.\n\nSee [CHANGELOG.md](https://github.com/KevinJump/uSync/blob/v18/main/CHANGELOG.md#1815---2026-09-30) for details.\n\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v18.1.4...v18.1.5\n",
     "prerelease": false,
     "umbracoMajor": 18
@@ -2373,7 +2373,7 @@
     "version": "17.4.3",
     "publishedAt": "2026-09-30T12:40:56Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/17.4.3",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v17.4.3",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v17.4.3",
     "notes": "## What's Changed\n* Allow prerelease builds from any branch to publish to the nightly feed by @KevinJump in https://github.com/KevinJump/uSync/pull/1099\n* Imported block values match what Umbraco publishes (#1097) by @KevinJump in https://github.com/KevinJump/uSync/pull/1098\n* Umbraco 17.7 readiness: property move tests and culture casing by @KevinJump in https://github.com/KevinJump/uSync/pull/1101\n* Bump brace-expansion from 2.1.4 to 2.1.7 in /uSync.Backoffice.Management.Client/usync-assets by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1100\n* Keep the published cache current after content type imports before Umbraco 17.7 by @KevinJump in https://github.com/KevinJump/uSync/pull/1102\n\n\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v17.4.2...v17.4.3",
     "prerelease": false,
     "umbracoMajor": 17
@@ -2659,7 +2659,7 @@
     "version": "18.1.4",
     "publishedAt": "2026-09-15T11:25:26Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/18.1.4",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v18.1.4",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v18.1.4",
     "notes": "## What's Changed\n* Build and verify the History client's assets in CI by @KevinJump in https://github.com/KevinJump/uSync/pull/1093\n* fix(startup): honour the configured export group by @KevinJump in https://github.com/KevinJump/uSync/pull/1094\n* Respect handler import rules when cleaning missing items by @KevinJump in https://github.com/KevinJump/uSync/pull/1095\n\n\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v18.1.3...v18.1.4",
     "prerelease": false,
     "umbracoMajor": 18
@@ -2672,7 +2672,7 @@
     "version": "17.4.2",
     "publishedAt": "2026-09-15T11:23:49Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/17.4.2",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v17.4.2",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v17.4.2",
     "notes": "## What's Changed\n* fix(startup): honour the ExportAtStartup group by @jamiehdev in https://github.com/KevinJump/uSync/pull/1089\n* fix(history): build client assets before packaging by @jamiehdev in https://github.com/KevinJump/uSync/pull/1091\n* Respect handler import rules when cleaning missing items by @KevinJump in https://github.com/KevinJump/uSync/pull/1092\n* Bring CI workflows in step with v18 by @KevinJump in https://github.com/KevinJump/uSync/pull/1096\n\n## New Contributors\n* @jamiehdev made their first contribution in https://github.com/KevinJump/uSync/pull/1089\n\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v17.4.1...v17.4.2",
     "prerelease": false,
     "umbracoMajor": 17
@@ -2711,7 +2711,7 @@
     "version": "18.1.3",
     "publishedAt": "2026-09-14T10:40:23Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/18.1.3",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v18.1.3",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v18.1.3",
     "notes": "## What's Changed\n* Port today's v17 update: revive uSync.Community.DataTypeSerializers (#1052) by @KevinJump in https://github.com/KevinJump/uSync/pull/1053\n* Merge v17 into v18 (2026-09-08) by @KevinJump in https://github.com/KevinJump/uSync/pull/1072\n* Merge v17 into v18 (2026-09-08) by @KevinJump in https://github.com/KevinJump/uSync/pull/1081\n* Merge v17 into v18 (2026-09-12) by @KevinJump in https://github.com/KevinJump/uSync/pull/1086\n* Rename package-build.yml to prerelease.yml, manual trigger only by @KevinJump in https://github.com/KevinJump/uSync/pull/1087\n\n\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v18.1.2...v18.1.3",
     "prerelease": false,
     "umbracoMajor": 18
@@ -2724,7 +2724,7 @@
     "version": "17.4.1",
     "publishedAt": "2026-09-14T10:25:57Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/17.4.1",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v17.4.1",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v17.4.1",
     "notes": "## What's Changed\n* Convert nightly build workflow to manual prerelease trigger by @KevinJump in https://github.com/KevinJump/uSync/pull/1082\n* [AMEND] Make bad file name blocklist configurable by @NikRimington in https://github.com/KevinJump/uSync/pull/1085\n\n\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v17.4.0...v17.4.1",
     "prerelease": false,
     "umbracoMajor": 17
@@ -2828,7 +2828,7 @@
     "version": "17.4.0",
     "publishedAt": "2026-09-08T14:20:49Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/17.4.0",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v17.4.0",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v17.4.0",
     "notes": "## What's Changed\n\n### Features\n* Revive uSync.Community.DataTypeSerializers by @KevinJump in https://github.com/KevinJump/uSync/pull/1052\n* Fix and finish background processing mode (opt-in) by @KevinJump in https://github.com/KevinJump/uSync/pull/1054\n* Support a load-balanced backoffice in Background processing mode by @KevinJump in https://github.com/KevinJump/uSync/pull/1055\n* Get template content from the template service, and fix the compiled-views fallback by @KevinJump in https://github.com/KevinJump/uSync/pull/1059\n* Structured diff for JSON/block changes in the change view by @KevinJump in https://github.com/KevinJump/uSync/pull/1060\n\n### Fixes\n* Fix cross-platform path handling and env casing bug found testing ubuntu-latest by @KevinJump in https://github.com/KevinJump/uSync/pull/1079\n\n### Package & repo admin\n* Run PR build/test and package workflows on v17/main by @KevinJump in https://github.com/KevinJump/uSync/pull/1056\n* Fix GitVersion branch regex to match v17/main by @KevinJump in https://github.com/KevinJump/uSync/pull/1058\n* Bump @hey-api/openapi-ts from 0.97.0 to 0.97.3 in /uSync.Backoffice.Management.Client/usync-assets by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1057\n* Publish nightly builds to the Jumoo nightly feed by @KevinJump in https://github.com/KevinJump/uSync/pull/1068\n* Use a PAT to fetch nightly-feed-config outside the Jumoo org by @KevinJump in https://github.com/KevinJump/uSync/pull/1069\n* Bump @humanfs/node from 0.16.7 to 0.16.8 in /uSync.Backoffice.Management.Client/usync-assets by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1064\n* Bump fast-uri from 3.1.5 to 3.1.7 in /uSync.Backoffice.Management.Client/usync-assets by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1063\n* Bump @tiptap/core from 3.22.2 to 3.31.0 in /uSync.Backoffice.Management.Client/usync-assets by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1061\n* Bump @tiptap/core and related Tiptap extensions in /uSync.History/history-client by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1062\n* Remove stale root package-lock.json by @KevinJump in https://github.com/KevinJump/uSync/pull/1070\n* Pack the main uSync and uSync.History packages for the nightly feed by @KevinJump in https://github.com/KevinJump/uSync/pull/1071\n* Fix npm dependabot alerts in usync-assets and history-client by @KevinJump in https://github.com/KevinJump/uSync/pull/1073\n* Remove duplicate nuget packaging in package-build workflow by @KevinJump in https://github.com/KevinJump/uSync/pull/1074\n* Switch CodeQL to default setup, remove advanced-setup workflow by @KevinJump in https://github.com/KevinJump/uSync/pull/1075\n* Modernize workflow caching and cleanup by @KevinJump in https://github.com/KevinJump/uSync/pull/1076\n* Add release.yml, ported from v18/main by @KevinJump in https://github.com/KevinJump/uSync/pull/1080\n\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v17.3.8...v17.4.0\n",
     "prerelease": false,
     "umbracoMajor": 17
@@ -3114,7 +3114,7 @@
     "version": "18.1.2",
     "publishedAt": "2026-08-26T07:28:03Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/18.1.2",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v18.1.2",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v18.1.2",
     "notes": "## What's Changed\n* Merge v17/main into v18/main (2026-08-26) by @KevinJump in https://github.com/KevinJump/uSync/pull/1050\n\n\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v18.1.1...v18.1.2",
     "prerelease": false,
     "umbracoMajor": 18
@@ -3153,7 +3153,7 @@
     "version": "17.3.8",
     "publishedAt": "2026-08-25T15:50:15Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/17.3.8",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v17.3.8",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v17.3.8",
     "notes": "## What's Changed\n* Add non-breaking async callback surface to uSyncCallbacks by @KevinJump in https://github.com/KevinJump/uSync/pull/1049\n\n\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v17.3.7...v17.3.8",
     "prerelease": false,
     "umbracoMajor": 17
@@ -3504,7 +3504,7 @@
     "version": "18.1.1",
     "publishedAt": "2026-08-17T11:22:51Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/18.1.1",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v18.1.1",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v18.1.1",
     "notes": "## Fixes\n\n- **Import**: fixed a property that's been moved out of all groups (an empty tab, no matching `<Tabs>` entry) not actually persisting that move on import — it took a second import to stick. ([#1043](https://github.com/KevinJump/uSync/pull/1043))\n- **Reliability**: save failures rejected by Umbraco (e.g. an invalid ISO code, a rejected content/media/template save) were previously discarded silently, so a failed import step could still get reported as a success. These now surface as proper import failures across Language, DictionaryItem, Webhook, ContentType/MediaType/MemberType, DataType, Domain, Template, Media, and Content serializers. ([#1040](https://github.com/KevinJump/uSync/pull/1040), [#1042](https://github.com/KevinJump/uSync/pull/1042))\n- **Blueprints**: fixed bulk-imported content blueprints being saved through the wrong path, which silently corrupted their object type and caused duplicate-key errors on the next import. Blueprints saved during the second-pass bulk import now go through `SaveBlueprint` like a normal single-item save. ([#1035](https://github.com/KevinJump/uSync/pull/1035))\n\n## Other\n\n- Dependency bumps (chalk, vite-plugin-dts, and a few NuGet/npm dependency-group updates).\n- CI/CD: nightly builds are now automatically published to the [Azure Artifacts nightly feed](https://pkgs.dev.azure.com/jumoo/Public/_packaging/nightly/nuget/v3/index.json) on every push to this branch.\n",
     "prerelease": false,
     "umbracoMajor": 18
@@ -3543,7 +3543,7 @@
     "version": "17.3.7",
     "publishedAt": "2026-08-17T09:39:43Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/17.3.7",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v17.3.7",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v17.3.7",
     "notes": "## Release\n\n- v17.3.7 build files (package version bumps)\n\n## Fixes\n\n- Fix discarded save-attempt results across remaining serializers (#1041)\n- Fix silently discarded save failures in Language/DictionaryItem/Webhook serializers (#1039)\n- Save blueprints via `SaveBlueprint` on the bulk save path (#1037)\n- Fix: move property out of group on import (#1009, #1010)\n\n## Performance\n\n- Use new `Lock` & make internal/private classes sealed to avoid virtual dispatch (#998)\n- Avoid some unneeded dictionary operations (#997)\n\n## Dependencies\n\n- Bump postcss from 8.5.15 to 8.5.26 in /uSync.History/history-client (#1023)\n- Bump fast-uri in /uSync.Backoffice.Management.Client/usync-assets (#1021, #1008)\n- Bump ws from 7.5.10 to 7.5.11 in /uSync.History/history-client (#995)\n- Bump ws in /uSync.Backoffice.Management.Client/usync-assets (#1013)\n- Bump @hey-api/openapi-ts in /uSync.History/history-client (#978)\n- Bump js-yaml and @hey-api/openapi-ts (#1011)\n- Bump linkify-it in /uSync.Backoffice.Management.Client/usync-assets (#1007)\n- Bump brace-expansion in /uSync.Backoffice.Management.Client/usync-assets (#999)\n\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v17.3.6...v17.3.7\n",
     "prerelease": false,
     "umbracoMajor": 17
@@ -3647,7 +3647,7 @@
     "version": "18.1.0",
     "publishedAt": "2026-08-12T09:38:19Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/18.1.0",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v18.1.0",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v18.1.0",
     "notes": "This is a minor update to uSync for Umbraco 18 — an opt-in import performance cache, a double-export fix for save-and-publish, several allocation/perf improvements ported from v17, and a move to the `Jumoo.Json` package for JSON handling.\n\n## uSync 18.1.0\n\n**Added**\n- **Opt-in import state cache — `uSync:Settings:CacheImportState` (default `false`).** uSync normally decides whether an item has changed by loading it, serializing it, and hashing it — every item, every run. With this on, uSync remembers the hash of items it has already confirmed match, so unchanged items are skipped without a database lookup or re-serialize on the next run. The first run after enabling it is no faster than before; the benefit lands on the second run. Read [`docs/perf/state-cache.md`](https://github.com/KevinJump/uSync/blob/v18/main/docs/perf/state-cache.md) before enabling it, especially the limitations section. ([#1016](https://github.com/KevinJump/uSync/pull/1016))\n- **Extender API:** the cancelable per-item notifications gain an optional `Message` (used instead of uSync's generic cancel message) and, on the import/report ones, `Force`, so a subscriber can stand down when the user has asked for a forced import.\n\n**Fixed**\n- **Content and Library items are no longer exported twice by one editor action.** Umbraco 18.1 raises the saved notification for a save-and-publish as well as the published one ([umbraco/Umbraco-CMS#23523](https://github.com/umbraco/Umbraco-CMS/issues/23523)); uSync now shares a record of exported items across the notifications for one operation, so each item is exported once. ([#1018](https://github.com/KevinJump/uSync/pull/1018))\n- `HandlerSettings.Clone()` no longer drops `CreateClean` and `FullFileOnDifference` — handlers that set either value in their own block are now honoured.\n- Property values containing a quote, backslash or control character are now converted to valid JSON (previously produced invalid JSON in the string fallback). Inherited with the move to `Jumoo.Json`.\n- Restored backoffice guard and content paging fixes that were dropped in the v17 → v18 merge. ([#1012](https://github.com/KevinJump/uSync/pull/1012))\n\n**Performance**\n- Ported the v17 allocation work: fewer redundant dictionary lookups on hot paths, and `internal`/`private` classes are now `sealed` so the JIT can devirtualize their calls. No behavioural changes. ([#1019](https://github.com/KevinJump/uSync/pull/1019), [#1020](https://github.com/KevinJump/uSync/pull/1020))\n  > **Extender API:** `SyncHandlerRoot.SyncChangeInfo` is now `sealed` (still `protected`, so handlers can still construct/return one from `IsItemCurrentAsync`, just not derive from it).\n- **Handler settings now inherit from `HandlerDefaults`.** A handler's own settings block is layered over the set's defaults instead of replacing them wholesale, so it only needs to specify what it wants to change. ([#1001](https://github.com/KevinJump/uSync/pull/1001))\n  > **Breaking:** a handler block that previously reset settings back to built-in defaults will now inherit the set's `HandlerDefaults` instead. Review any set mixing `HandlerDefaults` with per-handler blocks.\n- **JSON helpers now come from the `Jumoo.Json` package**, replacing uSync's own copy which had drifted behind it. `uSync.Core.Extensions.JsonTextExtensions` still works but is `[Obsolete]` (removed in v20) — switch to `using Jumoo.Json;`. Note `TryGetPropertyAsObject` → `TryGetPropertyAsJsonObject`, `GetPropertyAsObject` → `GetPropertyAsJsonObject`, and missing/null values now return `null` instead of `string.Empty`. ([#1014](https://github.com/KevinJump/uSync/pull/1014), [#1015](https://github.com/KevinJump/uSync/pull/1015))\n- Removed three O(n²) lookups from import (duplicate-key/\"keys to keep\" checks now use set lookups; second-pass content/media imports index the action list once instead of scanning it per item). ([#1017](https://github.com/KevinJump/uSync/pull/1017))\n  > Actions updated by a second pass are now updated in place, keeping their original position in the results list, rather than being moved to the end. Only display/reporting order is affected.\n  > **Extender API:** `List<uSyncAction>.CreateActionIndex()` and a matching `UpdateActions(index, key, handlerAlias, attempt)` overload are new.\n- Serializing, comparing and expanding large property values allocates far less, some previously on the large object heap. Inherited with the move to `Jumoo.Json`.\n\n**Extender API**\n- `ISyncManagementService` gains `UnpackStreamAsync(Stream)`; the synchronous `UnpackStream(Stream)` is now obsolete (removed in v19). ([#1005](https://github.com/KevinJump/uSync/pull/1005))\n\n**Cleanup**\n- Cleared the remaining build warnings left over from the Umbraco 18 upgrade: replaced `ITemplate.MasterTemplateAlias` with `LayoutTemplateAlias`, and inlined the legacy `{localLink:x}` parsing Umbraco is removing in v18. No behavioural changes. ([#1002](https://github.com/KevinJump/uSync/pull/1002), [#1003](https://github.com/KevinJump/uSync/pull/1003), [#1004](https://github.com/KevinJump/uSync/pull/1004))\n\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v18.0.3...v18.1.0\n",
     "prerelease": false,
     "umbracoMajor": 18
@@ -3985,7 +3985,7 @@
     "version": "17.3.6",
     "publishedAt": "2026-07-13T09:53:39Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/17.3.6",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v17.3.6",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v17.3.6",
     "notes": "This is a minor update to uSync for Umbraco v17 - it contains some fixes and updates to improve performance and fix some block rendering\r\n\r\n> [!NOTE] \r\n> These release notes also cover v17.3.4 and v17.3.5 which contained the block rendering fixes.\r\n\r\n## uSync 17.3.6\r\n\r\n**Performance**\r\n- Reduced allocations across value comparison and hashing: JSON comparisons now use byte spans instead of allocating UTF-16 strings ([[#976](https://github.com/Jumoo/uSync/pull/976)](https://github.com/Jumoo/uSync/pull/976)), stack-allocated spans replace heap arrays in hot paths ([[#981](https://github.com/Jumoo/uSync/pull/981)](https://github.com/Jumoo/uSync/pull/981)), and `XElementExtensions` value conversion/hashing was optimised ([[#988](https://github.com/Jumoo/uSync/pull/988)](https://github.com/Jumoo/uSync/pull/988)).\r\n- Object conversion consolidated onto `TryGetValueAs` with a `JsonElement` pre-check ([[#987](https://github.com/Jumoo/uSync/pull/987)](https://github.com/Jumoo/uSync/pull/987)).\r\n- Clean operations now stream item keys instead of doing a full XML parse ([[#989](https://github.com/Jumoo/uSync/pull/989)](https://github.com/Jumoo/uSync/pull/989)).\r\n- Handler runtime-cache is now scoped per operation, and cleanup is skipped for flat/GUID setups where it isn't needed ([[#990](https://github.com/Jumoo/uSync/pull/990)](https://github.com/Jumoo/uSync/pull/990)).\r\n- Batched content/media saves during import for a further import performance improvement ([[#991](https://github.com/Jumoo/uSync/pull/991)](https://github.com/Jumoo/uSync/pull/991), [[#994](https://github.com/Jumoo/uSync/pull/994)](https://github.com/Jumoo/uSync/pull/994)).\r\n\r\n**Fixes**\r\n- Pre-empt `InvalidCastException`s in `TryConvertTo` ([[#986](https://github.com/Jumoo/uSync/pull/986)](https://github.com/Jumoo/uSync/pull/986), issue [[#304](https://github.com/Jumoo/uSync.Complete.Issues/issues/304)](https://github.com/Jumoo/uSync.Complete.Issues/issues/304)).\r\n- Fixed blueprint path/parent resolution, and missing containers are now auto-created ([[#985](https://github.com/Jumoo/uSync/pull/985)](https://github.com/Jumoo/uSync/pull/985)).\r\n- Reverted block-value encoding change from an earlier build that broke rendering ([[#963](https://github.com/Jumoo/uSync/pull/963)](https://github.com/Jumoo/uSync/pull/963), issue [[#958](https://github.com/Jumoo/uSync.Complete.Issues/issues/958)](https://github.com/Jumoo/uSync.Complete.Issues/issues/958)).\r\n- Fixed double-encoding of non-string JSON values in nested blocks, and added a dedicated `SingleBlock` mapper ([[#955](https://github.com/Jumoo/uSync/pull/955)](https://github.com/Jumoo/uSync/pull/955)).\r\n- Split the image upload and image cropper mappers so uploads are handled correctly in media ([[#959](https://github.com/Jumoo/uSync/pull/959)](https://github.com/Jumoo/uSync/pull/959)).\r\n- Clean now writes files even when a folder has no children, so the last remaining items still get deleted ([[#964](https://github.com/Jumoo/uSync/pull/964)](https://github.com/Jumoo/uSync/pull/964), issue [[#297](https://github.com/Jumoo/uSync.Complete.Issues/issues/297)](https://github.com/Jumoo/uSync.Complete.Issues/issues/297)).\r\n- Swapped renamed-alias order to match the expected (old, new) convention ([[#961](https://github.com/Jumoo/uSync/pull/961)](https://github.com/Jumoo/uSync/pull/961)).\r\n- Replaced an obsolete `pagedChildren` call on the content handler ([[#965](https://github.com/Jumoo/uSync/pull/965)](https://github.com/Jumoo/uSync/pull/965)).\r\n- uSync now checks the backoffice is present before registering itself, so it no longer tries to load on non-backoffice servers ([[#962](https://github.com/Jumoo/uSync/pull/962)](https://github.com/Jumoo/uSync/pull/962)).\r\n\r\n**Localization**\r\n- Added fallback defaults for missing translations and translated the UI into 5 additional languages ([[#972](https://github.com/Jumoo/uSync/pull/972)](https://github.com/Jumoo/uSync/pull/972)).\r\n\r\n**Dependencies**\r\n- Bumped `vite`, `postcss`, `js-yaml`, `@hey-api/openapi-ts`, `markdown-it`, `uuid`, `fast-uri` and `@umbraco-cms/backoffice` across the management client and history client projects.\r\n",
     "prerelease": false,
     "umbracoMajor": 17
@@ -4323,7 +4323,7 @@
     "version": "18.0.0",
     "publishedAt": "2026-06-25T08:47:36Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/18.0.0",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v18.0.0",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v18.0.0",
     "notes": "This is the v18 release of uSync for Umbraco v18, it contains updates to make sure things still work in the v18 version of Umbraco and support for new features (Libraries - elements). \r\n\r\n## Element Support (Libraries)\r\n - uSync v18 supports the importing/exporting of Library elements (reusable elements). \r\n\r\n## What's Changed\r\n* V18/wip elements by @KevinJump in https://github.com/KevinJump/uSync/pull/968\r\n* V18/17 merge/20260613 by @KevinJump in https://github.com/KevinJump/uSync/pull/975\r\n\r\n## Breaking\r\n- Elements are a little different than content (although they are near identical,) most of the differences are at an API/Service level, so they shouldn't change things if you are just using uSync, but base services around content have changed to accommodate this - so if you re-use any bits of uSync in your own code you might get breaking changes. \r\n- Umbraco has moved from swagger to Microsoft's OpenApi libraries (and to v3.x of the OpenAPI Schemas). this does change a couple of things around how the management API for usync presents itself, and the naming of some of the services. we have updated the code here for this - these changes will break anyone's use of the management API- _there are long and complex reasons why we are **not** offering a backwards compatible API at this level , many of them are not technical, if you catch me in a conference bar one day i might tell you them (and then you will probably slowly back away)_\r\n\r\n> [!NOTE]\r\n> Umbraco v18 is a STS release, and has a shorter support lifecycle,  we support uSync on this version until the next one is released (and after that will only do security updates) - you probibly shouldn't go to a STS release unless you are prepared and can upgrade your site every six months. \r\n\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v17.3.2...v18.0.8",
     "prerelease": false,
     "umbracoMajor": 18
@@ -4505,7 +4505,7 @@
     "version": "17.3.3",
     "publishedAt": "2026-06-08T13:58:55Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/17.3.3",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v17.3.3",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v17.3.3",
     "notes": "This is a minor release of uSync for Umbraco v17.x it contains two updates\r\n\r\n### What's new\r\n1. A Fix for image paths inside Umbraco.Upload controls when they are used in place of Umbraco.Cropper controls for the media items `UmbracoFile` property (legacy upgrades from v-old umbracos)\r\n\r\n2. Support for setting the umbraco site up to only have a front end (e.g https://docs.umbraco.com/umbraco-cms/develop-with-umbraco/service-registration) While uSync is still installed. uSync will not register when the site is setup like this, it expects you to have a backoffice on the server.\r\n\r\n## What's Changed\r\n* V17/image upload mapper by @KevinJump in https://github.com/KevinJump/uSync/pull/959\r\n* Support front end only umbraco config.  by @KevinJump in https://github.com/KevinJump/uSync/pull/962\r\n\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v17.3.2...v17.3.3",
     "prerelease": false,
     "umbracoMajor": 17
@@ -4609,7 +4609,7 @@
     "version": "17.3.2",
     "publishedAt": "2026-05-13T13:41:28Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/17.3.2",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v17.3.2",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v17.3.2",
     "notes": "This is a minor patch release of uSync for Umbraco v17, it contains updates to how some values are encoded inside blocks and proper support for SingleBlock elements. \r\n\r\n## What's Changed\r\n* Fix double-encoding of non-string JSON values in nested blocks and add SingleBlock mapper by @koty10 in https://github.com/KevinJump/uSync/pull/955\r\n\r\n## New Contributors\r\n* @koty10 made their first contribution in https://github.com/KevinJump/uSync/pull/955\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v17.3.1...v17.3.2",
     "prerelease": false,
     "umbracoMajor": 17
@@ -4908,7 +4908,7 @@
     "version": "17.3.1",
     "publishedAt": "2026-04-22T09:57:56Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/17.3.1",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v17.3.1",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v17.3.1",
     "notes": "This is a Patch release for uSync for Umbraco v17.1. it contains fixes and updates for known issues.:\r\n\r\nthe principle issue is uSync being to clever and trying to update the EditorUIAlias based on best guess when in some situations (#949) it should just leave it alone\r\n\r\n## What's Changed\r\n* 👍  remove unused parameter on download, make it require admin at all times (not just tree access) by @KevinJump in https://github.com/KevinJump/uSync/pull/948\r\n* 👍 update build script so we genete uSync.Extend now too. by @KevinJump in https://github.com/KevinJump/uSync/pull/951\r\n* 🐛 Fixes: #949 - Property Editor UI alias values get overwritten on import by @KevinJump in https://github.com/KevinJump/uSync/pull/950\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v17.3.0...v17.3.1\r\n\r\n### Installing\r\n```\r\ndotnet add package uSync --version 17.3.1\r\n```\r\n\r\n### Updating\r\n> [NOTE!] with the new centralized package management feature being using on v17.3+ umbraco projects you need to up date package versions using dotnet package update, dotnet add package won't do it. \r\n\r\n```\r\ndotnet package update uSync --version 17.3.1\r\n```",
     "prerelease": false,
     "umbracoMajor": 17
@@ -4973,7 +4973,7 @@
     "version": "17.3.0",
     "publishedAt": "2026-04-14T10:32:36Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/17.3.0",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v17.3.0",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v17.3.0",
     "notes": "This is a major point release update for uSync for Umbraco v17. it contains quite a few updates, fixes and performance improvements.\r\n\r\n> [!WARNING]\r\n> This release jumps two point releases (there is no v17.1 or v17.2) because it has a dependency on Umbraco v17.3 and we figure the easiest way to mange that is to keep the release versions in sync.\r\n\r\n## Highlights \r\n\r\n### Client auth updates.\r\nThere are a couple of small changes in v17.3 that we wanted to support. We have for example moved the client authentication to the newer `umbHttpClient.getConfig()` methods to match the newer [extension templates](https://github.com/umbraco/Umbraco-CMS/blob/main/templates/UmbracoExtension/Client/src/hey-api.ts) - moving to 17.3 also allows us to move our version of `@hey-api/openapi-ts` independently of Umbraco which means we can update for some critical vulnerabilities. \r\n\r\n### Changing HMAC Key support\r\nWe have added support for changing HMAC image keys, The umbraco recommendation is that these keys match across your site installations, but if you are moving between clients, or projects or for some other reason you might not have these values match and incline images inside RTE blocks for example will have the wrong HMAC value assigned to them - off by default uSync can go in an update these HMAC values so you can sync stuff across non-matching installations. \r\n\r\n### Performance. \r\nWe asked AI . _\"Analyse this code base for any performance improvements, ignore the minor improvements in things like string allocation and concentrate on any potential reduction in database calls or file IO that could be improved upon\"_ #924.\r\n\r\nThis gave us some nice pointers. Most of these updates are around file IO, and file parsing, it didn't reduce and DB calls within the code. \r\n\r\nFor example there is now some parallelism in how we read in files (https://github.com/KevinJump/uSync/blob/v17/main/uSync.BackOffice/Services/SyncFileService.cs#L493-L520) which does give some measurable improvements in the read time of large folder structures. \r\n\r\n\r\n## Updates\r\n* 💨 A few IO improvements based on suggestions from AI prompts. by @KevinJump in https://github.com/KevinJump/uSync/pull/924\r\n* ⭐  V17/17.3 hmac image url updates by @KevinJump in https://github.com/KevinJump/uSync/pull/946\r\n* ⚙️  Update so we can disable history via config and not show in ui by @KevinJump in https://github.com/KevinJump/uSync/pull/936\r\n* ⚙️Add single export method to service. by @KevinJump in https://github.com/KevinJump/uSync/pull/937\r\n* ⚙️ Remove version/user from logs, for cleaner log files. by @KevinJump in https://github.com/KevinJump/uSync/pull/943\r\n* 💨 V17/logging guards by @KevinJump in https://github.com/KevinJump/uSync/pull/916\r\n* 💨 Demote some log info to log debug lines. by @KevinJump in https://github.com/KevinJump/uSync/pull/944\r\n\r\n## uSync.Migrations changes\r\n_These changes help the new uSync.Migrations integrate into the usync processes better._ \r\n* v17/migrations - delegate tracking out of core. by @KevinJump in https://github.com/KevinJump/uSync/pull/921\r\n* V17/community migrations by @KevinJump in https://github.com/KevinJump/uSync/pull/914\r\n* Cleanup the legacy tab, so it aligns more with what uSync.Migrations … by @KevinJump in https://github.com/KevinJump/uSync/pull/918\r\n* V17/nested content by @KevinJump in https://github.com/KevinJump/uSync/pull/903\r\n* Fix RichTextMigration tests: toolbar extraction always returning empty by @Copilot in https://github.com/KevinJump/uSync/pull/907\r\n\r\n## Fixes\r\n* 🐛 Fixes typo in setting screen #911 by @KevinJump in https://github.com/KevinJump/uSync/pull/941\r\n* 🐛 Fix  - remove tab when deleted from file fixes: #923 by @KevinJump in https://github.com/KevinJump/uSync/pull/940\r\n* 🐛 Fixes #910 - adds date to export filename by @KevinJump in https://github.com/KevinJump/uSync/pull/942\r\n* 🐛 Fix: Cannot create templates during sync when running in production mode (Umbraco 17.3+) by @KevinJump in https://github.com/KevinJump/uSync/pull/938\r\n* 🐛 Revert \"Fix: Cannot create templates during sync when running in production mode (Umbraco 17.3+) (#938)\" by @KevinJump in https://github.com/KevinJump/uSync/pull/939\r\n\r\n## Dependency Updates\r\n* Bump rollup from 4.21.2 to 4.59.0 in /uSync.Backoffice.Management.Client/usync-assets by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/900\r\n* Bump minimatch from 3.1.2 to 3.1.5 in /uSync.History/history-client by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/901\r\n* Bump dompurify from 3.3.0 to 3.3.3 in /uSync.History/history-client by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/912\r\n* Bump dompurify from 3.3.0 to 3.3.3 in /uSync.Backoffice.Management.Client/usync-assets by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/913\r\n* Bump picomatch from 4.0.3 to 4.0.4 in /uSync.Backoffice.Management.Client/usync-assets by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/920\r\n* Bump defu from 6.1.4 to 6.1.6 in /uSync.History/history-client by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/927\r\n* Bump vite from 8.0.1 to 8.0.5 in /uSync.Backoffice.Management.Client/usync-assets by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/928\r\n* Bump vite from 8.0.3 to 8.0.5 in /uSync.History/history-client by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/929\r\n* Bump lodash and @microsoft/api-extractor in /uSync.Backoffice.Management.Client/usync-assets by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/931\r\n* Bump handlebars, @hey-api/openapi-ts and @umbraco-cms/backoffice in /uSync.History/history-client by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/930\r\n* Bump defu from 6.1.4 to 6.1.6 in /uSync.Backoffice.Management.Client/usync-assets by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/932\r\n* Bump rollup from 4.50.1 to 4.59.0 in /uSync.History/history-client by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/902\r\n* update the dependencies by @KevinJump in https://github.com/KevinJump/uSync/pull/933\r\n* update eslint package. by @KevinJump in https://github.com/KevinJump/uSync/pull/934\r\n* update .net packages to v17.3 umbraco dependencies by @KevinJump in https://github.com/KevinJump/uSync/pull/935\r\n* Package updates by @KevinJump in https://github.com/KevinJump/uSync/pull/915\r\n* V17/history dependency updates by @KevinJump in https://github.com/KevinJump/uSync/pull/922\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v17.0.4...v17.3.0\r\n\r\n---\r\n\r\n## Installing \r\nYou can get into your project via nuget. \r\n\r\n```bash\r\ndotnet add package usync --version 17.3.0\r\n```\r\n\r\nor add it directly to the csproj file.\r\n\r\n```xml\r\n<PackageReference Include=\"uSync\" Version=\"17.3.0\" />\r\n```\r\n\r\nIf you are using centralized package management, the version entry is what gets updated \r\n\r\n```xml\r\n <PackageVersion Include=\"uSync\" Version=\"17.3.0\" />\r\n```\r\n\r\n",
     "prerelease": false,
     "umbracoMajor": 17
@@ -5623,7 +5623,7 @@
     "version": "17.0.2",
     "publishedAt": "2026-01-12T12:05:43Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/17.0.2",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v17.0.2",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v17.0.2",
     "notes": "This is a patch release of uSync for Umbraco v17 it fixes some reported issues with tab name clashes and migrated media and content pickers that have start nodes or filters defined.\r\n\r\n## What's Changed\r\n* Fix grammar in en-US translation by @stephlane in https://github.com/KevinJump/uSync/pull/872\r\n* Fix: #870 - Migrate Filter and StartNodeId values for pickers from v13 by @KevinJump in https://github.com/KevinJump/uSync/pull/873\r\n* Fix: #862 - Search for exact alias, not just a partial match. #862 by @KevinJump in https://github.com/KevinJump/uSync/pull/876\r\n\r\n## New Contributors\r\n* @stephlane made their first contribution in https://github.com/KevinJump/uSync/pull/872\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v17.0.1...v17.0.2",
     "prerelease": false,
     "umbracoMajor": 17
@@ -5727,7 +5727,7 @@
     "version": "17.0.1",
     "publishedAt": "2025-12-11T15:04:14Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/17.0.1",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v17.0.1",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v17.0.1",
     "notes": "This is a patch release for uSync for Umbraco v17, it contains some fixes to help with the migration of data from v13 sites to v17. \r\n\r\n## Fixes\r\n - Migration of RTE Values to tiptap can be skipped if incoming rte has no default toolbar config. \r\n - LocalLinks updates to match v17.0.1\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v17.0.0...v17.0.1",
     "prerelease": false,
     "umbracoMajor": 17
@@ -5883,7 +5883,7 @@
     "version": "17.0.0",
     "publishedAt": "2025-11-27T08:21:36Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/17.0.0",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v17.0.0",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v17.0.0",
     "notes": "This is the uSync v17 version for Umbraco v17.0.0 - It contains all the goodies and tweaks required to get things syncing on the shiny new LTS version of Umbraco 🎉 \r\n\r\n## What's Changed\r\n* pull v16/main into v17/main by @KevinJump in https://github.com/KevinJump/uSync/pull/836\r\n* V17/background processing by @KevinJump in https://github.com/KevinJump/uSync/pull/837\r\n* V17/fix tab group on focus by @KevinJump in https://github.com/KevinJump/uSync/pull/839\r\n* V17/history by @henryjump in https://github.com/KevinJump/uSync/pull/844\r\n* V17/history package update by @henryjump in https://github.com/KevinJump/uSync/pull/845\r\n* Clean up legacy code (v13 client, etc) by @KevinJump in https://github.com/KevinJump/uSync/pull/846\r\n* V17/umb rc2 by @KevinJump in https://github.com/KevinJump/uSync/pull/849\r\n* V17/rte block import fix by @KevinJump in https://github.com/KevinJump/uSync/pull/850\r\n* rc2 versioning by @KevinJump in https://github.com/KevinJump/uSync/pull/851\r\n* remove v17 obsoleted methods by @KevinJump in https://github.com/KevinJump/uSync/pull/852\r\n* remove newtonsoft from history by @KevinJump in https://github.com/KevinJump/uSync/pull/853\r\n* Fix: Don't group notifications if they are being fired in a background by @KevinJump in https://github.com/KevinJump/uSync/pull/857\r\n* V17/rc3 by @KevinJump in https://github.com/KevinJump/uSync/pull/859\r\n* Update to rc4 with breaking swashbuckle changes. by @KevinJump in https://github.com/KevinJump/uSync/pull/864\r\n* v17.0.0 Dependencies. by @KevinJump in https://github.com/KevinJump/uSync/pull/865\r\n\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v16.1.0...v17.0.0",
     "prerelease": false,
     "umbracoMajor": 17
@@ -6299,7 +6299,7 @@
     "version": "17.0.0-rc2",
     "publishedAt": "2025-11-13T14:44:41Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/17.0.0-rc2",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v17.0.0-rc2",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v17.0.0-rc2",
     "notes": "This is the second release candidate for uSync for Umbraco v17 - it is built against the Umbraco v17.0.0-rc2 release. \r\n\r\n## What's Changed (since the beta).\r\n* pull v16/main into v17/main by @KevinJump in https://github.com/KevinJump/uSync/pull/836\r\n* V17/background processing by @KevinJump in https://github.com/KevinJump/uSync/pull/837\r\n* V17/fix tab group on focus by @KevinJump in https://github.com/KevinJump/uSync/pull/839\r\n* V17/history by @henryjump in https://github.com/KevinJump/uSync/pull/844\r\n* V17/history package update by @henryjump in https://github.com/KevinJump/uSync/pull/845\r\n* Clean up legacy code (v13 client, etc) by @KevinJump in https://github.com/KevinJump/uSync/pull/846\r\n* V17/umb rc2 by @KevinJump in https://github.com/KevinJump/uSync/pull/849\r\n* V17/rte block import fix by @KevinJump in https://github.com/KevinJump/uSync/pull/850\r\n* rc2 versioning by @KevinJump in https://github.com/KevinJump/uSync/pull/851\r\n\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v17.0.0-beta...v17.0.0-rc2",
     "prerelease": false,
     "umbracoMajor": 17
@@ -6806,7 +6806,7 @@
     "version": "17.0.0-beta",
     "publishedAt": "2025-10-16T14:21:26Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/17.0.0-beta",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v17.0.0-beta",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v17.0.0-beta",
     "notes": "This is the uSync beta release for Umbraco v17 beta . it is indented as a test release for people to check out functionality and report any issues. \r\n\r\nThis beta release is a v17 port of the uSync 16.1 release it contains no new features other than changes to make the package build and run on Umbraco v17.\r\n\r\nWe have no yet worked through the list of changes in Umbraco v17 to confirm we have full coverage of any new features or properties with this release, we will be working on that as the releases progress and aim to have any addtional functionality in place for the release candidate versions of Umbraco as they are released. \r\n\r\nIf you encounter any issues with this release please raise an issue on this repo, mentioning thaty you are running the v17 beta release. \r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v16.1.0...v17.0.0-beta",
     "prerelease": true,
     "umbracoMajor": 17
@@ -6832,7 +6832,7 @@
     "version": "16.1.0",
     "publishedAt": "2025-10-15T11:43:46Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/16.1.0",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v16.1.0",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v16.1.0",
     "notes": "This is a minor update to uSync for Umbraco v16, it contains feature updates to how BlockList/Grid merges are reported and the ability to merge uSync files for multiple items into single files so they can be read in one block from the server (no UI for this, feature will likely be enabled via the uSync.Cli).\r\n\r\n## What's Changed\r\n* V16/block converters two by @KevinJump in https://github.com/KevinJump/uSync/pull/822\r\n* pass latest content version between passes. by @KevinJump in https://github.com/KevinJump/uSync/pull/823\r\n* V16/firstboot on startup conflict fix by @KevinJump in https://github.com/KevinJump/uSync/pull/824\r\n* Add operation security filter so swagger auth is allowed. by @KevinJump in https://github.com/KevinJump/uSync/pull/825\r\n* Share second pass actions across commonn IContentBase objects by @KevinJump in https://github.com/KevinJump/uSync/pull/826\r\n* Rix #827 - Removal's code was trying to modify array inside loop of array by @KevinJump in https://github.com/KevinJump/uSync/pull/828\r\n* V16/multiple nodes per file by @KevinJump in https://github.com/KevinJump/uSync/pull/829\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v16.0.8...v16.1.0\r\n\r\nThis will be the last 'feature' release of uSync for Umbraco v16 as we move on to supporting and targeting Umbraco v17 (see https://docs.jumoo.co.uk/SupportLifecycles#Short-Term-Support-STS-Releases)",
     "prerelease": false,
     "umbracoMajor": 16
@@ -6871,7 +6871,7 @@
     "version": "16.0.8",
     "publishedAt": "2025-10-07T17:12:37Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/16.0.8",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v16.0.8",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v16.0.8",
     "notes": "This is a patch release of uSync for Umbraco, it contains some fixes issues around imports on startup and UI messages. \r\n\r\n## What's Changed\r\n* update package.json dependencies. by @KevinJump in https://github.com/KevinJump/uSync/pull/819\r\n* Offer more granular updates to the ordering process by @KevinJump in https://github.com/KevinJump/uSync/pull/820\r\n* Get Correct Content version on second pass events. by @KevinJump in https://github.com/KevinJump/uSync/pull/821\r\n\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v16.0.7...v16.0.8",
     "prerelease": false,
     "umbracoMajor": 16
@@ -6936,7 +6936,7 @@
     "version": "13.3.2",
     "publishedAt": "2025-09-24T16:05:50Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/13.3.2",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v13.3.2",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v13.3.2",
     "notes": "This is a patch release of uSync for Umbraco v13 - it contains some updates for known issues, notably possible null reference issues in the community datatype serializers package. \r\n\r\n## What's Changed\r\n* group checker needs to support multiple choice by @KevinJump in https://github.com/KevinJump/uSync/pull/786\r\n* V13/dataserializers nullables by @KevinJump in https://github.com/KevinJump/uSync/pull/806\r\n* V13/dynamic root by @KevinJump in https://github.com/KevinJump/uSync/pull/807\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v13.3.0...v13.3.2",
     "prerelease": false,
     "umbracoMajor": 13
@@ -6962,7 +6962,7 @@
     "version": "16.0.5",
     "publishedAt": "2025-09-22T10:42:25Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/16.0.5",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v16.0.5",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v16.0.5",
     "notes": "This is a patch release for uSync v16 for Umbraco v16 - it contains some fixes to reported issues. \r\n\r\n## What's Changed\r\n* add missing translations for summary (over 1000) titles in report das… by @KevinJump in https://github.com/KevinJump/uSync/pull/796\r\n* add waiting state to the import upload button. by @KevinJump in https://github.com/KevinJump/uSync/pull/797\r\n* Fix #800 Add blockItemConverters  by @KevinJump in https://github.com/KevinJump/uSync/pull/801\r\n* V16/new trash handling by @KevinJump in https://github.com/KevinJump/uSync/pull/802\r\n* Fix - topological sort, - key not matching internally. by @KevinJump in https://github.com/KevinJump/uSync/pull/803\r\n\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v16.0.4...v16.0.5",
     "prerelease": false,
     "umbracoMajor": 16
@@ -7092,7 +7092,7 @@
     "version": "16.0.4",
     "publishedAt": "2025-08-26T10:36:00Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/16.0.4",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v16.0.4",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v16.0.4",
     "notes": "This is a minor patch release of uSync for Umbraco v16 - that contains a new feature that lets you move the uSync tree into it's own section of the backoffice. this has the effect of letting you give people uSync access who don't have settings access.\r\n\r\n> [!WARNING]\r\n> Access to uSync means a user can import changes to your site that would only normally be possible if they had settings access, as such moving uSync to a new section and removing settings access isn't reducing the level of control a user may have over your site it is mearly removing their access to the settings UI while they retain full access to what uSync will let them do. \r\n>\r\n> This is a UI not a security change, and should be treated as that. \r\n\r\n## What's Changed\r\n* Add a custom section with the uSync tree in it  by @KevinJump in https://github.com/KevinJump/uSync/pull/794\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v16.0.3...v16.0.4\r\n\r\n## Moving the uSync tree to it's own section\r\nAdding the new `MoveToSection` to the uSync settings. \r\n\r\n```json\r\n \"uSync\": {\r\n    \"Settings\": {\r\n      \"MoveToSection\": true\r\n    }\r\n  }\r\n```\r\n\r\nWill result in a new \"Synchronisation\" section being added to Umbraco.\r\n\r\n> [!NOTE]\r\n> You will have to add this section to the list of allowed sections for the groups you now want to access uSync (including the admin group)\r\n\r\n## Installing. \r\n\r\nYou can get into your project via nuget. \r\n\r\n```bash\r\ndotnet add package usync --version 16.*\r\n```\r\n\r\nor add it directly to the csproj file.\r\n\r\n```xml\r\n<PackageReference Include=\"uSync\" Version=\"16.*\" />\r\n```\r\n",
     "prerelease": false,
     "umbracoMajor": 16
@@ -7144,7 +7144,7 @@
     "version": "16.0.3",
     "publishedAt": "2025-08-22T11:08:05Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/16.0.3",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v16.0.3",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v16.0.3",
     "notes": "This is a minor patch release for uSync for Umbraco v16. It contains some minor UI tiding and the return of the picking ui back into the dashboard.\r\n\r\n## What's Changed\r\n* Fix - add-ons dashboard typo. by @KevinJump in https://github.com/KevinJump/uSync/pull/789\r\n* add back in the set picking functionality. by @KevinJump in https://github.com/KevinJump/uSync/pull/790\r\n* V16/UI tidy  by @KevinJump in https://github.com/KevinJump/uSync/pull/791\r\n* clean up some of the action and change methods we don't really use an… by @KevinJump in https://github.com/KevinJump/uSync/pull/792\r\n\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v16.0.2...v16.0.3",
     "prerelease": false,
     "umbracoMajor": 16
@@ -7430,7 +7430,7 @@
     "version": "16.0.2",
     "publishedAt": "2025-07-23T15:03:36Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/16.0.2",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v16.0.2",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v16.0.2",
     "notes": "Patch update - group picker, Roots behavior fixes and improved xml compare.\r\n\r\n## What's Changed\r\n* V16/thirteen roots update by @KevinJump in https://github.com/KevinJump/uSync/pull/784\r\n* member group picker (still saving int's) by @KevinJump in https://github.com/KevinJump/uSync/pull/785\r\n* tweak the xml compare, so we get less false positives in root diffrences. by @KevinJump in https://github.com/KevinJump/uSync/pull/787\r\n\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v16.0.1...v16.0.2",
     "prerelease": false,
     "umbracoMajor": 16
@@ -7469,7 +7469,7 @@
     "version": "13.3.0",
     "publishedAt": "2025-07-22T15:32:11Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/13.3.0",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v13.3.0",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v13.3.0",
     "notes": "This is a minor version release of uSync for Umbraco v13 it contains some updates for the 'roots' feature ( https://docs.jumoo.co.uk/usync/uSync/guides/syncRoot ) including the ability to define your own folders in code using the `ISyncFile` interface (so you can include folders from packages, and other projects into your roots tree).\r\n\r\n## What's Changed\r\n* introduce virtual public method for getting directory for items export by @bielu in https://github.com/KevinJump/uSync/pull/757\r\n* Update settings.controller.js by @jonathoncove3 in https://github.com/KevinJump/uSync/pull/754\r\n* V13/root merge fix by @KevinJump in https://github.com/KevinJump/uSync/pull/782\r\n* V13/13.3 release by @KevinJump in https://github.com/KevinJump/uSync/pull/783\r\n\r\n## New Contributors\r\n* @jonathoncove3 made their first contribution in https://github.com/KevinJump/uSync/pull/754\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v13.2.7...v13.3.0",
     "prerelease": false,
     "umbracoMajor": 13
@@ -7508,7 +7508,7 @@
     "version": "16.0.1",
     "publishedAt": "2025-07-15T13:56:06Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/16.0.1",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v16.0.1",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v16.0.1",
     "notes": "This is a patch release for uSync for umbraco v16 - it contains some fixes to known issues. mainly around migrating RTE values with block elements in them from v13 sites.\r\n\r\n## What's Changed\r\n* update regex patterns to generated ones by @KevinJump in https://github.com/KevinJump/uSync/pull/774\r\n* V16/rte migrations by @KevinJump in https://github.com/KevinJump/uSync/pull/777\r\n* Adds block level recursion to the RTE mappers that contain blocks. by @KevinJump in https://github.com/KevinJump/uSync/pull/778\r\n* Fixes #775 - disable language handler. by @KevinJump in https://github.com/KevinJump/uSync/pull/779\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v16.0.0...v16.0.1\r\n\r\n\r\n## Installing. \r\n\r\nYou can get into your project via nuget. \r\n\r\n```bash\r\ndotnet add package usync --version 16.*\r\n```\r\n\r\nor add it directly to the csproj file.\r\n\r\n```xml\r\n<PackageReference Include=\"uSync\" Version=\"16.*\" />",
     "prerelease": false,
     "umbracoMajor": 16
@@ -7768,7 +7768,7 @@
     "version": "16.0.0",
     "publishedAt": "2025-06-12T07:45:30Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/16.0.0",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v16.0.0",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v16.0.0",
     "notes": "This is the v16 release of uSync that is targeted for Umbraco v16. \r\n\r\nFor v16 we are focusing purely on stability, and performance as we work towards the next Long term support version v17 - so no new major 'features' are expected here, but we will over time be tweaking things and hopefully making it all work a bit better and faster.\r\n\r\n## What's Different?\r\nHopefully not to much in terms of keeping your sites in sync\r\n\r\n- Updates to what is and isn't synchronized as part of a workflow item \r\n- UI Dashboard tweaks, \r\n   - better spacing, icon and badge sizing, and report views, but you will probably not notice this \r\n\r\n## What's fixed\r\nv16 releases have kept pace the tweaks and fixed in the v15 branch so everything there plus\r\n- #773 Sort order publish fix for uSync.Complete pushes.\r\n\r\n## Installing. \r\n\r\nYou can get into your project via nuget. \r\n\r\n```bash\r\ndotnet add package usync --version 16.*\r\n```\r\n\r\nor add it directly to the csproj file.\r\n\r\n```xml\r\n<PackageReference Include=\"uSync\" Version=\"16.0.0\" />\r\n```\r\n",
     "prerelease": false,
     "umbracoMajor": 16
@@ -7898,7 +7898,7 @@
     "version": "15.1.9",
     "publishedAt": "2025-06-06T09:59:25Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/15.1.9",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v15.1.9",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v15.1.9",
     "notes": "This might be the last support v15 release of uSync for Umbraco v15 🤞 - it contains. fixes to some known issues.\r\n\r\n## What's Changed\r\n* V16/domains fix (#764) by @KevinJump in https://github.com/KevinJump/uSync/pull/766\r\n* handle published and unpublished seperate,  by @KevinJump in https://github.com/KevinJump/uSync/pull/771\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v15.1.8...v15.1.9\r\n\r\n_As of next Thursday (12th June 2025) all development works shifts onto the v16 release and no updates (bar security ones) will be made to the v15 version of uSync._ \r\n",
     "prerelease": false,
     "umbracoMajor": 15
@@ -8067,7 +8067,7 @@
     "version": "16.0.0-rc",
     "publishedAt": "2025-05-14T17:28:32Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/16.0.0-rc",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v16.0.0-rc",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v16.0.0-rc",
     "notes": "This is the release candidate version of uSync for Umbraco v16(rc2). it contains updates to keep things working on v16 and removes code that has been marked as obsolete in uSync for some time (2 versions).\r\n\r\n# Updates\r\n- Remove all methods marked \"Obsolete will remove in v16\" (lots and lots)\r\n- Set default for IsListView #758\r\n- Change settings dictionary from <string,string> to <string, object> for better intellisense in appsettings.json\r\n- Update package dependencies in client libraries,\r\n- Update HeyApi generation\r\n- Update Auth token handling. \r\n- \r\n",
     "prerelease": true,
     "umbracoMajor": 16
@@ -8093,7 +8093,7 @@
     "version": "15.1.8",
     "publishedAt": "2025-05-14T12:29:09Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/15.1.8",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v15.1.8",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v15.1.8",
     "notes": "## What's Changed\r\n* ⭐ Adds the ability to the mappers to also map the editorUIAlias (good f… by @KevinJump in https://github.com/KevinJump/uSync/pull/750\r\n* 🐛 FIX #749 - be less agressive when tiding up value json. by @KevinJump in https://github.com/KevinJump/uSync/pull/751\r\n* 🐛 FIX - Set Default list view when legacy IsListView is set in xml. by @KevinJump in https://github.com/KevinJump/uSync/pull/758\r\n* 🐛 FIX - force all xelement load and save's via the fileservice, by @KevinJump in https://github.com/KevinJump/uSync/pull/761\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v15.1.6...v15.1.8",
     "prerelease": false,
     "umbracoMajor": 15
@@ -8457,7 +8457,7 @@
     "version": "15.1.6",
     "publishedAt": "2025-04-03T10:27:25Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/15.1.6",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v15.1.6",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v15.1.6",
     "notes": "This is a patch release of uSync for Umbraco v15. It contains some fixes to known issues and improves import on first boot and startup. \r\n\r\n## What's Changed\r\n\r\n### Fixes\r\n* 🐛 Fix: Domain (Culture and Hostnames) not set on import. by @KevinJump in https://github.com/KevinJump/uSync/pull/737\r\n* 🐛 V15/first import fixes by @KevinJump in https://github.com/KevinJump/uSync/pull/739\r\n* 🐛 Fix #732 - tree sort order isn't set for new items on first import. by @KevinJump in https://github.com/KevinJump/uSync/pull/733\r\n* 🐛 V15/boot on appstarting fix by @KevinJump in https://github.com/KevinJump/uSync/pull/743\r\n* 🐛 V15/block merge fixes by @KevinJump in https://github.com/KevinJump/uSync/pull/748\r\n\r\n### Housekeeping.\r\n* 🧹 V15/code clean by @KevinJump in https://github.com/KevinJump/uSync/pull/740\r\n* 🧹 Update the links on the nonodes page. by @KevinJump in https://github.com/KevinJump/uSync/pull/742\r\n* 🧹 Tidy up some second pass code. by @KevinJump in https://github.com/KevinJump/uSync/pull/744\r\n\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v15.1.5...v15.1.6",
     "prerelease": false,
     "umbracoMajor": 15
@@ -8496,7 +8496,7 @@
     "version": "13.2.7",
     "publishedAt": "2025-03-28T14:59:21Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/13.2.7",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v13.2.7",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v13.2.7",
     "notes": "uSync v13 patch release. some backported things from v15 and a couple of fixes to reported issues. \r\n\r\n## What's Changed\r\n* ⭐ Extra 'export' method, so you can export single items. by @KevinJump in https://github.com/KevinJump/uSync/pull/720\r\n* ⭐ Update settings schema for custom stop / start file locations (see https://docs.jumoo.co.uk/usync/uSync/guides/once)\r\n* 📝 Increase the sorting range from 1000 to 10000 so paged sorting of large media folders still works\r\n* 📝 Workaround for Dictionary Caching in Umbraco v13.7.x release (see https://forum.umbraco.com/t/usync-imported-translations-get-flat-structure-instead-of-being-nested/1754)\r\n* 📝 Update the urls and links on the uSync \"nonodes\" spash page\r\n* 🐛 Sometimes the boot sequence for assets is out of sync with rest of uSync items.\r\n* 🐛 Fix #745 - sort order of properties in blocklist/grid items isn't consistent between instances (aka. we sort them better now).\r\n\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v13.2.6...v13.2.7",
     "prerelease": false,
     "umbracoMajor": 13
@@ -8548,7 +8548,7 @@
     "version": "15.1.5",
     "publishedAt": "2025-03-18T16:50:05Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/15.1.5",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v15.1.5",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v15.1.5",
     "notes": "This is a patch release for uSync for Umbraco v15. it contains some fixes for reported issues.\r\n\r\n> [!NOTE]\r\n> v15.1.4 - contained a regression bug and was withdrawn, make sue if you updated super-fast (like before we announced the release fast) that you move to v15.1.5. \r\n\r\n\r\n## What's Changed\r\n* Fixed #728. When guid is empty (but not blank) we should set it to blank by @KevinJump in https://github.com/KevinJump/uSync/pull/729\r\n* Fix: Dependencies checks for blocks not passing correct value to sub dependencies. by @KevinJump in https://github.com/KevinJump/uSync/pull/735\r\n* Fix: Regression blank list views cause content not to load (v15.1.4 bug) by @KevinJump in https://github.com/KevinJump/uSync/pull/736\r\n\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v15.1.3...v15.1.5",
     "prerelease": false,
     "umbracoMajor": 15
@@ -8704,7 +8704,7 @@
     "version": "15.1.3",
     "publishedAt": "2025-02-27T15:54:48Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/15.1.3",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v15.1.3",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v15.1.3",
     "notes": "This is a patch release of uSync for Umbraco v15, it contains fixes to blockList and BlockGrid merging when using roots, and to deletes for contenttypes,mediatypes and membertypes. \r\n\r\n## What's Changed\r\n\r\n\r\n### Fixes\r\n* 🐛 V15/root merge fix by @KevinJump in https://github.com/KevinJump/uSync/pull/723\r\n* 🐛 Fix #722 - Contain based types don't delete since we moved delete to … by @KevinJump in https://github.com/KevinJump/uSync/pull/724\r\n\r\n### Updates\r\n* 📝  update the ui settings. by @KevinJump in https://github.com/KevinJump/uSync/pull/719\r\n* 📝 blank the merged blockgroups if they are blank (makes the compare slightly better by @KevinJump in https://github.com/KevinJump/uSync/pull/725\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v15.1.2...v15.1.3\r\n\r\n## What's Changed\r\n\r\n\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v15.1.2...v15.1.3",
     "prerelease": false,
     "umbracoMajor": 15
@@ -8886,7 +8886,7 @@
     "version": "15.1.2",
     "publishedAt": "2025-02-14T11:08:00Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/15.1.2",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v15.1.2",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v15.1.2",
     "notes": "This is a patch release of uSync for Umbraco v15 it contains some minor fixes and updates, The UI has been tidyed up a bit.\r\n\r\n## What's Changed\r\n\r\n### Updates\r\n* ⭐ Update the layout of the dashboard ui. by @KevinJump in https://github.com/KevinJump/uSync/pull/707\r\n* ⭐  #368 - Add \"CreateOnlyDelete\" handler option, so things can be deleted  by @KevinJump in https://github.com/KevinJump/uSync/pull/704\r\n\r\n### Fixes\r\n* 🐛 Fix: ensure bulk notifications fire and post import runs as required. by @KevinJump in https://github.com/KevinJump/uSync/pull/706\r\n* 🐛 Firstboot, publish cache refresh when content is imported. by @KevinJump in https://github.com/KevinJump/uSync/pull/710\r\n* 🐛 Regression - regroup the results on the report by @KevinJump in https://github.com/KevinJump/uSync/pull/711\r\n* 🐛 Fix: Template paths are not set correctly on first import by @KevinJump  in https://github.com/KevinJump/uSync/pull/716\r\n\r\n### Maintenance \r\n* 📝 V15/xml comments by @KevinJump in https://github.com/KevinJump/uSync/pull/713\r\n* 📝  Update the readme files. by @KevinJump in https://github.com/KevinJump/uSync/pull/715\r\n\r\n\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v15.1.1...v15.1.2",
     "prerelease": false,
     "umbracoMajor": 15
@@ -9055,7 +9055,7 @@
     "version": "15.1.1",
     "publishedAt": "2025-01-20T14:56:38Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/15.1.1",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v15.1.1",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v15.1.1",
     "notes": "This is the patch release of uSync for Umbraco v15. it contains patches to known issues. \r\n\r\n## Fixes \r\n* #694 - Block Grid and Block list unexpected errors when using root site\r\n* Ability to set the stop and once files via config. (see https://docs.jumoo.co.uk/usync/uSync/guides/once)\r\n\r\n## What's Changed\r\n* Update readme.txt to 'Fifteen' by @mttblss in https://github.com/KevinJump/uSync/pull/697\r\n\r\n## New Contributors\r\n* @mttblss made their first contribution in https://github.com/KevinJump/uSync/pull/697\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v15.1.0...v15.1.1",
     "prerelease": false,
     "umbracoMajor": 15
@@ -9081,7 +9081,7 @@
     "version": "13.2.6",
     "publishedAt": "2025-01-09T11:28:25Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/13.2.6",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v13.2.6",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v13.2.6",
     "notes": "This is a v13 patch release for uSync for Umbraco v13, it contains some updates and fixes to known issues.\r\n\r\n## What's Changed\r\n* Add state to cancellable events by @bielu in https://github.com/KevinJump/uSync/pull/686 (Fixes #682)\r\n* Introduce method of internal to make other protected and virtual by @bielu in https://github.com/KevinJump/uSync/pull/690 (Fixes #679)\r\n* V13/j object sorting by @KevinJump in https://github.com/KevinJump/uSync/pull/695 \r\n* Config options for usync.once and usync.stop files\r\n\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v13.2.5...v13.2.6",
     "prerelease": false,
     "umbracoMajor": 13
@@ -9107,7 +9107,7 @@
     "version": "15.1.0",
     "publishedAt": "2024-12-11T12:56:58Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/15.1.0",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v15.1.0",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v15.1.0",
     "notes": "This is the v15.1.0 release of uSync for Umbraco v15.1 - it contains updates for uSync to work with the latest release of Umbraco. \r\n\r\n# What's new\r\n- ⭐ Groups result boxes . Making it easier to see changes by type on an import\r\n- ⭐  Support  Remote Management API calls for uSync methods\r\n- ⭐ Improved styling and layout for imports and change lists\r\n\r\n\r\n![image](https://github.com/user-attachments/assets/b78c3309-f1c6-4bc3-b4f8-90d433f8cc4a)\r\n\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v15.0.2...v15/15.1-dev",
     "prerelease": false,
     "umbracoMajor": 15
@@ -9146,7 +9146,7 @@
     "version": "15.0.2",
     "publishedAt": "2024-12-04T11:42:47Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/15.0.2",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v15.0.2",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v15.0.2",
     "notes": "This is a minor patch update for uSync for Umbraco v15 - it contains fixes for how some properties are serialized inside block list/grid elements. \r\n\r\n## Changes\r\n- 🐛 : Fix #691 - Some properties are a serialized incorrectly inside blocklist and blockgrid elements\r\n- ➡️ : Merge #686 - Add states to cancellable events (v13 update).\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v15.0.1...v15.0.2",
     "prerelease": false,
     "umbracoMajor": 15
@@ -9614,7 +9614,7 @@
     "version": "15.0.1",
     "publishedAt": "2024-11-15T14:06:19Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/15.0.1",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v15.0.1",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v15.0.1",
     "notes": "## What's Changed\r\n* Fix case sensitive folder on linux, means dashboard is blank #683 \r\n* Fix unawaited tasks causing bad serialization by @matthewcare in https://github.com/KevinJump/uSync/pull/685\r\n\r\n## New Contributors\r\n* @matthewcare made their first contribution in https://github.com/KevinJump/uSync/pull/685\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v15.0.0...v15.0.1",
     "prerelease": false,
     "umbracoMajor": 15
@@ -9653,7 +9653,7 @@
     "version": "15.0.0",
     "publishedAt": "2024-11-14T09:37:01Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/15.0.0",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v15.0.0",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v15.0.0",
     "notes": "This is the main release of uSync for Umbraco v15. It contains a ton of breaking changes and updates, which means we are ready for the future 👨‍🚀 \r\n\r\nIt also means that any code written to work alongside uSync will need some alterations to work with the v15 one. _(but your code probably needed updates to work with Umbraco v14 and v15 anyway)._\r\n\r\n> _If v14 was all about the new Web Components based front end, v15 is all about the backend, changes to caches, internal services and all that stuff. it's been described as the [closest thing to brain surgery on the cms](https://x.com/BjarkeBerg/status/1841428975119204518) by the umbraco team._\r\n\r\n# async all the things.\r\nWhere possible everything is now async which is why this release has over 22,000 lines of 'code' changed compared to v14. _(I mean i don't think we have that much 'code' but it just means we've touched almost everything this time)_\r\n\r\nWe have done this because well quite frankly its time but also because this is where Umbraco is heading / already at, and v15 is where some of the non-async stuff starts to drop away. So having everything async means we can move to that brave new world, and while on a super-fast SSD local development machine you might not notice, on slow, latency inducing cloud platforms things should be a lot smoother. \r\n\r\nThere are still little bits of Umbraco that are not async yet, but we have prepared usync for when they are so hopefully the transition for us will be less painful. \r\n\r\n# breaking bad.\r\nSpeaking of pain, moving to async we have broken a lot of stuff, we considered transition and then decided that we are not a development framework, we are a tool so we would take the hit, and while we are doing that, we would also break some more stuff. \r\n\r\nWe have marked many a thing (175 methods) as obsolete in v15, but even then, there are still a few things you might just have to do - to get things to actually work in uSync v15\r\n \r\nSo, in no particular order and almost certainly missing things out. If you have any code using uSyncs internals you will need to do the following: \r\n\r\n- **sync handlers and serializers are now async :** you will need to move from the non-async to the async methods (e.g `FindItem` is obsolete and you need to implement `FindItemAsync`) \r\n- ** dependency checkers and trackers are async:** e.g.  moving to `CheckDependencyAsync`\r\n- ** service operations are async:** you get the idea, `Import` - still works but - is now `ImportAsync`\r\n- **all services are now interfaced: ** any references to the uSync services should now be via the interface, _also because visual studio moans at us every day_ the `u` has gone from uSync<servicename> (e.g `uSyncService` is now accessed via `ISyncService`)",
     "prerelease": false,
     "umbracoMajor": 15
@@ -10134,7 +10134,7 @@
     "version": "14.2.0",
     "publishedAt": "2024-09-11T15:33:44Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/14.2.0",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v14.2.0",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v14.2.0",
     "notes": "This is a major minor release of uSync for Umbraco v14. it contains a number of changes/improvements and feature refinements. \r\n\r\nn.b. - we are skipping right to v14.2 because uSync now requires Umbraco v14.2. So we are (for know alignling the versions).\r\n\r\n# What's new. \r\n- Less agressive notifications \r\n- Improved packaging \r\n- better migration handling .\r\n\r\n> Code tidy. \r\nFirstly there are loads of small tweaks and changes, as we use v14 more we are finidng the best way to do certain things, so code updates and migrates to these newer 'best practices' making it all a bit more stable and hopefully usefull - the big highlights for these changes are below: \r\n\r\n## Less agressive delayed notifications. \r\nDuring testing between versions we have noticed that when all the notifications are delayed and handled together a single content failure can cause none on the content items to appear on an import - if we split it all back into invidiual imports and notifications then the content that works will show up.\r\n\r\nUmbraco v14 is a lot less forgiving of property data than Umbraco v13 which means if you have a single property with invalid data you can't import or see the content page inside umbraco. This wouldn't be a real problem as long as you never corrupt your property data. which again won't be a problem if you don't migrate and certainly will be less of a problem if you don't use the v13 Umbraco StarterKit package as a test source! \r\n\r\nthe Umbraco v13 package imports content where the property values are setup using grid JSON values inside BlockGrid properties . as an example of v13 vs v14 - this is OK on a v13 site the property doesn't load the data, but you can see the page, and you can fix that single property by updating it and editing it. \r\n\r\nIn umbraco v14 the invalid property data means the import fails, and if the page is already imported and you break the property data the actual content page will not load at all, and you would need to delete it and recreate the whole page. (we had an issue in the Umbraco Core for this type of failure, it has however being closed for now :( https://github.com/umbraco/Umbraco-CMS/issues/16165 )\r\n\r\n## Improved packaing.\r\nIts still a big learning curve how to package up things for Umbraco v14, and because uSync is actually then used inside other packages (uSync.Complete) we need to package it up in such a way that you can install it 'normally' via nuget and for development you can also install the npm client package so you can access and re-use all the components and dialogs. \r\n\r\nwith a lot of hints and help from @mattbrailsford (see https://dev.to/mattbrailsford/deploying-typescript-type-definitions-for-umbraco-v14-packages-5eg4) we know have a deployable npm package which we have been using in the contining development of uSync.Complete.\r\n\r\nWe have also followed @skttl's example and put the packagemanifest into c# code. ( https://dev.to/skttl/server-side-registering-of-package-manifest-in-umbraco-14-49go ) - the big advantage here is versioning, the version number can now be dynamically pulled from the site assemblies, so when we update the version it all happens automagically, and it doesn't change any files in the repo, so there are less random check ins. (you can see our manifestreader implimentation here : https://github.com/KevinJump/uSync/blob/v14/dev/uSync.Backoffice.Management.Client/uSyncManifestReader.cs) \r\n\r\n## Better migration handling.\r\nuSync v14 does light touch migration when you give it v13 files, it detects this and will handle some changes from old data types into the new ones. for this version we've fixed an issue with Umbraco.Tags migrations, and we are looking again at others. \r\n\r\n## Cleaner UI.\r\nWe've added some nicer UI around progress, and errors, and details of what is going on, these don't change functionality but do make it all a bit easier to use. \r\n\r\n![image](https://github.com/user-attachments/assets/c7f9734a-50c0-4556-919b-53fc536ba43b)\r\n\r\n## v13 fixes, \r\n- All the fixes in v13.2.4 / 2.5 and 2.6 are incorprated into this release. \r\n\r\n--- \r\n# Getting uSync\r\n\r\nThe normal way. is via nuget. \r\n\r\n```\r\ndotnet new add package uSync --version 14.2\r\n```\r\n\r\n\r\n",
     "prerelease": false,
     "umbracoMajor": 14
@@ -10199,7 +10199,7 @@
     "version": "13.2.5",
     "publishedAt": "2024-08-28T10:27:50Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/13.2.5",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v13.2.5",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v13.2.5",
     "notes": "This is a patch release of uSync for Umbraco v13, it contains some fixes to reported issues. \r\n\r\n## Fixes\r\n* 🐛  Fix #663 - Some Languages clash when they share an LCID\r\n* ⭐  Allow for \"clean\" roots so items can deleted from the root of media/content on publish\r\n* 🐛 #656 - Template deletes can sometimes happen out of order and cause templates to be recreated and change id,\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v13.2.4...v13.2.5",
     "prerelease": false,
     "umbracoMajor": 13
@@ -10238,7 +10238,7 @@
     "version": "13.2.4",
     "publishedAt": "2024-06-27T10:59:37Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/13.2.4",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v13.2.4",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v13.2.4",
     "notes": "This is a patch release for uSync for Umbraco v13, it contains patches and updates for known issues. \r\n\r\n## What's Changed\r\n\r\n* Fix #648 - Blueprint templates are not imported if the handler is disabled in the default set but enabled in another set. \r\n* Fix #653 - Check for null 'allowedContentTypes' by @KevinJump in https://github.com/KevinJump/uSync/pull/654\r\n* Fix #649 - Member composition not added to Member type on synching\r\n* Solution re-org (makes it easier to work on multiple versions of the package)\r\n* Fix the webhooks icon on the uSync dashboard. \r\n\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v13.2.3...v13.2.4",
     "prerelease": false,
     "umbracoMajor": 13
@@ -10706,7 +10706,7 @@
     "version": "14.0.0",
     "publishedAt": "2024-05-30T07:09:20Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/14.0.0",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v14.0.0",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v14.0.0",
     "notes": "_This is a Major release of uSync for Umbraco v14 and the new Umbraco Backoffice._ \r\n\r\n> [!WARNING]\r\n> Things have changed! Read all the release notes before running that add package command!,\r\n\r\nThe latest v14 release of uSync works on Umbraco v14 only. v14 of Umbraco is a complete replacement of the backoffice user interface, alongside significant changes to the API that Umbraco and packages use to communicate between the user interface and the server. \r\n\r\n![image](https://github.com/KevinJump/uSync/assets/431231/df24ce87-a696-4d47-824c-967933ebccab)\r\n\r\n\r\nThis release comes with [a number of known issues with Umbraco v14](https://github.com/umbraco/Umbraco-CMS/issues?q=is%3Aissue+is%3Aopen+v14), and you should check these, alongside [our known issues](https://github.com/KevinJump/uSync/issues?q=is%3Aissue+is%3Aopen+v14), before you fully commit to using Umbraco v14 and/or uSync v14 on a live production site.\r\n\r\n# What's New\r\n- New Backoffice UI.\r\n- New Management API\r\n- New shared npm library for other uSync packages\r\n\r\n# Known Issues \r\n- Check [Umbraco's list of v14 issues](https://github.com/umbraco/Umbraco-CMS/issues?q=is%3Aissue+is%3Aopen+v14) before you start.\r\n- [uSync v14 issues](https://github.com/KevinJump/uSync/issues?q=is%3Aissue+is%3Aopen+v14)\r\n- uSync.History is not yet part of this package\r\n- [See our status page for the status of all the uSync packages](https://github.com/KevinJump/uSync/discussions/646).\r\n\r\n# Installing\r\nuSync can be installed as part of a calorie-controlled diet. and via NuGet for your umbraco projects.\r\n\r\n```bash\r\ndotnet add package uSync --version 14.0.0\r\n```\r\n\r\n# Umbraco v14 Support Lifetime\r\nIt is worth noting that Umbraco v14 is a Short-Term Support (STS) release and has a limited support lifetime. Bug fix level support ends in November 2024 and the release is End of Life (EOL) March 2025. v13 of Umbraco has Long Term Support (LTS) until Dec 2025 (security updates until Dec 2026) and **we would still consider v13 the sensible choice for any large-scale production-ready site development at this time.** \r\n\r\n# Migrating to Umbraco v14 using uSync \r\nWhere possible, we have attempted to make it as seamless as we can to use uSync v13 files on a new uSync v14 site. However, with the number of changes to the Backoffice, alongside several property editors being removed from v14, **we strongly recommend that you only migrate sites to Umbraco 14 from Umbraco v13 if you are not using any obsoleted property editors (datatypes) and you are happy with the functionality of your site and the Backoffice on Umbraco v13.**\r\n\r\nMigrating while you are using obsolete property editors might result in data and content loss, and you can’t then easily know if the issue with your migrated site is related to the new v14 Backoffice / APIs or the property editor changes you will have made. \r\n\r\n## Converting uSync/v9 to uSync/v14\r\nFor uSync v14 we have changed the default folder that uSync files are stored in from the existing uSync/v9 folder to uSync/v14. This reflects the fact that there are some changes between the uSync files on v14 and it is better to have a new clean folder for your setup then continue with the existing v9 files. \r\n\r\n### Legacy Conversion\r\nIf your site contains a uSync/v9 folder uSync will detect this and display a ‘legacy’ tab in the uSync dashboard.\r\n\r\nThis legacy tab will provide you with some information about the v9 folder and any removed property editors that it finds. It will also give you the opportunity to either ignore the legacy folder or copy it to the uSync/v14 folder where you can use it to seed your new site. \r\n\r\n**We strongly recommend that this is only performed on a development copy of your site where you have full database backups and are willing to reset the site should the migration not go smoothly.**\r\n\r\nAfter copying the v9 folder to uSync/v14, you can import your settings to your new v14 site. If this is successful, you should perform a clean export to get the new uSync/v14 files in the latest format for the site.\r\n\r\nHappy uSyncing...",
     "prerelease": false,
     "umbracoMajor": 14
@@ -10966,7 +10966,7 @@
     "version": "13.2.3",
     "publishedAt": "2024-05-24T07:19:11Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/13.2.3",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v13.2.3",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v13.2.3",
     "notes": "This is a minor patch release for uSync v13 for Umbraco v13 it contains minor fixes to known issues. \r\n\r\n## What's Changed\r\n* 🐛  Fixed #683 - relations not exporting. by @KevinJump in https://github.com/KevinJump/uSync/pull/639\r\n* 🐛  Fixed #635 - duplicates when same item has multiple delete records.\r\n\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v13.2.2...v13.2.3",
     "prerelease": false,
     "umbracoMajor": 13
@@ -11174,7 +11174,7 @@
     "version": "13.2.2",
     "publishedAt": "2024-04-30T17:41:42Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/13.2.2",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v13.2.2",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v13.2.2",
     "notes": "This is a minor release of uSync for Umbraco v13 it contains a fix to stop the false reporting of duplicates when the usync folder contains renamed elements /\r\n\r\n# Fixes\r\n#634 & #635  - Duplicate items reported, when there are none \r\n\r\n> when something is renamed usync saves a 'empty' file over the existing item so that duplicate files don't hang around on deployments. an error creeped in v13.2.0 that didn't take full account of this and sometimes reported the renames as duplicates. \r\n\r\n> this is now fixed with this patch release. \r\n\r\n```bash\r\ndotnet add package uSync --version 13.2.2\r\n```",
     "prerelease": false,
     "umbracoMajor": 13
@@ -11213,7 +11213,7 @@
     "version": "13.2.1",
     "publishedAt": "2024-04-22T20:49:27Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/13.2.1",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v13.2.1",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v13.2.1",
     "notes": "This is a patch release of uSync for Umbraco v13, it contains some small fixes for people using roots,\r\n\r\n## What's Changed\r\n- Fix for #623 Files are created in \"default\" export folder when they are the same as in the root folder\r\n- Fix for #622 Apply button doesn't work for changes constructed from merged items.\r\n- Fix for false positive duplicates when using clean function.\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v13.2.0...v13.2.1\r\n\r\n```bash\r\ndotnet add package uSync --version 13.2.1\r\n```",
     "prerelease": false,
     "umbracoMajor": 13
@@ -11252,7 +11252,7 @@
     "version": "14.0.0-rc1",
     "publishedAt": "2024-04-17T19:09:06Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/14.0.0-rc1",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v14.0.0-rc1",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v14.0.0-rc1",
     "notes": "This is the pre-release version of uSync v14 for Umbraco v14-rc1. It conains the working of uSync for Umbraco v14 with the new backoffice UI. \r\n\r\n# Release Notes. \r\nThe core functionality of uSync is present in this release so you can sync between sites, and key your site version controlled while working on Umbraco v14 - there are however there are several notes and cavieates to working with this release and Umbraco 14-rc1 - you should familiarize yourself with them to set expectations.\r\n\r\n# Known issues. \r\n\r\n## Umbraco Issues\r\nThere are a number of Umbraco issues that we have logged during the testing of this uSync release they affect certain types of property editors and settings within them that can cause pages or bits of your site to become un-editable, you should be aware of this issues: \r\n   -  https://github.com/umbraco/Umbraco-CMS/issues/16080 (Checkbox and Dropdowns don't work)\r\n   - https://github.com/umbraco/Umbraco-CMS/issues/16081 (Dropdown lists cannot be set to multi-select)\r\n   - https://github.com/umbraco/Umbraco-CMS/issues/16083 (Setting a Image upload folder on a Rich Text editor causes pages to not save/load)\r\n   -  https://github.com/umbraco/Umbraco-CMS/issues/16084 (Tags settings of CSV or Json cause pages to not save/load).\r\n\r\n> [!WARNING]\r\n> **There are a couple of bugs, which mean for certain types and settings you will see errors or blank pages inside umbraco, these are not uSync issues**\r\n\r\n## \"Migrating\" from older version.\r\nAt the moment there is no legacy to new property editor migration inside uSync, (you can however use uSync.Migrations). So migrating a site that has now discontinued property editors on (Grid, Nested Content) will not work. \r\n\r\nIt is our intention to provide a smoother migration within uSync as we approach release. but for now uSync.Migrations will provide you with the ability to migrate to BlockGrid and BlockList on a v13 site.\r\n\r\n> [!NOTE]\r\n> **Post RC1 - some inline migration tools for legacy to supported types will be included in uSync**\r\n\r\n## DataType Migration\r\nInternally inside Umbraco the storage and settings for a large number of the existing datatypes has changed, as such the settings stored inside any uSync files will need updating.\r\n\r\nFor known changes and types we have build this into the release! - \r\n- Importing files from Umbraco v13 with known types will result in uSync automagically converting those datatype config values to the new format on import \r\n- After import and when you are happy things are as expected you should perform a full export to write these new configurations out to disk\r\n\r\n> [!NOTE]\r\n> **RC1 - uSync will dynamically conver datatype configuration for know \"supported\" types from v13 to v14 formats on import**\r\n\r\n## Breaking Changes\r\n- Moving from v9-13 the default uSync folder has been renamed from uSync/v9 to uSync/v14\r\n- The format of the configuration for datatypes has changed, migration of known types is built into to v14 (see datatype migrations) - but again custom code, might need adjusting\r\n- There are changes to the `ISyncHandler`, `ISyncMapper` and `IConfigurationSerializer` interfaces any custom code might/will need updating. \r\n\r\n> [!WARNING]\r\n> ** Custom code will need to be examined, updated and you might need to copy things to a new folder**\r\n\r\n## Summary\r\nSo with that all that said and absorbed, you can download and enjoy uSync as part of your brave new Umbraco world experiences.\r\n\r\n```\r\ndotnet add package uSync --prerelease\r\n```\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v13.2.0...v14.0.0-rc1",
     "prerelease": true,
     "umbracoMajor": 14
@@ -11265,7 +11265,7 @@
     "version": "13.2.0",
     "publishedAt": "2024-04-17T10:06:07Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/13.2.0",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v13.2.0",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v13.2.0",
     "notes": "This is a minor release of uSync for Umbraco v13. it contains some fixes _(mainly around how deletes appear in reports and are treated by Roots and export rules)_, and the ability to sync webhooks between sites. \r\n\r\n## What's Fixed\r\n* 🐛  Fix #224 - Observe root folder value in root folder array by @KevinJump in https://github.com/KevinJump/uSync/pull/606\r\n* 🐛 Fix #609 Default language importing. by @KevinJump in https://github.com/KevinJump/uSync/pull/614\r\n* 🐛 Use folders provided in options over config by @ljfio in https://github.com/KevinJump/uSync/pull/610\r\n* 🐛 Fix #607 - datatypes don't delete on final pass. by @KevinJump in https://github.com/KevinJump/uSync/pull/615\r\n* 🐛 fix #605 - check if delete file should be written to disk, by serializing item one last time. by @KevinJump in https://github.com/KevinJump/uSync/pull/616\r\n* 🐛  Fix - delete entries show up twice in report and actions. by @KevinJump in https://github.com/KevinJump/uSync/pull/617\r\n* 🐛  #612 -XCData Null checks by @KevinJump in https://github.com/KevinJump/uSync/pull/618\r\n* 🐛 * Fix for #619. and #620 how roots reports and treats deleted items up the tree by @KevinJump in https://github.com/KevinJump/uSync/pull/621\r\n\r\n## What's New\r\n* ⭐ Add serializers and handlers for webhooks. by @KevinJump in https://github.com/KevinJump/uSync/pull/613\r\n* ⭐ Ability to set the history folder's location via config by @henryjump in d0f06eb\r\n\r\n\r\n## New Contributors\r\n* @ljfio made their first contribution in https://github.com/KevinJump/uSync/pull/610\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v13.1.3...v13.2.0\r\n",
     "prerelease": false,
     "umbracoMajor": 13
@@ -11720,7 +11720,7 @@
     "version": "13.1.3",
     "publishedAt": "2024-03-14T12:57:18Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/13.1.3",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v13.1.3",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v13.1.3",
     "notes": "This is a minor patch to uSync to address an issue with uSync.Roots and paths on Linux, \r\n**You will only need to patch if you are running Umbraco on Linux**\r\n\r\n# What's new \r\n- Fix for #604  - Abs Path correction when finding path on Linux\r\n\r\n# Installing \r\n\r\n```\r\ndotnet add package uSync --version 13.1.3\r\n```",
     "prerelease": false,
     "umbracoMajor": 13
@@ -11733,7 +11733,7 @@
     "version": "13.1.2",
     "publishedAt": "2024-03-11T16:06:18Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/13.1.2",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v13.1.2",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v13.1.2",
     "notes": "## Fixes\r\n* Fix #592 - uSync creates \"empty\" files when using roots and root, or usync folder is outside of website root. \r\n* Fix #594 - When importing from file the \"import\" button runs a report\r\n\r\n## Updates\r\n* Adds UI to the report to make it eaiser to spot sources. by @KevinJump in https://github.com/KevinJump/uSync/pull/598\r\n\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v13.1.1...v13.1.2",
     "prerelease": false,
     "umbracoMajor": 13
@@ -11785,7 +11785,7 @@
     "version": "13.1.1",
     "publishedAt": "2024-02-28T10:10:35Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/13.1.1",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v13.1.1",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v13.1.1",
     "notes": "This is a patch release for uSync v13 for Umbraco v13. it contains minor fixes for an issue that can occur during a full import, and how roots configuration handles custom folders. \r\n\r\n## Fixes \r\n* 🐛 Fix: Custom root folders are just added to existing root folders when set. by @KevinJump in https://github.com/KevinJump/uSync/pull/588\r\n* 🐛 Fix #590 - Second pass details check. by @KevinJump in https://github.com/KevinJump/uSync/pull/591\r\n\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v13.1.0...v13.1.1",
     "prerelease": false,
     "umbracoMajor": 13
@@ -12006,7 +12006,7 @@
     "version": "13.1.0",
     "publishedAt": "2024-02-15T09:58:42Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/13.1.0",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v13.1.0",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v13.1.0",
     "notes": "This is a major minor release of uSync 13 for Umbraco v13, it contains the uSync.Roots feature and improvements in sorting and notification performance for the core uSync package.\r\n\r\n## What Fixed\r\n* 🐛 Fix for the stylesheet toolbar name changing. by @KevinJump in https://github.com/KevinJump/uSync/pull/578\r\n* 🐛 #583 - removes .substring(1) from handler names by @liamlaverty \r\n\r\n## What's new \r\n*  🌟 V13/roots - Roots functionality, for Umbraco v13 by @KevinJump in https://github.com/KevinJump/uSync/pull/577\r\n* ⭐ Background threading of notifications (off by default)\r\n\r\n## 🌳Roots\r\nuSync Roots, offers a new way of working with multiple sites, allowing you to have \"root\" sites that your site can inherit settings and content from, with fancy merging™️, you can even have individual properties merge between sites without losing the ability for the master site to still update the doctypes. \r\n\r\nfor more information [checkout our documentation on uSync.Roots](https://docs.jumoo.co.uk/usync/uSync/guides/syncRoot). \r\n\r\n## 🧵Background Notifications \r\nWith the introduction of scoped notifications, you might now see a \"Processing Notifications (xxx)\" message during a sync, this is when all the Umbraco notification events fire. With background notification these notifications are sent off to a background thread for processing, so you can get back to your site quicker. (the notifications still all happen in the background).\r\n\r\nFor a lot of sites, the existing process is fine, but for sites with a lot of content this will reduce the amount of time you sit around waiting for a sync to finish.\r\n\r\nthere are certain circumstances where you might not want background notifications, and it does change the ways to identify a uSync triggered save. so, the feature is off by default on v13 sites. it will become the default when we move to Umbraco v14. \r\n\r\n[Check out the background threading documentation](https://docs.jumoo.co.uk/usync/uSync/guides/background) for more information.\r\n\r\n## New Contributors\r\n* @liamlaverty made their first contribution in https://github.com/KevinJump/uSync/pull/584\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v13.0.1...v13.1.0",
     "prerelease": false,
     "umbracoMajor": 13
@@ -12253,7 +12253,7 @@
     "version": "8.11.8",
     "publishedAt": "2024-02-01T12:25:34Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/8.11.8",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v8.11.8",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v8.11.8",
     "notes": "This is a minor update for uSync for Umbraco 8 - it contains some minor fixes around date formatting in nested content items. \r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v8.11.7...v8.11.8\r\n\r\n# Fixes\r\n- 1adb4b56fe28b5eaafd4861947fdb9eac23f6e87 - extra check for sortable dates when importing date elements\r\n-  Date formatting inside nested content 12281a73ea35cce51df232dd827c19db0aae8a25",
     "prerelease": false,
     "umbracoMajor": 8
@@ -12513,7 +12513,7 @@
     "version": "10.7.3",
     "publishedAt": "2024-01-23T11:40:38Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/10.7.3",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v10.7.3",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v10.7.3",
     "notes": "This is a patch release for uSync for Umbraco 10. It contains some fixes that where in uSync releases v12.2.3 (umbraco v12).\r\n\r\nUpdates : \r\n- Use IsValidJsonString, inplace of DetectIsJson - more reliable. by @KevinJump in https://github.com/KevinJump/uSync/pull/567- fixes #573 \r\n- Also Welsh Translations by @OwainJ #556 \r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v10.7.2...v10.7.3",
     "prerelease": false,
     "umbracoMajor": 10
@@ -12760,7 +12760,7 @@
     "version": "10.7.2",
     "publishedAt": "2024-01-15T12:02:24Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/10.7.2",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v10.7.2",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v10.7.2",
     "notes": "This is a patch release for uSync v10 for Umbraco v10.\r\n\r\n#Fixes \r\n#575 - error messages are not shown when errors happen during import\r\n#573 - curly braces content is sometimes mistaken for json when its not.\r\n\r\n\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v10.7.1...v10.7.2",
     "prerelease": false,
     "umbracoMajor": 10
@@ -12773,7 +12773,7 @@
     "version": "12.2.3",
     "publishedAt": "2024-01-15T12:02:21Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/12.2.3",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v12.2.3",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v12.2.3",
     "notes": "This is a patch release for uSync on umbraco Umbraco 12\r\n\r\n# Fixes\r\n#575  - errors are not displayed when there is an error during import\r\n\r\n## What's Changed\r\n* Added Welsh translations by @OwainJ in https://github.com/KevinJump/uSync/pull/556\r\n* Use IsValidJsonString, inplace of DetectIsJson - more reliable. by @KevinJump in https://github.com/KevinJump/uSync/pull/567\r\n\r\n## New Contributors\r\n* @OwainJ made their first contribution in https://github.com/KevinJump/uSync/pull/556\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v12.2.2...v12.2.3",
     "prerelease": false,
     "umbracoMajor": 12
@@ -12786,7 +12786,7 @@
     "version": "13.0.1",
     "publishedAt": "2024-01-15T12:02:18Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/13.0.1",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v13.0.1",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v13.0.1",
     "notes": "This is a patch release of uSync v13 for Umbraco v13 it contains as fix for displaying errors on import (a typo in the error handling meant the error didn't show)\r\n\r\n# Fixes\r\n#575 - uSync appears to hang when there is an import error.",
     "prerelease": false,
     "umbracoMajor": 13
@@ -12955,7 +12955,7 @@
     "version": "13.0.0",
     "publishedAt": "2023-12-14T11:58:09Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/13.0.0",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v13.0.0",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v13.0.0",
     "notes": "This is a major release update for uSync for Umbraco - to support Umbraco 13 which is also a major release. \r\n\r\nThis release contains updates so uSync will work with Umbraco 13, and .net8.  Patch wise this is the same as the latest v12.x release\r\n\r\n# Updates\r\n - Support for Umbraco 13.\r\n - Support for .NET 8\r\n - Support of the new blocks inside RTE feature\r\n - Support for webhooks (See below).\r\n\r\n## Webhooks.\r\n\r\nUmbraco v13 comes with UI support for defining your own webhooks, with no code. \r\nfor uSync 13 we have [added code for the webhooks,](https://github.com/KevinJump/uSync/tree/v13/main/uSync.BackOffice/WebhookEvents) but they are disabled by default. but can be enabled either in program.cs or a composer (using a composer is preferred).\r\n\r\n```cs\r\nbuilder.AdduSyncWebhooks()\r\n```\r\n\r\nthis will then add some uSync webhooks (import completed, item imported etc) to the webhooks, so you can fire off things when uSync is ran. \r\n\r\n\r\n",
     "prerelease": false,
     "umbracoMajor": 13
@@ -13085,7 +13085,7 @@
     "version": "12.2.2",
     "publishedAt": "2023-11-07T10:23:49Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/12.2.2",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v12.2.2",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v12.2.2",
     "notes": "This is a patch release of uSync for umbraco 12. it contains a fix for an issue that causes imports to fail when rename files are present (effects only v12.2.1) \r\n\r\n# Fixes\r\n - #564  - Fix for sorting algorithms when rename files are present.\r\n - #562  - Fix for changing datatypes when new property is only defined in `app_plugins` folder. \r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v12.2.1...v12.2.2",
     "prerelease": false,
     "umbracoMajor": 12
@@ -13150,7 +13150,7 @@
     "version": "12.2.1",
     "publishedAt": "2023-10-25T10:47:08Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/12.2.1",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v12.2.1",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v12.2.1",
     "notes": "This is a minor patch update for uSync v12 for Umbraco 12 it contains changes to how pre-import sorting works. (performance). and Portuguese translations by @lauraneto \r\n\r\n# Sorting improvements\r\nIn this release we have moved content type sorting to using a topological sorting algorithm, based on composition dependencies (sounds fancy!)\r\n\r\nThis means it will attempt to import the content types in an order based on composition dependencies. In theory will increase the speed \r\nof the import for larger sites and mean less is done in the second pass phase of content type importing.  (some things like structure still need to happen in the second pass, but they have a smaller overhead).\r\n\r\n## What's Changed\r\n* Added translations in portuguese (PT) by @lauraneto in https://github.com/KevinJump/uSync/pull/554\r\n* V12/content type sorting by @KevinJump in https://github.com/KevinJump/uSync/pull/555\r\n\r\n## New Contributors\r\n* @lauraneto made their first contribution in https://github.com/KevinJump/uSync/pull/554\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v12.2.0...v12.2.1",
     "prerelease": false,
     "umbracoMajor": 12
@@ -13345,7 +13345,7 @@
     "version": "12.2.0",
     "publishedAt": "2023-10-06T11:16:17Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/12.2.0",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v12.2.0",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v12.2.0",
     "notes": "This is a minor uSync release containing some updates and fixes to known issues. \r\n\r\n# Fixes \r\n* Fix zip file import validation fails when /publicaccess files are included.\r\n* Fix #551 - Reimporting trashed items with old files can cause partial trashed items in the tree\r\n* Fix #548 - Recycled items on first boot cause import issues. \r\n* Readme said Eleven instead of Twelve by @nul800sebastiaan in https://github.com/KevinJump/uSync/pull/536\r\n\r\n## Updates\r\n\r\n* V12/generic hub by @KevinJump in https://github.com/KevinJump/uSync/pull/535\r\n* V12/tree nodes by @KevinJump in https://github.com/KevinJump/uSync/pull/537\r\n* V12/block grid independence by @KevinJump in https://github.com/KevinJump/uSync/pull/539\r\n* V12/history by @henryjump in https://github.com/KevinJump/uSync/pull/546\r\n* V12/historyupdate by @henryjump in https://github.com/KevinJump/uSync/pull/553\r\n\r\n## New Contributors\r\n* @henryjump made their first contribution in https://github.com/KevinJump/uSync/pull/546\r\n* @nul800sebastiaan made their first contribution in https://github.com/KevinJump/uSync/pull/536\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v10.7.0...v12.2.0\r\n",
     "prerelease": false,
     "umbracoMajor": 12
@@ -13397,7 +13397,7 @@
     "version": "10.7.1",
     "publishedAt": "2023-10-04T14:45:55Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/10.7.1",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v10.7.1",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v10.7.1",
     "notes": "This is a patch release of usync for Umbraco 10. It contains some fixes for how we handle trashed items during a sync. \r\n\r\nIt also contains some performance updates that will increase the speed of partial sync operations, this will have some benefits to users of the core product, but the main effects will be seen on uSync.Complete operations.\r\n\r\n## Fixes\r\n* Fix #548 - Importing trashed items on firstboot. \r\n* Fix #551 - Reimporting a trashed item from an old usync file may result in partially 'trashed' content in the tree. \r\n\r\n## Updates\r\n* Improvements in ordered-node loading by @KevinJump in https://github.com/KevinJump/uSync/pull/547\r\n* Ability to create the clean files as part of a handler export request\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v10.6.2...v10.7.1",
     "prerelease": false,
     "umbracoMajor": 10
@@ -13579,7 +13579,7 @@
     "version": "10.7.0",
     "publishedAt": "2023-09-25T10:59:55Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/10.7.0",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v10.7.0",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v10.7.0",
     "notes": "This is a minor release of uSync v10, for Umbraco v10  - it contains some minor fixed and a change to how usync renders extensions (hence the minor version bumb).\r\n\r\n## What's Changed\r\n* Fix - Uploading a zip file containing PublicAccess files reports a clash with content when there isn't one.\r\n* V12/Include properties - Include any property names if a publish fails for with a message\r\n* V12/generic hub by @KevinJump in https://github.com/KevinJump/uSync/pull/535\r\n* Readme said Eleven instead of Twelve by @nul800sebastiaan in https://github.com/KevinJump/uSync/pull/536\r\n* V12/tree nodes by @KevinJump in https://github.com/KevinJump/uSync/pull/537\r\n* V12/block grid independence by @KevinJump in https://github.com/KevinJump/uSync/pull/539\r\n* V12/tree nodes - Part 2 by @KevinJump in https://github.com/KevinJump/uSync/pull/540\r\n* Spelling: \"loose\"->\"lose\" by @jacksorjacksor in https://github.com/KevinJump/uSync/pull/544\r\n\r\n## New Contributors\r\n* @nul800sebastiaan made their first contribution in https://github.com/KevinJump/uSync/pull/536\r\n* @jacksorjacksor made their first contribution in https://github.com/KevinJump/uSync/pull/544\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v12.1.0...v10.7.0",
     "prerelease": false,
     "umbracoMajor": 10
@@ -14073,7 +14073,7 @@
     "version": "8.11.7",
     "publishedAt": "2023-08-10T07:15:05Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/8.11.7",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v8.11.7",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v8.11.7",
     "notes": "This is a patch release for Umbraco 8. it contains a fix for a reported issue with renaming/deleting datatypes and a new mapper for the Our.Umbraco.Tables package. \r\n\r\n## What's Changed\r\n* WIP adding a mapper for Our Umbraco Tables property editor in V8 by @marcemarc in https://github.com/KevinJump/uSync/pull/529\r\n* V8/data types renames deletes (#530) (#531) by @KevinJump in https://github.com/KevinJump/uSync/pull/532\r\n\r\n## New Contributors\r\n* @marcemarc made their first contribution in https://github.com/KevinJump/uSync/pull/529\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v8.11.6...v8.11.7",
     "prerelease": false,
     "umbracoMajor": 8
@@ -14112,7 +14112,7 @@
     "version": "10.6.2",
     "publishedAt": "2023-08-10T07:07:28Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/10.6.2",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v10.6.2",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v10.6.2",
     "notes": "This is a patch release for uSync v10.x for Umbraco v10.x - it contains fixes for reported issues.\r\n\r\n# Fixes\r\n* #508 Update the logic for repeatable strings. by @KevinJump in https://github.com/KevinJump/uSync/pull/508\r\n* #512 - Include the language name when syncing languages.\r\n* #523 Capture renames of containers so - doctype,datatype,etc update when their folder is renamed\r\n* #511 - prevent content loss from deleted and renamed datatypes by moving datatype deletes to the end.\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v10.6.1...v10.6.2",
     "prerelease": false,
     "umbracoMajor": 10
@@ -14125,7 +14125,7 @@
     "version": "12.1.0",
     "publishedAt": "2023-08-10T07:05:13Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/12.1.0",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v12.1.0",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v12.1.0",
     "notes": "This is the august patch release _(like we have a monthly schedule 😆)_ containing fixes for reported issues,\r\n\r\n**Compatible with all versions of Umbraco 12.x**\r\n\r\n## What's Changed\r\n* Typo in readme.txt by @Rockerby in https://github.com/KevinJump/uSync/pull/519\r\n* Scoped Publisher - (Delayed notifications) by @KevinJump in https://github.com/KevinJump/uSync/pull/510\r\n* Include Language name in file #512 by @KevinJump in https://github.com/KevinJump/uSync/pull/522\r\n* listen for ContainerRename events by @KevinJump in https://github.com/KevinJump/uSync/pull/524\r\n* #527 - Ignore sort order setting by @KevinJump in https://github.com/KevinJump/uSync/pull/528\r\n* V12/data types renames deletes by @KevinJump in https://github.com/KevinJump/uSync/pull/530\r\n\r\n## New Contributors\r\n* @Rockerby made their first contribution in https://github.com/KevinJump/uSync/pull/519\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v12.0.2...v12.1.0",
     "prerelease": false,
     "umbracoMajor": 12
@@ -14541,7 +14541,7 @@
     "version": "12.0.2",
     "publishedAt": "2023-06-29T23:14:37Z",
     "nugetUrl": "https://www.nuget.org/packages/uSync/12.0.2",
-    "githubUrl": "https://github.com/KevinJump/uSync/releases/tag/v12.0.2",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v12.0.2",
     "notes": "Doh! \r\n\r\nSince the release of uSync v12. we had had a couple of issues with the notification caching. these are mainly because we didn't quite impliment it correctly 😢  we saw two issues \r\n\r\n- items would be added but then not published in the cache\r\n- on firstboot / startup items would not actually be imported. \r\n\r\nWe have quickly released updates(s) to fix this:\r\n\r\n- We thought we fixed these issues with v12.0.1 - by chaning the defauts for how usync uses the new notification feature.\r\n- but we missed the fisrtboot element and have had to release v12.0.2.\r\n\r\nEverything else is the same between v12.0.0 and v12.0.2 - we just do a little less notification caching for now. We will take a look and get this feature working prop-properly soon. \r\n\r\n_thanks to #509 @nikcio for reporting the fastboot issue, and giving us a great way to test it with the tests in his Nikcio.UHeadless repo._ \r\n",
     "prerelease": false,
     "umbracoMajor": 12
@@ -16768,6 +16768,32 @@
     "notes": null,
     "prerelease": false,
     "umbracoMajor": 10
+  },
+  {
+    "package": "Jumoo.TranslationManager.Publicis",
+    "title": "Publicis Connector",
+    "category": "Translation Connectors",
+    "repo": "Jumoo/TranslatePlus-Connector",
+    "version": "2.0.9",
+    "publishedAt": "2022-09-06T13:20:37.723+00:00",
+    "nugetUrl": "https://www.nuget.org/packages/Jumoo.TranslationManager.Providers.TranslatePlus/2.0.9",
+    "githubUrl": "https://github.com/Jumoo/TranslatePlus-Connector/releases",
+    "notes": null,
+    "prerelease": false,
+    "umbracoMajor": 2
+  },
+  {
+    "package": "Jumoo.TranslationManager.Publicis",
+    "title": "Publicis Connector",
+    "category": "Translation Connectors",
+    "repo": "Jumoo/TranslatePlus-Connector",
+    "version": "2.0.8",
+    "publishedAt": "2022-08-25T11:54:57.927+00:00",
+    "nugetUrl": "https://www.nuget.org/packages/Jumoo.TranslationManager.Providers.TranslatePlus/2.0.8",
+    "githubUrl": "https://github.com/Jumoo/TranslatePlus-Connector/releases",
+    "notes": null,
+    "prerelease": false,
+    "umbracoMajor": 2
   },
   {
     "package": "Jumoo.TranslationManager.DeepL",
@@ -19825,6 +19851,19 @@
     "umbracoMajor": 8
   },
   {
+    "package": "Jumoo.TranslationManager.Publicis",
+    "title": "Publicis Connector",
+    "category": "Translation Connectors",
+    "repo": "Jumoo/TranslatePlus-Connector",
+    "version": "2.0.6",
+    "publishedAt": "2020-08-27T06:55:59.97+00:00",
+    "nugetUrl": "https://www.nuget.org/packages/Jumoo.TranslationManager.Providers.TranslatePlus/2.0.6",
+    "githubUrl": "https://github.com/Jumoo/TranslatePlus-Connector/releases",
+    "notes": null,
+    "prerelease": false,
+    "umbracoMajor": 2
+  },
+  {
     "package": "uSync.Complete",
     "title": "uSync Complete",
     "category": "",
@@ -20163,6 +20202,32 @@
     "umbracoMajor": 2
   },
   {
+    "package": "Jumoo.TranslationManager.Publicis",
+    "title": "Publicis Connector",
+    "category": "Translation Connectors",
+    "repo": "Jumoo/TranslatePlus-Connector",
+    "version": "2.0.5",
+    "publishedAt": "2020-03-23T15:33:35.593+00:00",
+    "nugetUrl": "https://www.nuget.org/packages/Jumoo.TranslationManager.Providers.TranslatePlus/2.0.5",
+    "githubUrl": "https://github.com/Jumoo/TranslatePlus-Connector/releases",
+    "notes": null,
+    "prerelease": false,
+    "umbracoMajor": 2
+  },
+  {
+    "package": "Jumoo.TranslationManager.Publicis",
+    "title": "Publicis Connector",
+    "category": "Translation Connectors",
+    "repo": "Jumoo/TranslatePlus-Connector",
+    "version": "2.0.4",
+    "publishedAt": "2020-03-23T15:27:26.48+00:00",
+    "nugetUrl": "https://www.nuget.org/packages/Jumoo.TranslationManager.Providers.TranslatePlus/2.0.4",
+    "githubUrl": "https://github.com/Jumoo/TranslatePlus-Connector/releases",
+    "notes": null,
+    "prerelease": false,
+    "umbracoMajor": 2
+  },
+  {
     "package": "uSync.Complete",
     "title": "uSync Complete",
     "category": "",
@@ -20187,6 +20252,19 @@
     "notes": null,
     "prerelease": false,
     "umbracoMajor": 8
+  },
+  {
+    "package": "Jumoo.TranslationManager.Publicis",
+    "title": "Publicis Connector",
+    "category": "Translation Connectors",
+    "repo": "Jumoo/TranslatePlus-Connector",
+    "version": "2.0.3",
+    "publishedAt": "2020-03-18T10:52:20.463+00:00",
+    "nugetUrl": "https://www.nuget.org/packages/Jumoo.TranslationManager.Providers.TranslatePlus/2.0.3",
+    "githubUrl": "https://github.com/Jumoo/TranslatePlus-Connector/releases",
+    "notes": null,
+    "prerelease": false,
+    "umbracoMajor": 2
   },
   {
     "package": "Jumoo.TranslationManager",
@@ -21497,6 +21575,19 @@
     "publishedAt": "2018-08-22T08:58:49.527+00:00",
     "nugetUrl": "https://www.nuget.org/packages/Jumoo.TranslationManager/2.0.1",
     "githubUrl": "https://github.com/Jumoo/Jumoo.TranslationManager/releases",
+    "notes": null,
+    "prerelease": false,
+    "umbracoMajor": 2
+  },
+  {
+    "package": "Jumoo.TranslationManager.Publicis",
+    "title": "Publicis Connector",
+    "category": "Translation Connectors",
+    "repo": "Jumoo/TranslatePlus-Connector",
+    "version": "2.0.1",
+    "publishedAt": "2018-08-22T08:58:24.793+00:00",
+    "nugetUrl": "https://www.nuget.org/packages/Jumoo.TranslationManager.Providers.TranslatePlus/2.0.1",
+    "githubUrl": "https://github.com/Jumoo/TranslatePlus-Connector/releases",
     "notes": null,
     "prerelease": false,
     "umbracoMajor": 2
