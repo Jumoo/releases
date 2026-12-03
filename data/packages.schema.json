@@ -8,7 +8,7 @@
     "type": "object",
     "title": "Package",
     "additionalProperties": false,
-    "required": ["nugetId", "githubRepo"],
+    "required": ["nugetId", "product", "githubRepo"],
     "properties": {
       "nugetId": {
         "type": "string",
@@ -21,6 +21,11 @@
         "items": { "type": "string", "minLength": 1 },
         "minItems": 1,
         "uniqueItems": true
+      },
+      "product": {
+        "type": "string",
+        "description": "The id of the product in data/products.json this package belongs to. The EU Cyber Resilience Act user information page for that product lists this package.",
+        "pattern": "^[a-z0-9-]+$"
       },
       "title": {
         "type": "string",

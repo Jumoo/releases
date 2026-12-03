@@ -5,6 +5,10 @@
       "url": "./data/packages.schema.json"
     },
     {
+      "fileMatch": ["/data/products.json"],
+      "url": "./data/products.schema.json"
+    },
+    {
       "fileMatch": ["/docs/categories.json"],
       "url": "./docs/categories.schema.json"
     }
