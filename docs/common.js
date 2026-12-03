@@ -187,20 +187,28 @@ function highestPerMajor(releases) {
     .map(([, r]) => r);
 }
 
-// NuGet id -> { id, title, status } of the product's EU Cyber Resilience
-// Act page under cra/ (written by scripts/build-cra.mjs).
+// NuGet id -> the product's page on jumoo.co.uk/security/ (EU Cyber
+// Resilience Act user information), for published products only. Both files
+// are written by scripts/build-cra-facts.mjs.
 async function fetchCraLinks() {
   try {
-    const res = await fetch("cra/packages.json", { cache: "no-store" });
-    if (!res.ok) return {};
-    return res.json();
+    const [facts, products] = await Promise.all(
+      ["cra-facts.json", "cra-products.json"].map((f) => fetch(f, { cache: "no-store" }).then((r) => (r.ok ? r.json() : null))),
+    );
+    const published = new Map((products?.products ?? []).filter((p) => p.status === "published").map((p) => [p.id, p]));
+    const links = {};
+    for (const pkg of facts?.packages ?? []) {
+      const product = published.get(pkg.product);
+      if (product) links[pkg.nugetId] = { title: product.title, url: product.url };
+    }
+    return links;
   } catch {
     return {};
   }
 }
 
 // Support end dates per Umbraco major: docs/lifecycle.json, a copy of
-// https://jumoo.co.uk/support-lifecycle.json that scripts/build-cra.mjs
+// https://jumoo.co.uk/support-lifecycle.json that scripts/build-cra-facts.mjs
 // refreshes on each run. Returns its `versions` map ({ "17": { eolDate } }).
 async function fetchEol() {
   try {

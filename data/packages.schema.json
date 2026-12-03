@@ -24,7 +24,7 @@
       },
       "product": {
         "type": "string",
-        "description": "The id of the product in data/products.json this package belongs to. The EU Cyber Resilience Act user information page for that product lists this package.",
+        "description": "The id of the product this package belongs to, from cra/products.json in jumoo-simple-site. The EU Cyber Resilience Act page for that product, jumoo.co.uk/security/{product}/, lists this package.",
         "pattern": "^[a-z0-9-]+$"
       },
       "title": {
