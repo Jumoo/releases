@@ -187,11 +187,27 @@ function highestPerMajor(releases) {
     .map(([, r]) => r);
 }
 
-async function fetchEol() {
+// NuGet id -> { id, title, status } of the product's EU Cyber Resilience
+// Act page under cra/ (written by scripts/build-cra.mjs).
+async function fetchCraLinks() {
   try {
-    const res = await fetch("eol.json", { cache: "no-store" });
+    const res = await fetch("cra/packages.json", { cache: "no-store" });
     if (!res.ok) return {};
     return res.json();
+  } catch {
+    return {};
+  }
+}
+
+// Support end dates per Umbraco major: docs/lifecycle.json, a copy of
+// https://jumoo.co.uk/support-lifecycle.json that scripts/build-cra.mjs
+// refreshes on each run. Returns its `versions` map ({ "17": { eolDate } }).
+async function fetchEol() {
+  try {
+    const res = await fetch("lifecycle.json", { cache: "no-store" });
+    if (!res.ok) return {};
+    const lifecycle = await res.json();
+    return lifecycle.versions ?? {};
   } catch {
     return {};
   }
@@ -238,13 +254,17 @@ async function fetchCategoryOrder() {
   }
 }
 
-// A major version is supported unless eol.json has an entry for it with
-// an "eol" date that has already passed. Majors with no entry (or a null
-// eol) are treated as supported.
+// A major is supported until its eolDate in the lifecycle (see fetchEol).
+// The lifecycle only lists current majors: ended ones drop off. So a major
+// with no entry is unsupported when it is older than the newest listed
+// major, and supported (not announced yet) when it is newer. With no
+// lifecycle data at all, everything counts as supported.
 function isMajorSupported(major, eol) {
   const entry = eol[String(major)];
-  if (!entry || !entry.eol) return true;
-  return new Date(entry.eol).getTime() >= Date.now();
+  if (entry && entry.eolDate) return new Date(entry.eolDate).getTime() >= Date.now();
+  const listed = Object.keys(eol).map(Number).filter(Number.isFinite);
+  if (listed.length === 0) return true;
+  return major > Math.max(...listed);
 }
 
 // Buckets package groups (from groupByPackage) by category. Order is:

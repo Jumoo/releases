@@ -1,0 +1,34 @@
+{
+  "_comment": "Support end dates per Umbraco major: the one copy. Published as https://jumoo.co.uk/support-lifecycle.json, which checkout.jumoo.co.uk (pages and licence emails) and jumoo-context's SECURITY.md script read. The product pages and scripts/fetch-versions.mjs read it here. A major counts as supported from releaseDate until eolDate. When a new Umbraco major is announced, add it here and update https://docs.jumoo.co.uk/SupportLifecycles to match. eol is the support end date the EU Cyber Resilience Act asks us to show (month and year).",
+  "source": "https://docs.jumoo.co.uk/SupportLifecycles",
+  "versions": {
+    "13": {
+      "type": "LTS",
+      "releaseDate": "2023-12-14",
+      "standardEnds": "December 2025",
+      "eol": "December 2026",
+      "eolDate": "2026-12-14"
+    },
+    "17": {
+      "type": "LTS",
+      "releaseDate": "2025-11-27",
+      "standardEnds": "November 2027",
+      "eol": "November 2028",
+      "eolDate": "2028-11-27"
+    },
+    "18": {
+      "type": "STS",
+      "releaseDate": "2026-06-25",
+      "standardEnds": "December 2026",
+      "eol": "June 2027",
+      "eolDate": "2027-06-25"
+    },
+    "19": {
+      "type": "STS",
+      "releaseDate": "2026-12-10",
+      "standardEnds": "June 2027",
+      "eol": "December 2027",
+      "eolDate": "2027-12-10"
+    }
+  }
+}
