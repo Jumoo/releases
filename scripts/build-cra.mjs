@@ -357,8 +357,9 @@ function userInfoPage(ctx) {
   const body = `    <p class="cra-meta">Regulation (EU) 2024/2847 (Cyber Resilience Act), Annex II</p>
     <h1>${escapeHtml(product.title)}: security and user information</h1>
 ${historyHtml}
-${section(1, "Manufacturer", `      <p>${val(maker.name)} (trading as ${escapeHtml(maker.tradingName)})<br>
+${section(1, "Manufacturer", `      <p>${val(maker.name)}${maker.tradingName && !maker.name.startsWith(maker.tradingName) ? ` (trading as ${escapeHtml(maker.tradingName)})` : ""}<br>
       ${val(maker.address)}<br>
+      ${maker.registration ? `${escapeHtml(maker.registration)}<br>` : ""}
       Email: <a href="mailto:${escapeHtml(maker.email)}">${escapeHtml(maker.email)}</a> · Website: <a href="${escapeHtml(maker.website)}">${escapeHtml(maker.website.replace(/^https?:\/\//, ""))}</a></p>`)}
 ${section(2, "Reporting a vulnerability", `      <p>Single point of contact: <a href="mailto:${escapeHtml(maker.securityEmail)}">${escapeHtml(maker.securityEmail)}</a>. You can also write to the postal address under 1.</p>
       <p>Coordinated vulnerability disclosure policy: <a href="https://github.com/${escapeHtml(secRepo)}/security/policy">SECURITY.md</a> · Published advisories: <a href="https://github.com/${escapeHtml(secRepo)}/security/advisories">${escapeHtml(secRepo)}</a></p>`)}

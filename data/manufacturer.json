@@ -1,8 +1,9 @@
 {
-  "_comment": "Manufacturer details for the EU Cyber Resilience Act pages (Annex II point 1, Annex V point 2). Values in [square brackets] are placeholders: the pages highlight them and build-cra.mjs lists them on every run.",
-  "name": "[REGISTERED COMPANY NAME]",
+  "_comment": "Manufacturer details for the EU Cyber Resilience Act pages (Annex II point 1, Annex V point 2). Name, number and registered office as on the Companies House register (checked 3 Dec 2026). Values in [square brackets] are placeholders: the pages highlight them and build-cra.mjs lists them on every run.",
+  "name": "Jumoo Ltd",
   "tradingName": "Jumoo",
-  "address": "[REGISTERED OFFICE POSTAL ADDRESS]",
+  "registration": "Registered in England and Wales, company number 07885564",
+  "address": "48-52 Penny Lane, Mossley Hill, Liverpool, L18 1DG, United Kingdom",
   "email": "info@jumoo.co.uk",
   "securityEmail": "security@jumoo.co.uk",
   "website": "https://jumoo.co.uk"
