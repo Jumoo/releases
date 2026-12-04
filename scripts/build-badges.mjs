@@ -1,12 +1,15 @@
-// Writes docs/badges/{nugetId}.svg: an image of a package's current
-// versions, one chip per supported Umbraco major, for embedding in READMEs:
+// Writes README badges for every package, as self-contained SVGs:
 //
-//   [![uSync.Complete](https://releases.jumoo.co.uk/badges/uSync.Complete.svg)](https://releases.jumoo.co.uk/package.html?name=uSync.Complete)
+//   docs/badges/{nugetId}.svg            name + one chip per supported major
+//   docs/badges/versions/{nugetId}.svg   the same chips, without the name
+//   docs/badges/downloads/{nugetId}.svg  total downloads, weekly trend, last week
 //
-// Reads docs/releases.json and the support dates, so run it after
-// `npm run fetch`. The version logic mirrors highestPerMajor /
-// isMajorSupported in docs/common.js, which is a browser script with no
-// exports; keep the two in step.
+// e.g. [![uSync.Complete](https://releases.jumoo.co.uk/badges/uSync.Complete.svg)](https://releases.jumoo.co.uk/package.html?name=uSync.Complete)
+//
+// Reads docs/releases.json, docs/downloads.json, docs/downloads-history.json
+// and the support dates, so run it after `npm run fetch`. The version logic
+// mirrors highestPerMajor / isMajorSupported in docs/common.js, which is a
+// browser script with no exports; keep the two in step.
 
 import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
@@ -39,6 +42,13 @@ const pad = 6;
 const chipHeight = height - pad * 2;
 const chipPadX = 7;
 const gap = 5;
+const sparkWidth = 72;
+const sparkHeight = 16;
+const trendWeeks = 12;
+
+const day = 24 * 60 * 60 * 1000;
+
+// --- Versions ---------------------------------------------------------------
 
 function compareVersions(a, b) {
   const [aMain, aPre] = a.split("-");
@@ -75,14 +85,14 @@ function highestPerMajor(releases) {
 // major, so an unlisted one counts as supported).
 async function loadSupport() {
   try {
-    const lifecycle = JSON.parse(await readFile(join(docs, "lifecycle.json"), "utf8"));
+    const lifecycle = await readJson("lifecycle.json");
     const dates = Object.fromEntries(
       Object.entries(lifecycle.versions ?? {}).map(([m, v]) => [m, v.eolDate])
     );
     return { dates, unlistedOlderEnded: true };
   } catch {}
   try {
-    const eol = JSON.parse(await readFile(join(docs, "eol.json"), "utf8"));
+    const eol = await readJson("eol.json");
     const dates = Object.fromEntries(
       Object.entries(eol).filter(([m]) => /^\d+$/.test(m)).map(([m, v]) => [m, v?.eol])
     );
@@ -100,6 +110,88 @@ function isMajorSupported(major, { dates, unlistedOlderEnded }) {
   return listed.length === 0 || major > Math.max(...listed);
 }
 
+// Supported majors only: a long-lived package (uSync.Complete goes back to
+// v8) would otherwise make a badge too wide for a README. A package with no
+// supported major shows its newest release, greyed out.
+function versionChips(releases, eol) {
+  const perMajor = highestPerMajor(releases);
+  const supported = perMajor.filter((r) => isMajorSupported(effectiveMajor(r), eol));
+  if (supported.length > 0) {
+    return supported.map((r) => chip(`v${r.version}`, r.prerelease ? colours.pre : colours.stable));
+  }
+  const newest = perMajor[perMajor.length - 1];
+  return newest ? [chip(`v${newest.version}`, colours.eol)] : [];
+}
+
+// --- Downloads --------------------------------------------------------------
+
+function formatCount(n) {
+  if (n >= 1e6) return `${(n / 1e6).toFixed(2).replace(/\.?0+$/, "")}M`;
+  if (n >= 1e5) return `${Math.round(n / 1e3)}k`;
+  if (n >= 1e3) return `${(n / 1e3).toFixed(1).replace(/\.0$/, "")}k`;
+  return String(n);
+}
+
+// Downloads per week for the last `trendWeeks` weeks, oldest first, from the
+// daily running totals in downloads-history.json, weeks ending on the newest
+// logged day. NuGet's counts sometimes stall for days and then catch up in
+// one jump, or stall again after a partial catch-up (uSync.Complete, October
+// 2026). So a stall, its catch-up and any stall straight after are one
+// stretch, its downloads spread evenly across it. A day missing from the log
+// counts as flat.
+function weeklyDownloads(rows) {
+  const totals = new Map(rows.map((r) => [r.date, r.totalDownloads]));
+  const dates = [...totals.keys()].sort();
+  if (dates.length < 2) return [];
+
+  const daily = [];
+  let prev = totals.get(dates[0]);
+  let stretchStart = null; // index of the first flat day of the current stretch
+  let stretchSum = 0;
+  let caughtUp = false; // the stretch's last day was a catch-up
+  const last = new Date(dates[dates.length - 1]).getTime();
+  for (let t = new Date(dates[0]).getTime() + day; t <= last; t += day) {
+    const total = totals.get(new Date(t).toISOString().slice(0, 10)) ?? prev;
+    const diff = Math.max(0, total - prev);
+    prev = total;
+
+    if (diff > 0 && (stretchStart === null || caughtUp)) {
+      // An ordinary day, which also closes any stretch.
+      stretchStart = null;
+      stretchSum = 0;
+      caughtUp = false;
+      daily.push(diff);
+      continue;
+    }
+    if (stretchStart === null) stretchStart = daily.length;
+    daily.push(0);
+    stretchSum += diff;
+    caughtUp = diff > 0;
+    const share = stretchSum / (daily.length - stretchStart);
+    for (let i = stretchStart; i < daily.length; i++) daily[i] = share;
+  }
+
+  const weeks = [];
+  for (let end = daily.length; end >= 7 && weeks.length < trendWeeks; end -= 7) {
+    weeks.unshift(Math.round(daily.slice(end - 7, end).reduce((a, b) => a + b, 0)));
+  }
+  return weeks;
+}
+
+function downloadSegments(total, weeks) {
+  const segments = [label("downloads"), value(formatCount(total), colours.stable)];
+  if (weeks.length >= 3) segments.push(spark(weeks));
+  if (weeks.length >= 1) segments.push(label(`${formatCount(weeks[weeks.length - 1])}/wk`));
+  return segments;
+}
+
+// --- Rendering ---------------------------------------------------------------
+
+const label = (text) => ({ kind: "label", text });
+const value = (text, colour) => ({ kind: "value", text, colour });
+const chip = (text, colour) => ({ kind: "chip", text, colour });
+const spark = (points) => ({ kind: "spark", points });
+
 function escapeXml(s) {
   return String(s).replace(/[&<>"']/g, (c) => ({
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&apos;",
@@ -110,42 +202,59 @@ function textWidth(s) {
   return Math.ceil(s.length * charWidth);
 }
 
-// Supported majors only: a long-lived package (uSync.Complete goes back to
-// v8) would otherwise make a badge too wide for a README. A package with no
-// supported major shows its newest release, greyed out.
-function chipsFor(releases, eol) {
-  const perMajor = highestPerMajor(releases);
-  const supported = perMajor.filter((r) => isMajorSupported(effectiveMajor(r), eol));
-  if (supported.length > 0) {
-    return supported.map((r) => ({ text: `v${r.version}`, colour: r.prerelease ? colours.pre : colours.stable }));
-  }
-  const newest = perMajor[perMajor.length - 1];
-  return newest ? [{ text: `v${newest.version}`, colour: colours.eol }] : [];
+function renderText(x, text, colour, bold) {
+  return `<text x="${x}" y="${height / 2 + fontSize * 0.35}" fill="${colour}"${bold ? ' font-weight="bold"' : ""} textLength="${textWidth(text)}" lengthAdjust="spacingAndGlyphs">${escapeXml(text)}</text>`;
 }
 
-function renderBadge(label, chips) {
-  const textY = height / 2 + fontSize * 0.35;
+function renderSpark(x, points) {
+  const top = (height - sparkHeight) / 2;
+  // From zero, so a small wobble doesn't look like a crash.
+  const min = 0;
+  const range = Math.max(...points) || 1;
+  const step = sparkWidth / (points.length - 1);
+  const coords = points.map((p, i) => [
+    +(x + i * step).toFixed(1),
+    +(top + sparkHeight - ((p - min) / range) * sparkHeight).toFixed(1),
+  ]);
+  const line = coords.map(([cx, cy]) => `${cx},${cy}`).join(" ");
+  const area = `${coords[0][0]},${top + sparkHeight} ${line} ${coords[coords.length - 1][0]},${top + sparkHeight}`;
+  const [lx, ly] = coords[coords.length - 1];
+  return [
+    `<polygon points="${area}" fill="${colours.stable}" fill-opacity="0.15"/>`,
+    `<polyline points="${line}" fill="none" stroke="${colours.stable}" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>`,
+    `<circle cx="${lx}" cy="${ly}" r="2" fill="${colours.stable}"/>`,
+  ].join("\n");
+}
+
+function renderBadge(segments, title) {
   const parts = [];
   let x = pad + 4;
+  let prev;
 
-  const labelWidth = textWidth(label);
-  parts.push(
-    `<text x="${x}" y="${textY}" fill="${colours.label}" textLength="${labelWidth}" lengthAdjust="spacingAndGlyphs">${escapeXml(label)}</text>`
-  );
-  x += labelWidth + gap + 4;
-
-  for (const chip of chips) {
-    const w = textWidth(chip.text);
-    const chipWidth = w + chipPadX * 2;
-    parts.push(
-      `<rect x="${x + 0.5}" y="${pad + 0.5}" width="${chipWidth - 1}" height="${chipHeight - 1}" rx="4" fill="${colours.chipBg}" stroke="${chip.colour}"/>`,
-      `<text x="${x + chipPadX}" y="${textY}" fill="${chip.colour}" font-weight="bold" textLength="${w}" lengthAdjust="spacingAndGlyphs">${escapeXml(chip.text)}</text>`
-    );
-    x += chipWidth + gap;
+  for (const s of segments) {
+    // Chips carry their own padding; bare text needs a little more room.
+    if (prev && (prev.kind !== "chip" || s.kind !== "chip")) x += 4;
+    if (s.kind === "chip") {
+      if (!prev) x -= 4;
+      const w = textWidth(s.text) + chipPadX * 2;
+      parts.push(
+        `<rect x="${x + 0.5}" y="${pad + 0.5}" width="${w - 1}" height="${chipHeight - 1}" rx="4" fill="${colours.chipBg}" stroke="${s.colour}"/>`,
+        renderText(x + chipPadX, s.text, s.colour, true)
+      );
+      x += w;
+    } else if (s.kind === "spark") {
+      parts.push(renderSpark(x, s.points));
+      x += sparkWidth;
+    } else {
+      parts.push(renderText(x, s.text, s.kind === "value" ? s.colour : colours.label, s.kind === "value"));
+      x += textWidth(s.text);
+    }
+    x += gap;
+    prev = s;
   }
 
-  const width = x - gap + pad;
-  const title = `${label}: ${chips.map((c) => c.text).join(", ")}`;
+  const lastIsChip = prev?.kind === "chip";
+  const width = x - gap + (lastIsChip ? pad : pad + 4);
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="${escapeXml(title)}">
 <title>${escapeXml(title)}</title>
 <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="6" fill="${colours.bg}" stroke="${colours.border}"/>
@@ -156,7 +265,24 @@ ${parts.join("\n")}
 `;
 }
 
-const releases = JSON.parse(await readFile(join(docs, "releases.json"), "utf8"));
+// --- Main ----------------------------------------------------------------------
+
+async function readJson(name) {
+  return JSON.parse(await readFile(join(docs, name), "utf8"));
+}
+
+async function readJsonOr(name, fallback) {
+  try {
+    return await readJson(name);
+  } catch {
+    console.warn(`No docs/${name}.`);
+    return fallback;
+  }
+}
+
+const releases = await readJson("releases.json");
+const downloads = await readJsonOr("downloads.json", { packages: [] });
+const history = await readJsonOr("downloads-history.json", []);
 const eol = await loadSupport();
 
 const byPackage = new Map();
@@ -165,15 +291,29 @@ for (const r of releases) {
   byPackage.get(r.package).push(r);
 }
 
-// Start clean, so a package dropped from the list loses its badge.
+// Start clean, so a package dropped from the list loses its badges.
 await rm(outDir, { recursive: true, force: true });
-await mkdir(outDir, { recursive: true });
+await mkdir(join(outDir, "versions"), { recursive: true });
+await mkdir(join(outDir, "downloads"), { recursive: true });
 
 let count = 0;
 for (const [nugetId, pkgReleases] of byPackage) {
-  const chips = chipsFor(pkgReleases, eol);
+  const chips = versionChips(pkgReleases, eol);
   if (chips.length === 0) continue;
-  await writeFile(join(outDir, `${nugetId}.svg`), renderBadge(nugetId, chips));
+  const title = `${nugetId}: ${chips.map((c) => c.text).join(", ")}`;
+  await writeFile(join(outDir, `${nugetId}.svg`), renderBadge([label(nugetId), ...chips], title));
+  await writeFile(join(outDir, "versions", `${nugetId}.svg`), renderBadge(chips, title));
   count++;
 }
-console.log(`Wrote ${count} badges to docs/badges/`);
+
+let downloadCount = 0;
+for (const pkg of downloads.packages ?? []) {
+  if (typeof pkg.totalDownloads !== "number") continue;
+  const weeks = weeklyDownloads(history.filter((h) => h.package === pkg.package));
+  const lastWeek = weeks.length ? `, ${weeks[weeks.length - 1].toLocaleString("en-GB")} last week` : "";
+  const title = `${pkg.package}: ${pkg.totalDownloads.toLocaleString("en-GB")} downloads${lastWeek}`;
+  await writeFile(join(outDir, "downloads", `${pkg.package}.svg`), renderBadge(downloadSegments(pkg.totalDownloads, weeks), title));
+  downloadCount++;
+}
+
+console.log(`Wrote ${count} version badges and ${downloadCount} download badges to docs/badges/`);
