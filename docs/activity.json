@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T14:56:46.417Z",
+  "generatedAt": "2026-12-04T00:52:38.643Z",
   "packages": [
     {
       "package": "uSync",
@@ -10,8 +10,8 @@
       "lastReleaseTag": "v17.6.4",
       "lastReleaseDate": "2026-11-30T16:38:51Z",
       "lastReleaseUrl": "https://github.com/Jumoo/uSync/releases/tag/v17.6.4",
-      "commitsSince": 8,
-      "lastCommitDate": "2026-12-03T14:02:03Z"
+      "commitsSince": 10,
+      "lastCommitDate": "2026-12-03T14:56:55Z"
     },
     {
       "package": "uSync.Complete",
@@ -118,8 +118,8 @@
       "lastReleaseTag": "v17.12.0",
       "lastReleaseDate": "2026-11-30T10:53:29Z",
       "lastReleaseUrl": "https://github.com/Jumoo/Jumoo.TranslationManager.Issues/releases/tag/v17.12.0",
-      "commitsSince": 10,
-      "lastCommitDate": "2026-12-03T14:20:10Z"
+      "commitsSince": 12,
+      "lastCommitDate": "2026-12-03T21:04:16Z"
     },
     {
       "package": "Jumoo.TranslationManager.AI",
@@ -130,8 +130,8 @@
       "lastReleaseTag": "v17.8.0",
       "lastReleaseDate": "2026-11-11T21:24:19Z",
       "lastReleaseUrl": "https://github.com/Jumoo/Jumoo.TranslationManager.AI/releases/tag/v17.8.0",
-      "commitsSince": 32,
-      "lastCommitDate": "2026-12-03T14:01:11Z"
+      "commitsSince": 34,
+      "lastCommitDate": "2026-12-03T21:00:57Z"
     },
     {
       "package": "Jumoo.TranslationManager.CSV",
@@ -166,8 +166,8 @@
       "lastReleaseTag": "v17.0.1",
       "lastReleaseDate": "2026-11-09T10:38:54Z",
       "lastReleaseUrl": "https://github.com/Jumoo/Jumoo.TranslationManager.SmartCat/releases/tag/v17.0.1",
-      "commitsSince": 14,
-      "lastCommitDate": "2026-12-03T14:01:33Z"
+      "commitsSince": 16,
+      "lastCommitDate": "2026-12-03T21:01:36Z"
     },
     {
       "package": "Jumoo.TranslationManager.Publicis",
@@ -274,8 +274,8 @@
       "lastReleaseTag": "v17.1.4",
       "lastReleaseDate": "2026-12-01T12:04:53Z",
       "lastReleaseUrl": "https://github.com/Jumoo/Jumoo.TranslationManager.GlobalLink/releases/tag/v17.1.4",
-      "commitsSince": 8,
-      "lastCommitDate": "2026-12-03T14:01:29Z"
+      "commitsSince": 10,
+      "lastCommitDate": "2026-12-03T21:02:35Z"
     },
     {
       "package": "Umbraco.Community.LinkedPages",

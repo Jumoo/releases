@@ -5,6 +5,20 @@
     <link>https://releases.jumoo.co.uk/</link>
     <description>Latest NuGet package releases from Jumoo</description>
     <item>
+      <title>Google Connector 17.1.3</title>
+      <link>https://github.com/Jumoo/Google.Connector/releases/tag/v17.1.3</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Google.Connector/releases/tag/v17.1.3</guid>
+      <pubDate>Thu, 03 Dec 2026 14:49:23 GMT</pubDate>
+      <description><![CDATA[### Changed
+
+- Each release now has CycloneDX software bills of materials (SBOMs) for the NuGet package
+  and the backoffice client attached to its GitHub release.
+- The backoffice client's build tools are updated (Vite 8.3.8, Prettier 3.10.1). The
+  connector's code and dependencies are unchanged.
+
+]]></description>
+    </item>
+    <item>
       <title>AI Connector 19.0.0-rc1</title>
       <link>https://github.com/Jumoo/Jumoo.TranslationManager.AI/releases/tag/v19.0.0-rc1</link>
       <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.AI/releases/tag/v19.0.0-rc1</guid>
@@ -1124,27 +1138,6 @@ still unreleased on the 18.x line.
   find their store by key, so its import fails with a message saying why ([#24](https://github.com/Jumoo/uSync.Umbraco.Commerce/issues/24)).
 
 ]]></description>
-    </item>
-    <item>
-      <title>uSync Forms 19.0.0-rc1</title>
-      <link>https://github.com/Jumoo/uSync.Forms/releases/tag/v19.0.0-rc1</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/uSync.Forms/releases/tag/v19.0.0-rc1</guid>
-      <pubDate>Thu, 12 Nov 2026 15:33:48 GMT</pubDate>
-      <description><![CDATA[## What's Changed
-* Correct the nightly feed checkout comment by @KevinJump in https://github.com/Jumoo/uSync.Forms/pull/76
-* Correct the nightly feed checkout comment by @KevinJump in https://github.com/Jumoo/uSync.Forms/pull/77
-* Bump vite from 8.3.3 to 8.3.4 in /uSync.Forms/forms-client in the npm-dependencies group by @dependabot[bot] in https://github.com/Jumoo/uSync.Forms/pull/79
-* Bump vite from 8.3.3 to 8.3.4 in /uSync.Forms.Complete/Client in the npm-dependencies group by @dependabot[bot] in https://github.com/Jumoo/uSync.Forms/pull/78
-* Merge v17/main into v18/main (2026-10-26) by @henryjump in https://github.com/Jumoo/uSync.Forms/pull/80
-* Bump vite from 8.3.4 to 8.3.5 in /uSync.Forms.Complete/Client in the npm-dependencies group by @dependabot[bot] in https://github.com/Jumoo/uSync.Forms/pull/82
-* Bump vite from 8.3.4 to 8.3.5 in /uSync.Forms/forms-client in the npm-dependencies group by @dependabot[bot] in https://github.com/Jumoo/uSync.Forms/pull/81
-* Merge v17/main into v18/main (2026-11-06) by @KevinJump in https://github.com/Jumoo/uSync.Forms/pull/83
-* Move to Umbraco 19.0.0-rc1 (net11, Forms 19, uSync 19) by @KevinJump in https://github.com/Jumoo/uSync.Forms/pull/86
-
-## New Contributors
-* @henryjump made their first contribution in https://github.com/Jumoo/uSync.Forms/pull/80
-
-**Full Changelog**: https://github.com/Jumoo/uSync.Forms/compare/v18.1.0...v19.0.0-rc1]]></description>
     </item>
   </channel>
 </rss>
