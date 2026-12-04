@@ -75,6 +75,19 @@ Embed one in a README, linked to the package page:
 
 GitHub shows README images through its image proxy, which follows the Pages cache header (10 minutes), so a badge catches up soon after the next run. The SVG uses only inline styles and a system monospace font, as GitHub loads nothing external from it.
 
+### Boards
+
+For the GitHub org profile, the script also writes boards: several packages in one image, a row each, with columns for name (the `title` from `data/packages.json`), version chips, total downloads, the trend and last week's count.
+
+- `docs/badges/boards/{category}.svg`: one per category, named from the category in lower case with dashes (`usync-addon`, `translation-connectors`, `other`). Packages with no category are `products`.
+- `docs/badges/boards/all.svg`: every package, under category headings.
+
+Categories follow `docs/categories.json`, and packages follow their order in `data/packages.json`. An image can only carry one link, so link a board to the site rather than to a package:
+
+```md
+[![Jumoo products](https://releases.jumoo.co.uk/badges/boards/products.svg)](https://releases.jumoo.co.uk/)
+```
+
 ## Partner `.Issues` repos
 
 When a package sets `issuesRepo` (private code repo, public `*.Issues` repo):

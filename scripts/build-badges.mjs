@@ -26,6 +26,7 @@ const colours = {
   border: "#1c2740",
   chipBg: "#101830",
   label: "#7d8eb5",
+  fg: "#c8d3e8",
   stable: "#3ddc97",
   pre: "#e8a94b",
   eol: "#7d8eb5",
@@ -202,22 +203,21 @@ function textWidth(s) {
   return Math.ceil(s.length * charWidth);
 }
 
-function renderText(x, text, colour, bold) {
-  return `<text x="${x}" y="${height / 2 + fontSize * 0.35}" fill="${colour}"${bold ? ' font-weight="bold"' : ""} textLength="${textWidth(text)}" lengthAdjust="spacingAndGlyphs">${escapeXml(text)}</text>`;
+function renderText(x, top, text, colour, bold) {
+  return `<text x="${x}" y="${top + height / 2 + fontSize * 0.35}" fill="${colour}"${bold ? ' font-weight="bold"' : ""} textLength="${textWidth(text)}" lengthAdjust="spacingAndGlyphs">${escapeXml(text)}</text>`;
 }
 
-function renderSpark(x, points) {
-  const top = (height - sparkHeight) / 2;
+function renderSpark(x, top, points) {
+  const y0 = top + (height - sparkHeight) / 2;
   // From zero, so a small wobble doesn't look like a crash.
-  const min = 0;
   const range = Math.max(...points) || 1;
   const step = sparkWidth / (points.length - 1);
   const coords = points.map((p, i) => [
     +(x + i * step).toFixed(1),
-    +(top + sparkHeight - ((p - min) / range) * sparkHeight).toFixed(1),
+    +(y0 + sparkHeight - (p / range) * sparkHeight).toFixed(1),
   ]);
   const line = coords.map(([cx, cy]) => `${cx},${cy}`).join(" ");
-  const area = `${coords[0][0]},${top + sparkHeight} ${line} ${coords[coords.length - 1][0]},${top + sparkHeight}`;
+  const area = `${coords[0][0]},${y0 + sparkHeight} ${line} ${coords[coords.length - 1][0]},${y0 + sparkHeight}`;
   const [lx, ly] = coords[coords.length - 1];
   return [
     `<polygon points="${area}" fill="${colours.stable}" fill-opacity="0.15"/>`,
@@ -226,9 +226,12 @@ function renderSpark(x, points) {
   ].join("\n");
 }
 
-function renderBadge(segments, title) {
+// Lays segments out left to right from x0 in a row whose top edge is `top`.
+// Returns the SVG parts and the x where the row's content ends, including
+// the right-hand padding a badge needs.
+function renderSegments(segments, x0, top) {
   const parts = [];
-  let x = pad + 4;
+  let x = x0 + 4;
   let prev;
 
   for (const s of segments) {
@@ -238,31 +241,78 @@ function renderBadge(segments, title) {
       if (!prev) x -= 4;
       const w = textWidth(s.text) + chipPadX * 2;
       parts.push(
-        `<rect x="${x + 0.5}" y="${pad + 0.5}" width="${w - 1}" height="${chipHeight - 1}" rx="4" fill="${colours.chipBg}" stroke="${s.colour}"/>`,
-        renderText(x + chipPadX, s.text, s.colour, true)
+        `<rect x="${x + 0.5}" y="${top + pad + 0.5}" width="${w - 1}" height="${chipHeight - 1}" rx="4" fill="${colours.chipBg}" stroke="${s.colour}"/>`,
+        renderText(x + chipPadX, top, s.text, s.colour, true)
       );
       x += w;
     } else if (s.kind === "spark") {
-      parts.push(renderSpark(x, s.points));
+      parts.push(renderSpark(x, top, s.points));
       x += sparkWidth;
     } else {
-      parts.push(renderText(x, s.text, s.kind === "value" ? s.colour : colours.label, s.kind === "value"));
+      parts.push(renderText(x, top, s.text, s.kind === "value" ? s.colour : colours.label, s.kind === "value"));
       x += textWidth(s.text);
     }
     x += gap;
     prev = s;
   }
 
-  const lastIsChip = prev?.kind === "chip";
-  const width = x - gap + (lastIsChip ? pad : pad + 4);
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="${escapeXml(title)}">
+  const end = x - gap + (prev?.kind === "chip" ? 0 : 4);
+  return { parts, end };
+}
+
+function svg(width, svgHeight, title, body) {
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${svgHeight}" viewBox="0 0 ${width} ${svgHeight}" role="img" aria-label="${escapeXml(title)}">
 <title>${escapeXml(title)}</title>
-<rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="6" fill="${colours.bg}" stroke="${colours.border}"/>
+<rect x="0.5" y="0.5" width="${width - 1}" height="${svgHeight - 1}" rx="6" fill="${colours.bg}" stroke="${colours.border}"/>
 <g font-family="${font}" font-size="${fontSize}">
-${parts.join("\n")}
+${body}
 </g>
 </svg>
 `;
+}
+
+function renderBadge(segments, title) {
+  const { parts, end } = renderSegments(segments, pad, 0);
+  return svg(end + pad, height, title, parts.join("\n"));
+}
+
+// A board: several packages in one image, one row each, in columns for
+// name, version chips and downloads (count, trend, last week), with an
+// optional heading row before a group. For the GitHub org profile, where a
+// row of separate badges per package would be too busy.
+function renderBoard(rows, title) {
+  const colGap = 16;
+  const pkgRows = rows.filter((r) => !r.heading);
+  const nameX = pad + 4;
+  const chipsX = nameX + Math.max(...pkgRows.map((r) => textWidth(r.name))) + colGap;
+  const chipsEnd = Math.max(...pkgRows.map((r) => renderSegments(r.chips, chipsX, 0).end));
+  const countX = chipsEnd + colGap;
+  const countW = Math.max(...pkgRows.map((r) => textWidth(r.count ?? "")));
+  const sparkX = countX + countW + gap + 4;
+  const weekX = sparkX + sparkWidth + gap + 4;
+  const weekW = Math.max(...pkgRows.map((r) => textWidth(r.week ?? "")));
+  const width = weekX + weekW + 4 + pad;
+
+  const parts = [];
+  let top = 4;
+  let stripe = false;
+  for (const r of rows) {
+    if (r.heading) {
+      parts.push(renderText(nameX, top, r.heading, colours.label, true));
+      top += height - 6;
+      stripe = false;
+      continue;
+    }
+    if (stripe) parts.push(`<rect x="1" y="${top}" width="${width - 2}" height="${height}" fill="${colours.chipBg}"/>`);
+    stripe = !stripe;
+    parts.push(renderText(nameX, top, r.name, colours.fg, false));
+    parts.push(...renderSegments(r.chips, chipsX, top).parts);
+    if (r.count) parts.push(renderText(countX, top, r.count, colours.stable, true));
+    if (r.weeks?.length >= 3) parts.push(renderSpark(sparkX, top, r.weeks));
+    if (r.week) parts.push(renderText(weekX, top, r.week, colours.label, false));
+    top += height;
+  }
+  return svg(width, top + 4, title, parts.join("\n"));
 }
 
 // --- Main ----------------------------------------------------------------------
@@ -316,4 +366,46 @@ for (const pkg of downloads.packages ?? []) {
   downloadCount++;
 }
 
-console.log(`Wrote ${count} version badges and ${downloadCount} download badges to docs/badges/`);
+// Boards: docs/badges/boards/{category}.svg, one per category in
+// data/packages.json (packages with no category are "products"), and
+// boards/all.svg with every package under category headings. Categories are
+// in docs/categories.json order, packages in data/packages.json order.
+const packageList = JSON.parse(await readFile(join(root, "data", "packages.json"), "utf8"));
+const categoryOrder = await readJsonOr("categories.json", []);
+const downloadsById = new Map((downloads.packages ?? []).map((p) => [p.package, p]));
+const slug = (category) => (category ? category.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") : "products");
+
+const groups = new Map();
+for (const p of packageList) {
+  const pkgReleases = byPackage.get(p.nugetId);
+  if (!pkgReleases) continue;
+  const chips = versionChips(pkgReleases, eol);
+  if (chips.length === 0) continue;
+  const dl = downloadsById.get(p.nugetId);
+  const weeks = dl ? weeklyDownloads(history.filter((h) => h.package === p.nugetId)) : [];
+  const row = {
+    name: p.title || p.nugetId,
+    chips,
+    count: dl ? formatCount(dl.totalDownloads) : undefined,
+    weeks,
+    week: weeks.length ? `${formatCount(weeks[weeks.length - 1])}/wk` : undefined,
+  };
+  const category = p.category || "";
+  if (!groups.has(category)) groups.set(category, []);
+  groups.get(category).push(row);
+}
+
+const rank = (c) => (c === "" ? -1 : categoryOrder.includes(c) ? categoryOrder.indexOf(c) : categoryOrder.length);
+const orderedGroups = [...groups.entries()].sort((a, b) => rank(a[0]) - rank(b[0]));
+const rowTitle = (r) => `${r.name} ${r.chips.map((c) => c.text).join(" ")}${r.count ? `, ${r.count} downloads` : ""}`;
+
+await mkdir(join(outDir, "boards"), { recursive: true });
+const allRows = [];
+for (const [category, rows] of orderedGroups) {
+  const name = category || "Products";
+  await writeFile(join(outDir, "boards", `${slug(category)}.svg`), renderBoard(rows, `${name}: ${rows.map(rowTitle).join("; ")}`));
+  allRows.push({ heading: name }, ...rows);
+}
+await writeFile(join(outDir, "boards", "all.svg"), renderBoard(allRows, `Jumoo packages: ${allRows.filter((r) => !r.heading).map(rowTitle).join("; ")}`));
+
+console.log(`Wrote ${count} version badges, ${downloadCount} download badges and ${orderedGroups.length + 1} boards to docs/badges/`);
