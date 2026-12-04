@@ -52,6 +52,16 @@ Categories listed there are shown in that order, before any unlisted categories 
 
 Packages on a different LTS branch from the rest get an "on `<branch>`" note. Packages with no matching release are called out as "no tagged releases".
 
+## Version badges
+
+`scripts/build-badges.mjs` (`npm run badges`, run by the workflow after the fetch) writes `docs/badges/{nugetId}.svg` for every package: the highest release of each supported Umbraco major, as chips in the site's colours, with prereleases in amber. Ended majors are left out to keep the badge narrow. A package with no supported major shows its newest release, greyed out. Embed one in a README, linked to the package page:
+
+```md
+[![uSync.Complete versions](https://releases.jumoo.co.uk/badges/uSync.Complete.svg)](https://releases.jumoo.co.uk/package.html?name=uSync.Complete)
+```
+
+GitHub shows README images through its image proxy, which follows the Pages cache header (10 minutes), so a badge catches up soon after the next run. The SVG uses only inline styles and a system monospace font, as GitHub loads nothing external from it.
+
 ## Partner `.Issues` repos
 
 When a package sets `issuesRepo` (private code repo, public `*.Issues` repo):
