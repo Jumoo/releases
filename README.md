@@ -52,12 +52,25 @@ Categories listed there are shown in that order, before any unlisted categories 
 
 Packages on a different LTS branch from the rest get an "on `<branch>`" note. Packages with no matching release are called out as "no tagged releases".
 
-## Version badges
+## README badges
 
-`scripts/build-badges.mjs` (`npm run badges`, run by the workflow after the fetch) writes `docs/badges/{nugetId}.svg` for every package: the highest release of each supported Umbraco major, as chips in the site's colours, with prereleases in amber. Ended majors are left out to keep the badge narrow. A package with no supported major shows its newest release, greyed out. Embed one in a README, linked to the package page:
+`scripts/build-badges.mjs` (`npm run badges`, run by the workflow after the fetch) writes three badges for every package:
+
+| Path | Shows |
+| --- | --- |
+| `docs/badges/{nugetId}.svg` | The package name, then the highest release of each supported Umbraco major |
+| `docs/badges/versions/{nugetId}.svg` | The same version chips, without the name |
+| `docs/badges/downloads/{nugetId}.svg` | Total downloads, a 12-week trend of weekly downloads, and last week's count |
+
+Version chips use the site's colours, with prereleases in amber. Ended majors are left out to keep the badge narrow. A package with no supported major shows its newest release, greyed out.
+
+The download trend comes from `downloads-history.json`. NuGet's totals sometimes stall for days and then catch up in one jump, so the script spreads a catch-up evenly over the stalled days rather than drawing a dip and a spike.
+
+Embed one in a README, linked to the package page:
 
 ```md
-[![uSync.Complete versions](https://releases.jumoo.co.uk/badges/uSync.Complete.svg)](https://releases.jumoo.co.uk/package.html?name=uSync.Complete)
+[![uSync.Complete versions](https://releases.jumoo.co.uk/badges/versions/uSync.Complete.svg)](https://releases.jumoo.co.uk/package.html?name=uSync.Complete)
+[![uSync.Complete downloads](https://releases.jumoo.co.uk/badges/downloads/uSync.Complete.svg)](https://releases.jumoo.co.uk/stats.html)
 ```
 
 GitHub shows README images through its image proxy, which follows the Pages cache header (10 minutes), so a badge catches up soon after the next run. The SVG uses only inline styles and a system monospace font, as GitHub loads nothing external from it.
