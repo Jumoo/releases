@@ -14,7 +14,7 @@ async function loadPackage() {
   }
 
   try {
-    const [releases, eol] = await Promise.all([fetchReleases(), fetchEol()]);
+    const [releases, eol, craLinks] = await Promise.all([fetchReleases(), fetchEol(), fetchCraLinks()]);
     const packageReleases = releases.filter((r) => r.package === packageId);
 
     if (packageReleases.length === 0) {
@@ -27,6 +27,10 @@ async function loadPackage() {
     titleEl.textContent = displayTitle;
     const repo = packageReleases[0].repo;
     subtitleEl.innerHTML = `<a href="https://github.com/${escapeHtml(repo)}" target="_blank" rel="noopener">${escapeHtml(repo)}</a> on GitHub &middot; <a href="https://www.nuget.org/packages/${escapeHtml(packageId)}" target="_blank" rel="noopener">${escapeHtml(packageId)}</a> on NuGet`;
+    const cra = craLinks[packageId];
+    if (cra) {
+      subtitleEl.innerHTML += `<br><a class="package-cra" href="${escapeHtml(cra.url)}">Security and user information (EU CRA)</a>`;
+    }
     document.title = `${displayTitle} — Jumoo Releases`;
 
     versionsEl.innerHTML = "";

@@ -7,7 +7,23 @@ Static feed of releases across Jumoo's NuGet packages, combining NuGet version/p
 - `data/packages.json` lists the tracked packages (NuGet package ID + GitHub repo).
 - `scripts/fetch-releases.mjs` fetches version data from the NuGet API and release notes from the GitHub Releases API, merges them, and writes `docs/releases.json` and `docs/feed.xml`. It also writes `docs/activity.json` (see below).
 - `docs/` is a plain static site (no build step) that fetches `releases.json` and renders it. This is also the GitHub Pages publish directory.
-- `.github/workflows/update-releases.yml` runs the fetch script every 6 hours (and on manual trigger), committing the regenerated JSON/feed if anything changed. Since Pages serves straight from `docs/` on `main`, the commit itself triggers a redeploy.
+- `scripts/build-cra-facts.mjs` writes `docs/cra-facts.json` and copies SBOMs into `docs/sbom/` for the EU Cyber Resilience Act pages on jumoo.co.uk (see [CRA facts and SBOMs](#cra-facts-and-sboms)), and refreshes `docs/lifecycle.json`.
+- `.github/workflows/update-releases.yml` runs both scripts every 12 hours, on manual trigger, and when `data/packages.json` or the CRA script changes on `main`. It commits the regenerated files if anything changed. Since Pages serves straight from `docs/` on `main`, the commit itself triggers a redeploy.
+
+## Support dates
+
+`docs/lifecycle.json` is a copy of https://jumoo.co.uk/support-lifecycle.json, the one list of support end dates per Umbraco major. `build-cra-facts.mjs` refreshes it on each run and keeps the last copy if the fetch fails. A major is supported until its `eolDate`; a major missing from the list counts as ended when it is older than the newest listed major, and as supported when it is newer. Edit the dates in jumoo-simple-site, never here.
+
+## CRA facts and SBOMs
+
+The EU Cyber Resilience Act pages live on the main site, at `jumoo.co.uk/security/{product}/`, built by jumoo-simple-site from its `cra/` folder. That is where the product list, the hand-written text and the declarations are. This repo supplies the facts that change with every release:
+
+- **`product`**: every entry in `data/packages.json` names the product it belongs to, an id from jumoo-simple-site's `cra/products.json`. The script warns about an id that site doesn't list.
+- **`docs/cra-facts.json`**: per package, its product, repos and the latest stable release of each Umbraco major, with the addresses of its SBOMs. jumoo-simple-site fetches it daily.
+- **SBOMs**: for the latest release of each supported major, the script copies the `*.cdx.json` assets from the code repo's GitHub release (private repos too) into `docs/sbom/{nugetId}/{version}/`, served at `https://releases.jumoo.co.uk/sbom/...`, and deletes older copies. Releases made before the shared release workflow attached SBOMs have none.
+- **`docs/cra-products.json`**: a copy of https://jumoo.co.uk/security/products.json. The package page links to the product's security page once that product is published.
+
+Run it locally after a fetch: `GH_TOKEN=ghp_xxx npm run cra`.
 
 ## Adding a package
 

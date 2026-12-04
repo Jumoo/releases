@@ -1,0 +1,565 @@
+{
+  "_comment": "Written by Jumoo/releases scripts/build-cra-facts.mjs. jumoo-simple-site reads it for the EU Cyber Resilience Act pages on jumoo.co.uk/security/. latest holds the newest stable release of each supported Umbraco major; sbom lists the SBOMs copied for it.",
+  "packages": [
+    {
+      "nugetId": "uSync",
+      "title": "uSync",
+      "product": "usync",
+      "githubRepo": "Jumoo/uSync",
+      "latest": {
+        "13": {
+          "version": "13.3.2",
+          "published": "2025-09-24",
+          "sbom": []
+        },
+        "17": {
+          "version": "17.6.4",
+          "published": "2026-11-30",
+          "sbom": []
+        },
+        "18": {
+          "version": "18.3.4",
+          "published": "2026-11-30",
+          "sbom": []
+        }
+      }
+    },
+    {
+      "nugetId": "uSync.Complete",
+      "title": "uSync Complete",
+      "product": "usync-complete",
+      "githubRepo": "Jumoo/uSync.Complete",
+      "issuesRepo": "Jumoo/uSync.Complete.Issues",
+      "latest": {
+        "13": {
+          "version": "13.2.4",
+          "published": "2026-04-29",
+          "sbom": []
+        },
+        "17": {
+          "version": "17.8.0",
+          "published": "2026-12-01",
+          "sbom": []
+        },
+        "18": {
+          "version": "18.5.0",
+          "published": "2026-12-01",
+          "sbom": []
+        }
+      }
+    },
+    {
+      "nugetId": "uSync.Forms",
+      "title": "uSync Forms",
+      "product": "usync-forms",
+      "githubRepo": "Jumoo/uSync.Forms",
+      "latest": {
+        "13": {
+          "version": "13.4.6",
+          "published": "2025-10-14",
+          "sbom": []
+        },
+        "17": {
+          "version": "17.2.1",
+          "published": "2026-11-19",
+          "sbom": []
+        },
+        "18": {
+          "version": "18.1.0",
+          "published": "2026-10-07",
+          "sbom": []
+        }
+      }
+    },
+    {
+      "nugetId": "uSync.Umbraco.Commerce",
+      "title": "uSync Commerce",
+      "product": "usync-commerce",
+      "githubRepo": "Jumoo/uSync.Umbraco.Commerce",
+      "latest": {
+        "17": {
+          "version": "17.2.0",
+          "published": "2026-12-01",
+          "sbom": []
+        },
+        "18": {
+          "version": "18.1.0",
+          "published": "2026-12-01",
+          "sbom": []
+        }
+      }
+    },
+    {
+      "nugetId": "uSync.Cli",
+      "title": "uSync CLI",
+      "product": "usync-cli",
+      "githubRepo": "Jumoo/uSync.CommandLine",
+      "latest": {
+        "13": {
+          "version": "13.1.0",
+          "published": "2024-04-22",
+          "sbom": []
+        },
+        "17": {
+          "version": "17.3.0",
+          "published": "2026-11-27",
+          "sbom": []
+        }
+      }
+    },
+    {
+      "nugetId": "uSync.Migrations",
+      "title": "uSync Migrations",
+      "product": "usync-migrations",
+      "githubRepo": "Jumoo/uSyncMigrations",
+      "latest": {
+        "17": {
+          "version": "17.0.4",
+          "published": "2026-11-16",
+          "sbom": []
+        }
+      }
+    },
+    {
+      "nugetId": "uSync.Hangfire",
+      "title": "uSync Hangfire",
+      "product": "usync-hangfire",
+      "githubRepo": "Jumoo/uSync.Hangfire",
+      "latest": {
+        "17": {
+          "version": "0.17.3",
+          "published": "2026-08-22",
+          "sbom": []
+        }
+      }
+    },
+    {
+      "nugetId": "uSync.AI",
+      "title": "uSync AI",
+      "product": "usync-ai",
+      "githubRepo": "Jumoo/uSync.AI",
+      "latest": {
+        "17": {
+          "version": "17.0.1",
+          "published": "2026-10-26",
+          "sbom": []
+        }
+      }
+    },
+    {
+      "nugetId": "uSync.Engage",
+      "title": "uSync Engage",
+      "product": "usync-engage",
+      "githubRepo": "Jumoo/uSync.Engage",
+      "latest": {
+        "17": {
+          "version": "17.1.1",
+          "published": "2026-12-01",
+          "sbom": []
+        }
+      }
+    },
+    {
+      "nugetId": "Jumoo.TranslationManager",
+      "title": "Translation Manager",
+      "product": "translation-manager",
+      "githubRepo": "Jumoo/Jumoo.TranslationManager",
+      "issuesRepo": "Jumoo/Jumoo.TranslationManager.Issues",
+      "latest": {
+        "13": {
+          "version": "13.2.23",
+          "published": "2026-05-01",
+          "sbom": []
+        },
+        "17": {
+          "version": "17.12.0",
+          "published": "2026-11-30",
+          "sbom": []
+        },
+        "18": {
+          "version": "18.6.0",
+          "published": "2026-11-30",
+          "sbom": []
+        }
+      }
+    },
+    {
+      "nugetId": "Jumoo.TranslationManager.AI",
+      "title": "AI Connector",
+      "product": "translation-manager-connectors",
+      "githubRepo": "Jumoo/Jumoo.TranslationManager.AI",
+      "latest": {
+        "13": {
+          "version": "1.0.1",
+          "published": "2025-12-17",
+          "sbom": []
+        },
+        "17": {
+          "version": "17.8.0",
+          "published": "2026-11-11",
+          "sbom": []
+        },
+        "18": {
+          "version": "18.5.0",
+          "published": "2026-11-11",
+          "sbom": []
+        }
+      }
+    },
+    {
+      "nugetId": "Jumoo.TranslationManager.CSV",
+      "title": "CSV Connector",
+      "product": "translation-manager-connectors",
+      "githubRepo": "Jumoo/Jumoo.TranslationManager.CSV",
+      "latest": {
+        "17": {
+          "version": "17.0.1",
+          "published": "2026-11-18",
+          "sbom": []
+        },
+        "18": {
+          "version": "18.0.3",
+          "published": "2026-12-01",
+          "sbom": []
+        }
+      }
+    },
+    {
+      "nugetId": "Jumoo.TranslationManager.UmbracoAI",
+      "title": "UmbracoAI Connector",
+      "product": "translation-manager-connectors",
+      "githubRepo": "Jumoo/Jumoo.TranslationManager.UmbracoAI",
+      "latest": {
+        "17": {
+          "version": "17.3.0",
+          "published": "2026-11-11",
+          "sbom": []
+        },
+        "18": {
+          "version": "18.0.0",
+          "published": "2026-11-11",
+          "sbom": []
+        }
+      }
+    },
+    {
+      "nugetId": "Jumoo.TranslationManager.SmartCat",
+      "title": "SmartCat Connector",
+      "product": "translation-manager-connectors",
+      "githubRepo": "Jumoo/Jumoo.TranslationManager.SmartCat",
+      "latest": {
+        "17": {
+          "version": "17.0.1",
+          "published": "2026-11-09",
+          "sbom": []
+        }
+      }
+    },
+    {
+      "nugetId": "Jumoo.TranslationManager.Publicis",
+      "title": "Publicis Connector",
+      "product": "translation-manager-connectors",
+      "githubRepo": "Jumoo/TranslatePlus-Connector",
+      "latest": {
+        "17": {
+          "version": "17.0.3",
+          "published": "2026-11-09",
+          "sbom": []
+        }
+      }
+    },
+    {
+      "nugetId": "Jumoo.TranslationManager.DeepL",
+      "title": "DeepL Connector",
+      "product": "translation-manager-connectors",
+      "githubRepo": "Jumoo/Jumoo.TranslationManager.Connector.DeepL",
+      "latest": {
+        "13": {
+          "version": "13.0.0",
+          "published": "2025-01-22",
+          "sbom": []
+        },
+        "17": {
+          "version": "17.4.2",
+          "published": "2026-11-17",
+          "sbom": []
+        },
+        "18": {
+          "version": "18.2.2",
+          "published": "2026-11-23",
+          "sbom": []
+        }
+      }
+    },
+    {
+      "nugetId": "Jumoo.TranslationManager.Google",
+      "title": "Google Connector",
+      "product": "translation-manager-connectors",
+      "githubRepo": "Jumoo/Google.Connector",
+      "latest": {
+        "13": {
+          "version": "13.2.23",
+          "published": "2026-05-01",
+          "sbom": []
+        },
+        "17": {
+          "version": "17.1.3",
+          "published": "2026-12-03",
+          "sbom": [
+            "https://releases.jumoo.co.uk/sbom/Jumoo.TranslationManager.Google/17.1.3/Jumoo.TranslationManager.Google.17.1.3.nuget.cdx.json",
+            "https://releases.jumoo.co.uk/sbom/Jumoo.TranslationManager.Google/17.1.3/google-client.npm.cdx.json"
+          ]
+        },
+        "18": {
+          "version": "18.0.2",
+          "published": "2026-11-23",
+          "sbom": []
+        }
+      }
+    },
+    {
+      "nugetId": "Jumoo.TranslationManager.Xliff",
+      "title": "Xliff Connector",
+      "product": "translation-manager-connectors",
+      "githubRepo": "Jumoo/Xliff.Connector",
+      "latest": {
+        "13": {
+          "version": "13.2.23",
+          "published": "2026-05-01",
+          "sbom": []
+        },
+        "17": {
+          "version": "17.0.3",
+          "published": "2026-11-03",
+          "sbom": []
+        },
+        "18": {
+          "version": "18.0.3",
+          "published": "2026-11-09",
+          "sbom": []
+        }
+      }
+    },
+    {
+      "nugetId": "Jumoo.TranslationManager.Microsoft",
+      "title": "Microsoft Connector",
+      "product": "translation-manager-connectors",
+      "githubRepo": "Jumoo/Microsoft.Connector",
+      "latest": {
+        "13": {
+          "version": "13.2.23",
+          "published": "2026-05-01",
+          "sbom": []
+        },
+        "17": {
+          "version": "17.2.1",
+          "published": "2026-09-21",
+          "sbom": []
+        },
+        "18": {
+          "version": "18.2.1",
+          "published": "2026-10-13",
+          "sbom": []
+        }
+      }
+    },
+    {
+      "nugetId": "Jumoo.TranslationManager.Passthrough",
+      "title": "Passthrough Connector",
+      "product": "translation-manager-connectors",
+      "githubRepo": "Jumoo/Passthrough.Connector",
+      "latest": {
+        "13": {
+          "version": "13.2.23",
+          "published": "2026-05-01",
+          "sbom": []
+        },
+        "17": {
+          "version": "17.0.1",
+          "published": "2026-09-21",
+          "sbom": []
+        },
+        "18": {
+          "version": "18.0.1",
+          "published": "2026-10-13",
+          "sbom": []
+        }
+      }
+    },
+    {
+      "nugetId": "Jumoo.TranslationManager.CrowdIn",
+      "title": "CrowdIn Connector",
+      "product": "translation-manager-connectors",
+      "githubRepo": "Jumoo/Jumoo.TranslationManager.CrowdIn",
+      "latest": {
+        "13": {
+          "version": "16.0.1",
+          "published": "2025-09-04",
+          "sbom": []
+        },
+        "17": {
+          "version": "17.2.3",
+          "published": "2026-11-09",
+          "sbom": []
+        },
+        "18": {
+          "version": "18.1.2",
+          "published": "2026-11-09",
+          "sbom": []
+        }
+      }
+    },
+    {
+      "nugetId": "Jumoo.TranslationManager.LanguageWire",
+      "title": "LanguageWire Connector",
+      "product": "translation-manager-connectors",
+      "githubRepo": "Jumoo/LanguageWire.Connector",
+      "latest": {
+        "13": {
+          "version": "11.0.2",
+          "published": "2025-10-06",
+          "sbom": []
+        },
+        "17": {
+          "version": "17.1.5",
+          "published": "2026-11-18",
+          "sbom": []
+        },
+        "18": {
+          "version": "18.0.4",
+          "published": "2026-12-01",
+          "sbom": []
+        }
+      }
+    },
+    {
+      "nugetId": "Jumoo.TranslationManager.GlobalLink",
+      "title": "GlobalLink Connector",
+      "product": "translation-manager-connectors",
+      "githubRepo": "Jumoo/Jumoo.TranslationManager.GlobalLink",
+      "latest": {
+        "17": {
+          "version": "17.1.4",
+          "published": "2026-12-01",
+          "sbom": []
+        },
+        "18": {
+          "version": "18.0.3",
+          "published": "2026-12-01",
+          "sbom": []
+        }
+      }
+    },
+    {
+      "nugetId": "Umbraco.Community.LinkedPages",
+      "title": "Linked Pages",
+      "product": "linked-pages",
+      "githubRepo": "Jumoo/Our.Umbraco.LinkedPages",
+      "latest": {
+        "17": {
+          "version": "17.1.0",
+          "published": "2026-11-02",
+          "sbom": []
+        },
+        "18": {
+          "version": "18.0.7",
+          "published": "2026-11-09",
+          "sbom": []
+        }
+      }
+    },
+    {
+      "nugetId": "Our.Umbraco.MaintenanceMode",
+      "title": "Maintenance Mode",
+      "product": "maintenance-mode",
+      "githubRepo": "Jumoo/Our.Umbraco.MaintenanceMode",
+      "latest": {
+        "17": {
+          "version": "17.3.2",
+          "published": "2026-11-23",
+          "sbom": []
+        },
+        "18": {
+          "version": "18.2.4",
+          "published": "2026-11-23",
+          "sbom": []
+        }
+      }
+    },
+    {
+      "nugetId": "uSync.Automate",
+      "title": "uSync Automate",
+      "product": "usync-automate",
+      "githubRepo": "Jumoo/uSync.Automate",
+      "latest": {
+        "17": {
+          "version": "17.0.1",
+          "published": "2026-10-26",
+          "sbom": []
+        }
+      }
+    },
+    {
+      "nugetId": "Jumoo.TranslationManager.Automate",
+      "title": "Translation Manager Automate",
+      "product": "translation-manager-automate",
+      "githubRepo": "Jumoo/Jumoo.TranslationManager.Automate",
+      "latest": {
+        "17": {
+          "version": "17.0.1",
+          "published": "2026-10-26",
+          "sbom": []
+        }
+      }
+    },
+    {
+      "nugetId": "Umbraco.Community.PowerToys",
+      "title": "PowerToys",
+      "product": "powertoys",
+      "githubRepo": "Jumoo/umbraco.community.powertoys",
+      "latest": {
+        "17": {
+          "version": "17.5.0",
+          "published": "2026-11-13",
+          "sbom": []
+        }
+      }
+    },
+    {
+      "nugetId": "Jumoo.Processing",
+      "title": "Jumoo.Processing",
+      "product": "jumoo-processing",
+      "githubRepo": "Jumoo/Jumoo.Processing",
+      "latest": {
+        "17": {
+          "version": "17.6.2",
+          "published": "2026-11-23",
+          "sbom": []
+        },
+        "18": {
+          "version": "18.4.2",
+          "published": "2026-11-23",
+          "sbom": []
+        }
+      }
+    },
+    {
+      "nugetId": "Jumoo.Json",
+      "title": "Jumoo.Json",
+      "product": "jumoo-json",
+      "githubRepo": "Jumoo/Jumoo.Json",
+      "latest": {
+        "17": {
+          "version": "17.0.3",
+          "published": "2026-11-22",
+          "sbom": []
+        },
+        "18": {
+          "version": "18.0.4",
+          "published": "2026-11-22",
+          "sbom": []
+        }
+      }
+    }
+  ]
+}

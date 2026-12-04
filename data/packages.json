@@ -1,12 +1,14 @@
 [
   {
     "nugetId": "uSync",
+    "product": "usync",
     "title": "uSync",
     "category": "",
     "githubRepo": "Jumoo/uSync"
   },
   {
     "nugetId": "uSync.Complete",
+    "product": "usync-complete",
     "title": "uSync Complete",
     "category": "",
     "githubRepo": "Jumoo/uSync.Complete",
@@ -14,48 +16,56 @@
   },
   {
     "nugetId": "uSync.Forms",
+    "product": "usync-forms",
     "title": "uSync Forms",
     "category": "uSync Addon",
     "githubRepo": "Jumoo/uSync.Forms"
   },
   {
     "nugetId": "uSync.Umbraco.Commerce",
+    "product": "usync-commerce",
     "title": "uSync Commerce",
     "category": "uSync Addon",
     "githubRepo": "Jumoo/uSync.Umbraco.Commerce"
   },
   {
     "nugetId": "uSync.Cli",
+    "product": "usync-cli",
     "title": "uSync CLI",
     "category": "uSync Addon",
     "githubRepo": "Jumoo/uSync.CommandLine"
   },
   {
     "nugetId": "uSync.Migrations",
+    "product": "usync-migrations",
     "title": "uSync Migrations",
     "category": "uSync Addon",
     "githubRepo": "Jumoo/uSyncMigrations"
   },
   {
     "nugetId": "uSync.Hangfire",
+    "product": "usync-hangfire",
     "title": "uSync Hangfire",
     "category": "uSync Addon",
     "githubRepo": "Jumoo/uSync.Hangfire"
   },
   {
     "nugetId": "uSync.AI",
+    "product": "usync-ai",
     "title": "uSync AI",
     "category": "uSync Addon",
     "githubRepo": "Jumoo/uSync.AI"
   },
   {
     "nugetId": "uSync.Engage",
+    "product": "usync-engage",
     "title": "uSync Engage",
     "category": "uSync Addon",
     "githubRepo": "Jumoo/uSync.Engage"
   },
   {
     "nugetId": "Jumoo.TranslationManager",
+    "product": "translation-manager",
     "title": "Translation Manager",
     "category": "",
     "githubRepo": "Jumoo/Jumoo.TranslationManager",
@@ -63,30 +73,35 @@
   },
   {
     "nugetId": "Jumoo.TranslationManager.AI",
+    "product": "translation-manager-connectors",
     "title": "AI Connector",
     "category": "Translation Connectors",
     "githubRepo": "Jumoo/Jumoo.TranslationManager.AI"
   },
   {
     "nugetId": "Jumoo.TranslationManager.CSV",
+    "product": "translation-manager-connectors",
     "title": "CSV Connector",
     "category": "Translation Connectors",
     "githubRepo": "Jumoo/Jumoo.TranslationManager.CSV"
   },
   {
     "nugetId": "Jumoo.TranslationManager.UmbracoAI",
+    "product": "translation-manager-connectors",
     "title": "UmbracoAI Connector",
     "category": "Translation Connectors",
     "githubRepo": "Jumoo/Jumoo.TranslationManager.UmbracoAI"
   },
   {
     "nugetId": "Jumoo.TranslationManager.SmartCat",
+    "product": "translation-manager-connectors",
     "title": "SmartCat Connector",
     "category": "Translation Connectors",
     "githubRepo": "Jumoo/Jumoo.TranslationManager.SmartCat"
   },
   {
     "nugetId": "Jumoo.TranslationManager.Publicis",
+    "product": "translation-manager-connectors",
     "aliasNugetIds": [
       "Jumoo.TranslationManager.Providers.TranslatePlus",
       "Jumoo.TranslationManager.TranslatePlus"
@@ -97,6 +112,7 @@
   },
   {
     "nugetId": "Jumoo.TranslationManager.DeepL",
+    "product": "translation-manager-connectors",
     "aliasNugetIds": ["Jumoo.TranslationManager.Connector.DeepL"],
     "title": "DeepL Connector",
     "category": "Translation Connectors",
@@ -104,6 +120,7 @@
   },
   {
     "nugetId": "Jumoo.TranslationManager.Google",
+    "product": "translation-manager-connectors",
     "aliasNugetIds": [
       "Jumoo.TranslationManager.Connector.Google",
       "Jumoo.TranslationManager.Providers.Google"
@@ -114,6 +131,7 @@
   },
   {
     "nugetId": "Jumoo.TranslationManager.Xliff",
+    "product": "translation-manager-connectors",
     "aliasNugetIds": [
       "Jumoo.TranslationManager.Connector.Xliff",
       "Jumoo.TranslationManager.Providers.Xliff"
@@ -124,6 +142,7 @@
   },
   {
     "nugetId": "Jumoo.TranslationManager.Microsoft",
+    "product": "translation-manager-connectors",
     "aliasNugetIds": [
       "Jumoo.TranslationManager.Connector.Microsoft",
       "Jumoo.TranslationManager.Providers.Microsoft"
@@ -134,6 +153,7 @@
   },
   {
     "nugetId": "Jumoo.TranslationManager.Passthrough",
+    "product": "translation-manager-connectors",
     "aliasNugetIds": ["Jumoo.TranslationManager.Connector.Passthrough"],
     "title": "Passthrough Connector",
     "category": "Translation Connectors",
@@ -141,18 +161,21 @@
   },
   {
     "nugetId": "Jumoo.TranslationManager.CrowdIn",
+    "product": "translation-manager-connectors",
     "title": "CrowdIn Connector",
     "category": "Translation Connectors",
     "githubRepo": "Jumoo/Jumoo.TranslationManager.CrowdIn"
   },
   {
     "nugetId": "Jumoo.TranslationManager.LanguageWire",
+    "product": "translation-manager-connectors",
     "title": "LanguageWire Connector",
     "category": "Translation Connectors",
     "githubRepo": "Jumoo/LanguageWire.Connector"
   },
   {
     "nugetId": "Jumoo.TranslationManager.GlobalLink",
+    "product": "translation-manager-connectors",
     "aliasNugetIds": ["Jumoo.TranslationManager.Connectors.GlobalLink"],
     "title": "GlobalLink Connector",
     "category": "Translation Connectors",
@@ -160,42 +183,49 @@
   },
   {
     "nugetId": "Umbraco.Community.LinkedPages",
+    "product": "linked-pages",
     "title": "Linked Pages",
     "category": "Other",
     "githubRepo": "Jumoo/Our.Umbraco.LinkedPages"
   },
   {
     "nugetId": "Our.Umbraco.MaintenanceMode",
+    "product": "maintenance-mode",
     "title": "Maintenance Mode",
     "category": "Other",
     "githubRepo": "Jumoo/Our.Umbraco.MaintenanceMode"
   },
   {
     "nugetId": "uSync.Automate",
+    "product": "usync-automate",
     "title": "uSync Automate",
     "category": "uSync.Automate Extensions",
     "githubRepo": "Jumoo/uSync.Automate"
   },
   {
     "nugetId": "Jumoo.TranslationManager.Automate",
+    "product": "translation-manager-automate",
     "title": "Translation Manager Automate",
     "category": "uSync.Automate Extensions",
     "githubRepo": "Jumoo/Jumoo.TranslationManager.Automate"
   },
   {
     "nugetId": "Umbraco.Community.PowerToys",
+    "product": "powertoys",
     "title": "PowerToys",
     "category": "Other",
     "githubRepo": "Jumoo/umbraco.community.powertoys"
   },
   {
     "nugetId": "Jumoo.Processing",
+    "product": "jumoo-processing",
     "title": "Jumoo.Processing",
     "category": "Other",
     "githubRepo": "Jumoo/Jumoo.Processing"
   },
   {
     "nugetId": "Jumoo.Json",
+    "product": "jumoo-json",
     "title": "Jumoo.Json",
     "category": "Other",
     "githubRepo": "Jumoo/Jumoo.Json"

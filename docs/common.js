@@ -187,11 +187,35 @@ function highestPerMajor(releases) {
     .map(([, r]) => r);
 }
 
+// NuGet id -> the product's page on jumoo.co.uk/security/ (EU Cyber
+// Resilience Act user information), for published products only. Both files
+// are written by scripts/build-cra-facts.mjs.
+async function fetchCraLinks() {
+  try {
+    const [facts, products] = await Promise.all(
+      ["cra-facts.json", "cra-products.json"].map((f) => fetch(f, { cache: "no-store" }).then((r) => (r.ok ? r.json() : null))),
+    );
+    const published = new Map((products?.products ?? []).filter((p) => p.status === "published").map((p) => [p.id, p]));
+    const links = {};
+    for (const pkg of facts?.packages ?? []) {
+      const product = published.get(pkg.product);
+      if (product) links[pkg.nugetId] = { title: product.title, url: product.url };
+    }
+    return links;
+  } catch {
+    return {};
+  }
+}
+
+// Support end dates per Umbraco major: docs/lifecycle.json, a copy of
+// https://jumoo.co.uk/support-lifecycle.json that scripts/build-cra-facts.mjs
+// refreshes on each run. Returns its `versions` map ({ "17": { eolDate } }).
 async function fetchEol() {
   try {
-    const res = await fetch("eol.json", { cache: "no-store" });
+    const res = await fetch("lifecycle.json", { cache: "no-store" });
     if (!res.ok) return {};
-    return res.json();
+    const lifecycle = await res.json();
+    return lifecycle.versions ?? {};
   } catch {
     return {};
   }
@@ -238,13 +262,17 @@ async function fetchCategoryOrder() {
   }
 }
 
-// A major version is supported unless eol.json has an entry for it with
-// an "eol" date that has already passed. Majors with no entry (or a null
-// eol) are treated as supported.
+// A major is supported until its eolDate in the lifecycle (see fetchEol).
+// The lifecycle only lists current majors: ended ones drop off. So a major
+// with no entry is unsupported when it is older than the newest listed
+// major, and supported (not announced yet) when it is newer. With no
+// lifecycle data at all, everything counts as supported.
 function isMajorSupported(major, eol) {
   const entry = eol[String(major)];
-  if (!entry || !entry.eol) return true;
-  return new Date(entry.eol).getTime() >= Date.now();
+  if (entry && entry.eolDate) return new Date(entry.eolDate).getTime() >= Date.now();
+  const listed = Object.keys(eol).map(Number).filter(Number.isFinite);
+  if (listed.length === 0) return true;
+  return major > Math.max(...listed);
 }
 
 // Buckets package groups (from groupByPackage) by category. Order is:

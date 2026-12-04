@@ -4,6 +4,12 @@ on:
   schedule:
     - cron: "3 */12 * * *"
   workflow_dispatch: {}
+  # Rebuild the CRA facts as soon as the package list changes.
+  push:
+    branches: [main]
+    paths:
+      - "data/packages.json"
+      - "scripts/build-cra-facts.mjs"
 
 permissions:
   contents: write
@@ -31,10 +37,15 @@ jobs:
           GH_TOKEN: ${{ secrets.RELEASES_GH_TOKEN }}
         run: npm run fetch:engagement
 
+      - name: Build CRA facts and copy SBOMs
+        env:
+          GH_TOKEN: ${{ secrets.RELEASES_GH_TOKEN }}
+        run: npm run cra
+
       - name: Commit updated feed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add docs/releases.json docs/feed.xml docs/downloads.json docs/downloads-history.json docs/activity.json docs/engagement.json
+          git add docs/releases.json docs/feed.xml docs/downloads.json docs/downloads-history.json docs/activity.json docs/engagement.json docs/lifecycle.json docs/cra-facts.json docs/cra-products.json docs/sbom
           git diff --cached --quiet || git commit -m "Update releases feed"
           git push
