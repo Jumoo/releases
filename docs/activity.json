@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T12:19:19.890Z",
+  "generatedAt": "2026-12-05T00:32:38.273Z",
   "packages": [
     {
       "package": "uSync",
@@ -10,8 +10,8 @@
       "lastReleaseTag": "v17.6.4",
       "lastReleaseDate": "2026-11-30T16:38:51Z",
       "lastReleaseUrl": "https://github.com/Jumoo/uSync/releases/tag/v17.6.4",
-      "commitsSince": 10,
-      "lastCommitDate": "2026-12-03T14:56:55Z"
+      "commitsSince": 21,
+      "lastCommitDate": "2026-12-04T16:14:16Z"
     },
     {
       "package": "uSync.Complete",
@@ -22,8 +22,8 @@
       "lastReleaseTag": "release/v17.8.0",
       "lastReleaseDate": "2026-12-01T11:17:49Z",
       "lastReleaseUrl": "https://github.com/Jumoo/uSync.Complete.Issues/releases/tag/v17.8.0",
-      "commitsSince": 10,
-      "lastCommitDate": "2026-12-03T14:01:57Z"
+      "commitsSince": 42,
+      "lastCommitDate": "2026-12-04T16:05:46Z"
     },
     {
       "package": "uSync.Forms",
@@ -34,8 +34,8 @@
       "lastReleaseTag": "v17.2.1",
       "lastReleaseDate": "2026-11-19T13:58:45Z",
       "lastReleaseUrl": "https://github.com/Jumoo/uSync.Forms/releases/tag/v17.2.1",
-      "commitsSince": 7,
-      "lastCommitDate": "2026-12-03T14:20:36Z"
+      "commitsSince": 16,
+      "lastCommitDate": "2026-12-04T16:04:34Z"
     },
     {
       "package": "uSync.Umbraco.Commerce",
@@ -46,8 +46,8 @@
       "lastReleaseTag": "v17.2.0",
       "lastReleaseDate": "2026-12-01T12:09:23Z",
       "lastReleaseUrl": "https://github.com/Jumoo/uSync.Umbraco.Commerce/releases/tag/v17.2.0",
-      "commitsSince": 7,
-      "lastCommitDate": "2026-12-03T14:20:46Z"
+      "commitsSince": 10,
+      "lastCommitDate": "2026-12-04T16:03:25Z"
     },
     {
       "package": "uSync.Cli",
@@ -58,8 +58,8 @@
       "lastReleaseTag": "v17.3.0",
       "lastReleaseDate": "2026-11-27T13:20:13Z",
       "lastReleaseUrl": "https://github.com/Jumoo/uSync.CommandLine/releases/tag/v17.3.0",
-      "commitsSince": 8,
-      "lastCommitDate": "2026-12-03T14:20:34Z"
+      "commitsSince": 9,
+      "lastCommitDate": "2026-12-04T15:28:01Z"
     },
     {
       "package": "uSync.Migrations",
@@ -70,8 +70,8 @@
       "lastReleaseTag": "v17.0.4",
       "lastReleaseDate": "2026-11-16T10:36:38Z",
       "lastReleaseUrl": "https://github.com/Jumoo/uSyncMigrations/releases/tag/v17.0.4",
-      "commitsSince": 5,
-      "lastCommitDate": "2026-12-02T18:06:00Z"
+      "commitsSince": 6,
+      "lastCommitDate": "2026-12-04T15:28:03Z"
     },
     {
       "package": "uSync.Hangfire",
@@ -82,8 +82,8 @@
       "lastReleaseTag": "v0.17.3",
       "lastReleaseDate": "2026-08-22T08:50:58Z",
       "lastReleaseUrl": "https://github.com/Jumoo/uSync.Hangfire/releases/tag/v0.17.3",
-      "commitsSince": 11,
-      "lastCommitDate": "2026-12-03T14:20:44Z"
+      "commitsSince": 12,
+      "lastCommitDate": "2026-12-04T15:28:05Z"
     },
     {
       "package": "uSync.AI",
@@ -94,8 +94,8 @@
       "lastReleaseTag": "v17.0.1",
       "lastReleaseDate": "2026-10-26T11:35:53Z",
       "lastReleaseUrl": "https://github.com/Jumoo/uSync.AI/releases/tag/v17.0.1",
-      "commitsSince": 22,
-      "lastCommitDate": "2026-12-03T14:01:54Z"
+      "commitsSince": 27,
+      "lastCommitDate": "2026-12-04T16:02:53Z"
     },
     {
       "package": "uSync.Engage",
@@ -106,8 +106,8 @@
       "lastReleaseTag": "v17.1.1",
       "lastReleaseDate": "2026-12-01T09:25:15Z",
       "lastReleaseUrl": "https://github.com/Jumoo/uSync.Engage/releases/tag/v17.1.1",
-      "commitsSince": 8,
-      "lastCommitDate": "2026-12-03T14:02:01Z"
+      "commitsSince": 11,
+      "lastCommitDate": "2026-12-04T16:03:16Z"
     },
     {
       "package": "Jumoo.TranslationManager",
@@ -130,8 +130,8 @@
       "lastReleaseTag": "v17.8.0",
       "lastReleaseDate": "2026-11-11T21:24:19Z",
       "lastReleaseUrl": "https://github.com/Jumoo/Jumoo.TranslationManager.AI/releases/tag/v17.8.0",
-      "commitsSince": 34,
-      "lastCommitDate": "2026-12-03T21:00:57Z"
+      "commitsSince": 38,
+      "lastCommitDate": "2026-12-04T16:04:39Z"
     },
     {
       "package": "Jumoo.TranslationManager.CSV",
@@ -142,8 +142,8 @@
       "lastReleaseTag": "v18.0.3",
       "lastReleaseDate": "2026-12-01T12:05:18Z",
       "lastReleaseUrl": "https://github.com/Jumoo/Jumoo.TranslationManager.CSV/releases/tag/v18.0.3",
-      "commitsSince": 8,
-      "lastCommitDate": "2026-12-03T14:01:26Z"
+      "commitsSince": 18,
+      "lastCommitDate": "2026-12-04T16:31:27Z"
     },
     {
       "package": "Jumoo.TranslationManager.UmbracoAI",
@@ -154,8 +154,8 @@
       "lastReleaseTag": "v17.3.0",
       "lastReleaseDate": "2026-11-11T10:29:47Z",
       "lastReleaseUrl": "https://github.com/Jumoo/Jumoo.TranslationManager.UmbracoAI/releases/tag/v17.3.0",
-      "commitsSince": 14,
-      "lastCommitDate": "2026-12-03T14:01:35Z"
+      "commitsSince": 20,
+      "lastCommitDate": "2026-12-04T16:03:15Z"
     },
     {
       "package": "Jumoo.TranslationManager.SmartCat",
@@ -166,8 +166,8 @@
       "lastReleaseTag": "v17.0.1",
       "lastReleaseDate": "2026-11-09T10:38:54Z",
       "lastReleaseUrl": "https://github.com/Jumoo/Jumoo.TranslationManager.SmartCat/releases/tag/v17.0.1",
-      "commitsSince": 16,
-      "lastCommitDate": "2026-12-03T21:01:36Z"
+      "commitsSince": 26,
+      "lastCommitDate": "2026-12-04T16:03:44Z"
     },
     {
       "package": "Jumoo.TranslationManager.Publicis",
@@ -178,8 +178,8 @@
       "lastReleaseTag": "v17.0.3",
       "lastReleaseDate": "2026-11-09T10:38:24Z",
       "lastReleaseUrl": "https://github.com/Jumoo/TranslatePlus-Connector/releases/tag/v17.0.3",
-      "commitsSince": 16,
-      "lastCommitDate": "2026-12-03T14:01:52Z"
+      "commitsSince": 24,
+      "lastCommitDate": "2026-12-04T16:04:10Z"
     },
     {
       "package": "Jumoo.TranslationManager.DeepL",
@@ -190,8 +190,8 @@
       "lastReleaseTag": "v17.4.2",
       "lastReleaseDate": "2026-11-17T16:58:38Z",
       "lastReleaseUrl": "https://github.com/Jumoo/Jumoo.TranslationManager.Connector.DeepL/releases/tag/v17.4.2",
-      "commitsSince": 13,
-      "lastCommitDate": "2026-12-03T14:01:16Z"
+      "commitsSince": 19,
+      "lastCommitDate": "2026-12-04T16:01:32Z"
     },
     {
       "package": "Jumoo.TranslationManager.Google",
@@ -202,8 +202,8 @@
       "lastReleaseTag": "v17.1.3",
       "lastReleaseDate": "2026-12-03T14:49:23Z",
       "lastReleaseUrl": "https://github.com/Jumoo/Google.Connector/releases/tag/v17.1.3",
-      "commitsSince": 0,
-      "lastCommitDate": "2026-12-03T14:49:23Z"
+      "commitsSince": 6,
+      "lastCommitDate": "2026-12-04T16:01:17Z"
     },
     {
       "package": "Jumoo.TranslationManager.Xliff",
@@ -214,8 +214,8 @@
       "lastReleaseTag": "v17.0.3",
       "lastReleaseDate": "2026-11-03T14:47:29Z",
       "lastReleaseUrl": "https://github.com/Jumoo/Xliff.Connector/releases/tag/v17.0.3",
-      "commitsSince": 16,
-      "lastCommitDate": "2026-12-03T14:02:08Z"
+      "commitsSince": 22,
+      "lastCommitDate": "2026-12-04T16:02:58Z"
     },
     {
       "package": "Jumoo.TranslationManager.Microsoft",
@@ -226,8 +226,8 @@
       "lastReleaseTag": "release/v17.2.1",
       "lastReleaseDate": "2026-09-21T15:17:56Z",
       "lastReleaseUrl": "https://github.com/Jumoo/Microsoft.Connector/releases/tag/release/v17.2.1",
-      "commitsSince": 26,
-      "lastCommitDate": "2026-12-03T14:01:44Z"
+      "commitsSince": 32,
+      "lastCommitDate": "2026-12-04T16:02:25Z"
     },
     {
       "package": "Jumoo.TranslationManager.Passthrough",
@@ -238,8 +238,8 @@
       "lastReleaseTag": "v17.0.1",
       "lastReleaseDate": "2026-09-21T15:23:43Z",
       "lastReleaseUrl": "https://github.com/Jumoo/Passthrough.Connector/releases/tag/v17.0.1",
-      "commitsSince": 22,
-      "lastCommitDate": "2026-12-03T14:01:48Z"
+      "commitsSince": 28,
+      "lastCommitDate": "2026-12-04T16:02:42Z"
     },
     {
       "package": "Jumoo.TranslationManager.CrowdIn",
@@ -250,8 +250,8 @@
       "lastReleaseTag": "v17.2.3",
       "lastReleaseDate": "2026-11-09T15:01:54Z",
       "lastReleaseUrl": "https://github.com/Jumoo/Jumoo.TranslationManager.CrowdIn/releases/tag/v17.2.3",
-      "commitsSince": 14,
-      "lastCommitDate": "2026-12-03T14:01:20Z"
+      "commitsSince": 20,
+      "lastCommitDate": "2026-12-04T16:01:49Z"
     },
     {
       "package": "Jumoo.TranslationManager.LanguageWire",
@@ -262,8 +262,8 @@
       "lastReleaseTag": "v17.1.5",
       "lastReleaseDate": "2026-11-18T13:35:50Z",
       "lastReleaseUrl": "https://github.com/Jumoo/LanguageWire.Connector/releases/tag/v17.1.5",
-      "commitsSince": 18,
-      "lastCommitDate": "2026-12-03T14:01:39Z"
+      "commitsSince": 24,
+      "lastCommitDate": "2026-12-04T16:04:27Z"
     },
     {
       "package": "Jumoo.TranslationManager.GlobalLink",
@@ -274,8 +274,8 @@
       "lastReleaseTag": "v17.1.4",
       "lastReleaseDate": "2026-12-01T12:04:53Z",
       "lastReleaseUrl": "https://github.com/Jumoo/Jumoo.TranslationManager.GlobalLink/releases/tag/v17.1.4",
-      "commitsSince": 10,
-      "lastCommitDate": "2026-12-03T21:02:35Z"
+      "commitsSince": 16,
+      "lastCommitDate": "2026-12-04T16:02:05Z"
     },
     {
       "package": "Umbraco.Community.LinkedPages",
@@ -286,8 +286,8 @@
       "lastReleaseTag": "v17.1.0",
       "lastReleaseDate": "2026-11-02T11:51:39Z",
       "lastReleaseUrl": "https://github.com/Jumoo/Our.Umbraco.LinkedPages/releases/tag/v17.1.0",
-      "commitsSince": 15,
-      "lastCommitDate": "2026-12-03T14:20:15Z"
+      "commitsSince": 20,
+      "lastCommitDate": "2026-12-04T16:31:51Z"
     },
     {
       "package": "Our.Umbraco.MaintenanceMode",
@@ -298,8 +298,8 @@
       "lastReleaseTag": "v17.3.2",
       "lastReleaseDate": "2026-11-23T11:53:40Z",
       "lastReleaseUrl": "https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/releases/tag/v17.3.2",
-      "commitsSince": 13,
-      "lastCommitDate": "2026-12-03T14:24:46Z"
+      "commitsSince": 18,
+      "lastCommitDate": "2026-12-04T16:32:08Z"
     },
     {
       "package": "uSync.Automate",
@@ -310,8 +310,8 @@
       "lastReleaseTag": "v17.0.1",
       "lastReleaseDate": "2026-10-26T11:38:50Z",
       "lastReleaseUrl": "https://github.com/Jumoo/uSync.Automate/releases/tag/v17.0.1",
-      "commitsSince": 23,
-      "lastCommitDate": "2026-12-03T14:20:32Z"
+      "commitsSince": 28,
+      "lastCommitDate": "2026-12-04T16:03:08Z"
     },
     {
       "package": "Jumoo.TranslationManager.Automate",
@@ -322,8 +322,8 @@
       "lastReleaseTag": "v17.0.1",
       "lastReleaseDate": "2026-10-26T11:38:50Z",
       "lastReleaseUrl": "https://github.com/Jumoo/Jumoo.TranslationManager.Automate/releases/tag/v17.0.1",
-      "commitsSince": 15,
-      "lastCommitDate": "2026-12-03T14:20:08Z"
+      "commitsSince": 18,
+      "lastCommitDate": "2026-12-04T16:04:44Z"
     },
     {
       "package": "Umbraco.Community.PowerToys",
@@ -334,8 +334,8 @@
       "lastReleaseTag": "v17.5.0",
       "lastReleaseDate": "2026-11-13T14:32:55Z",
       "lastReleaseUrl": "https://github.com/Jumoo/umbraco.community.powertoys/releases/tag/v17.5.0",
-      "commitsSince": 13,
-      "lastCommitDate": "2026-12-03T14:20:29Z"
+      "commitsSince": 18,
+      "lastCommitDate": "2026-12-04T16:32:14Z"
     },
     {
       "package": "Jumoo.Processing",
@@ -346,8 +346,8 @@
       "lastReleaseTag": "release/v17.6.2",
       "lastReleaseDate": "2026-11-23T12:18:37Z",
       "lastReleaseUrl": "https://github.com/Jumoo/Jumoo.Processing/releases/tag/release/v17.6.2",
-      "commitsSince": 8,
-      "lastCommitDate": "2026-12-03T14:01:06Z"
+      "commitsSince": 24,
+      "lastCommitDate": "2026-12-04T16:06:14Z"
     },
     {
       "package": "Jumoo.Json",
@@ -358,8 +358,8 @@
       "lastReleaseTag": "v17.0.3",
       "lastReleaseDate": "2026-11-22T12:03:12Z",
       "lastReleaseUrl": "https://github.com/Jumoo/Jumoo.Json/releases/tag/v17.0.3",
-      "commitsSince": 7,
-      "lastCommitDate": "2026-12-03T14:20:00Z"
+      "commitsSince": 10,
+      "lastCommitDate": "2026-12-04T16:00:46Z"
     }
   ]
 }
