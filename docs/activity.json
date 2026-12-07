@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T00:35:34.329Z",
+  "generatedAt": "2026-12-07T12:20:10.751Z",
   "packages": [
     {
       "package": "uSync",
@@ -10,8 +10,8 @@
       "lastReleaseTag": "v17.6.4",
       "lastReleaseDate": "2026-11-30T16:38:51Z",
       "lastReleaseUrl": "https://github.com/Jumoo/uSync/releases/tag/v17.6.4",
-      "commitsSince": 21,
-      "lastCommitDate": "2026-12-04T16:14:16Z"
+      "commitsSince": 23,
+      "lastCommitDate": "2026-12-07T11:41:51Z"
     },
     {
       "package": "uSync.Complete",
@@ -70,8 +70,8 @@
       "lastReleaseTag": "v17.0.4",
       "lastReleaseDate": "2026-11-16T10:36:38Z",
       "lastReleaseUrl": "https://github.com/Jumoo/uSyncMigrations/releases/tag/v17.0.4",
-      "commitsSince": 6,
-      "lastCommitDate": "2026-12-04T15:28:03Z"
+      "commitsSince": 8,
+      "lastCommitDate": "2026-12-07T10:08:08Z"
     },
     {
       "package": "uSync.Hangfire",
@@ -130,8 +130,8 @@
       "lastReleaseTag": "v17.8.0",
       "lastReleaseDate": "2026-11-11T21:24:19Z",
       "lastReleaseUrl": "https://github.com/Jumoo/Jumoo.TranslationManager.AI/releases/tag/v17.8.0",
-      "commitsSince": 38,
-      "lastCommitDate": "2026-12-04T16:04:39Z"
+      "commitsSince": 41,
+      "lastCommitDate": "2026-12-07T12:00:46Z"
     },
     {
       "package": "Jumoo.TranslationManager.CSV",
@@ -298,8 +298,8 @@
       "lastReleaseTag": "v17.3.2",
       "lastReleaseDate": "2026-11-23T11:53:40Z",
       "lastReleaseUrl": "https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/releases/tag/v17.3.2",
-      "commitsSince": 18,
-      "lastCommitDate": "2026-12-04T16:32:08Z"
+      "commitsSince": 20,
+      "lastCommitDate": "2026-12-07T10:12:18Z"
     },
     {
       "package": "uSync.Automate",
@@ -358,8 +358,8 @@
       "lastReleaseTag": "v17.0.3",
       "lastReleaseDate": "2026-11-22T12:03:12Z",
       "lastReleaseUrl": "https://github.com/Jumoo/Jumoo.Json/releases/tag/v17.0.3",
-      "commitsSince": 10,
-      "lastCommitDate": "2026-12-04T16:00:46Z"
+      "commitsSince": 12,
+      "lastCommitDate": "2026-12-07T10:12:14Z"
     }
   ]
 }
