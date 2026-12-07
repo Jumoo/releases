@@ -1,5 +1,18 @@
 [
   {
+    "package": "Jumoo.TranslationManager.AI",
+    "title": "AI Connector",
+    "category": "Translation Connectors",
+    "repo": "Jumoo/Jumoo.TranslationManager.AI",
+    "version": "18.5.1",
+    "publishedAt": "2026-12-06T18:34:31Z",
+    "nugetUrl": "https://www.nuget.org/packages/Jumoo.TranslationManager.AI/18.5.1",
+    "githubUrl": "https://github.com/Jumoo/Jumoo.TranslationManager.AI/releases/tag/v18.5.1",
+    "notes": "### Changed\n\n- Allows Translation Manager 19 as well as 18. 18.5.0 required Translation Manager below 19, so installing it with Translation Manager 19.0.0 (which bundles it) gave three NuGet NU1608 warnings, and failed the restore on sites that treat warnings as errors.\n",
+    "prerelease": false,
+    "umbracoMajor": 18
+  },
+  {
     "package": "Jumoo.TranslationManager.Google",
     "title": "Google Connector",
     "category": "Translation Connectors",

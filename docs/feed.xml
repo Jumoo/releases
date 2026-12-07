@@ -5,6 +5,16 @@
     <link>https://releases.jumoo.co.uk/</link>
     <description>Latest NuGet package releases from Jumoo</description>
     <item>
+      <title>AI Connector 18.5.1</title>
+      <link>https://github.com/Jumoo/Jumoo.TranslationManager.AI/releases/tag/v18.5.1</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.AI/releases/tag/v18.5.1</guid>
+      <pubDate>Sun, 06 Dec 2026 18:34:31 GMT</pubDate>
+      <description><![CDATA[### Changed
+
+- Allows Translation Manager 19 as well as 18. 18.5.0 required Translation Manager below 19, so installing it with Translation Manager 19.0.0 (which bundles it) gave three NuGet NU1608 warnings, and failed the restore on sites that treat warnings as errors.
+]]></description>
+    </item>
+    <item>
       <title>Google Connector 17.1.3</title>
       <link>https://github.com/Jumoo/Google.Connector/releases/tag/v17.1.3</link>
       <guid isPermaLink="true">https://github.com/Jumoo/Google.Connector/releases/tag/v17.1.3</guid>
@@ -1083,41 +1093,6 @@ the queue stops with "Pipeline not found", as it did before.
       <guid isPermaLink="true">https://github.com/Jumoo/uSync.Umbraco.Commerce/releases/tag/v18.0.2</guid>
       <pubDate>Thu, 12 Nov 2026 15:49:34 GMT</pubDate>
       <description><![CDATA[
-### Fixed
-
-- Shipping method prices were never synced: the export didn't write them, a price change didn't
-  change the file, and an import created the method with no prices. Prices are now exported and
-  imported, including dynamic and real-time calculation configs. A file exported before this fix
-  leaves the existing prices alone, and a file whose calculation mode differs from the method's is
-  skipped with a warning, because Umbraco Commerce only sets the mode when the method is created.
-  Every shipping method file changes on its first export after upgrading ([#23](https://github.com/Jumoo/uSync.Umbraco.Commerce/issues/23)).
-- Nothing was exported on save when the site called `AddUmbracoCommerce` itself in `Program.cs`
-  (as SQLite needs, for `AddSQLite()`). `AddUmbracoCommerce` only runs its setup callback on the
-  first call, so the package's save and delete handlers were dropped. They are now registered
-  against the existing Commerce builder, whichever order the calls run in ([#25](https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/25)).
-- An item deleted in Umbraco Commerce couldn't be added back by importing its file: the import
-  reported no change and the item stayed hidden. Umbraco Commerce keeps deleted items in the
-  database, and uSync treated them as still there. Deleted items are now ignored, and the import
-  creates the item again. Because the deleted item keeps its key, the new one gets a new key and is
-  matched by alias from then on. A deleted store can't be recreated this way, because other items
-  find their store by key, so its import fails with a message saying why ([#24](https://github.com/Jumoo/uSync.Umbraco.Commerce/issues/24)).
-
-]]></description>
-    </item>
-    <item>
-      <title>uSync Commerce 19.0.0-rc1</title>
-      <link>https://github.com/Jumoo/uSync.Umbraco.Commerce/releases/tag/v19.0.0-rc1</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/uSync.Umbraco.Commerce/releases/tag/v19.0.0-rc1</guid>
-      <pubDate>Thu, 12 Nov 2026 15:42:10 GMT</pubDate>
-      <description><![CDATA[
-Release candidate for Umbraco 19. Includes everything in 18.0.1, and the fixes below that are
-still unreleased on the 18.x line.
-
-### Changed
-
-- Targets Umbraco 19 and .NET 11. Built against Umbraco 19.0.0-rc1, Umbraco Commerce 19.0.0-rc.1
-  and uSync 19.0.0-rc1. No code changes were needed.
-
 ### Fixed
 
 - Shipping method prices were never synced: the export didn't write them, a price change didn't
