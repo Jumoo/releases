@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T12:22:55.829Z",
+  "generatedAt": "2026-12-09T15:44:09.834Z",
   "packages": [
     {
       "package": "uSync",
@@ -360,6 +360,18 @@
       "lastReleaseUrl": "https://github.com/Jumoo/Jumoo.Json/releases/tag/v17.0.3",
       "commitsSince": 12,
       "lastCommitDate": "2026-12-07T10:12:14Z"
+    },
+    {
+      "package": "uSync.Portal",
+      "title": "uSync Portal",
+      "category": "Other",
+      "repo": "Jumoo/uSync.Portal",
+      "ltsBranch": "main",
+      "lastReleaseTag": null,
+      "lastReleaseDate": null,
+      "lastReleaseUrl": null,
+      "commitsSince": null,
+      "lastCommitDate": "2026-12-09T15:38:07Z"
     }
   ]
 }

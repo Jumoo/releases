@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T12:22:16.965Z",
+  "generatedAt": "2026-12-09T15:43:19.627Z",
   "packages": [
     {
       "package": "uSync",
@@ -6829,6 +6829,17 @@
         {
           "version": "19.0.0-rc2",
           "downloads": 354
+        }
+      ]
+    },
+    {
+      "package": "uSync.Portal",
+      "title": "uSync Portal",
+      "totalDownloads": 0,
+      "versions": [
+        {
+          "version": "0.1.0-alpha",
+          "downloads": 0
         }
       ]
     }

@@ -1,5 +1,18 @@
 [
   {
+    "package": "uSync.Portal",
+    "title": "uSync Portal",
+    "category": "Other",
+    "repo": "Jumoo/uSync.Portal",
+    "version": "0.1.0-alpha",
+    "publishedAt": "2026-12-09T15:17:28Z",
+    "nugetUrl": "https://www.nuget.org/packages/uSync.Portal/0.1.0-alpha",
+    "githubUrl": "https://github.com/Jumoo/uSync.Portal/releases/tag/v0.1.0-alpha",
+    "notes": "## What's Changed\n* Add IIS start/stop component, with components shipping their own client files by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/1\n* Move the Publisher view into the Publisher component by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/2\n* Trim the README to an intro and setup steps by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/3\n* Add the uSync logo and an about box to the header by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/4\n* Support any number of sign-in providers, with access rules by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/5\n* Document sign-in providers and access rules in the README by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/6\n* Install the portal from NuGet with a dotnet new template by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/7\n* Add a landing page with a card per site by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/9\n* Start template sites on HTTPS and require HTTPS outside Development by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/8\n* Security review: fixes and findings by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/10\n* Fix stale hashed bundles breaking the Client build by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/12\n* Add a uSync component: report, import and export by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/11\n* Tidy the portal views, add branding and settings schemas by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/13\n* Add site types so the portal can manage sites other than Umbraco by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/14\n* Add site agent packages for Umbraco deployment info by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/15\n* Add prerelease and release workflows by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/16\n* Add standalone docs, community files and a short README by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/17\n* Build the docs as a VitePress site in the Jumoo brand by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/18\n* Make the docs' Experimental notice a full-width banner by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/19\n* License under MPL-2.0 and tidy internal details before going public by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/20\n* Serve the docs from the root of portal.jumoo.co.uk by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/21\n* Run npm ci once per build, not once per front-end project by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/22\n\n## New Contributors\n* @KevinJump made their first contribution in https://github.com/Jumoo/uSync.Portal/pull/1\n\n**Full Changelog**: https://github.com/Jumoo/uSync.Portal/commits/v0.1.0-alpha",
+    "prerelease": true,
+    "umbracoMajor": 0
+  },
+  {
     "package": "Jumoo.TranslationManager.AI",
     "title": "AI Connector",
     "category": "Translation Connectors",

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="586" height="168" viewBox="0 0 586 168" role="img" aria-label="Other: Linked Pages v17.1.0 v18.0.7, 2.3k downloads; Maintenance Mode v17.3.2 v18.2.4 v19.0.0-rc2, 84.8k downloads; PowerToys v17.5.0, 1.2k downloads; Jumoo.Processing v17.6.2 v18.4.2 v19.0.0-rc3, 231k downloads; Jumoo.Json v17.0.3 v18.0.4 v19.0.0-rc2, 259k downloads">
-<title>Other: Linked Pages v17.1.0 v18.0.7, 2.3k downloads; Maintenance Mode v17.3.2 v18.2.4 v19.0.0-rc2, 84.8k downloads; PowerToys v17.5.0, 1.2k downloads; Jumoo.Processing v17.6.2 v18.4.2 v19.0.0-rc3, 231k downloads; Jumoo.Json v17.0.3 v18.0.4 v19.0.0-rc2, 259k downloads</title>
-<rect x="0.5" y="0.5" width="585" height="167" rx="6" fill="#0a0f1e" stroke="#1c2740"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="586" height="200" viewBox="0 0 586 200" role="img" aria-label="Other: Linked Pages v17.1.0 v18.0.7, 2.3k downloads; Maintenance Mode v17.3.2 v18.2.4 v19.0.0-rc2, 84.8k downloads; PowerToys v17.5.0, 1.2k downloads; Jumoo.Processing v17.6.2 v18.4.2 v19.0.0-rc3, 231k downloads; Jumoo.Json v17.0.3 v18.0.4 v19.0.0-rc2, 259k downloads; uSync Portal v0.1.0-alpha, 0 downloads">
+<title>Other: Linked Pages v17.1.0 v18.0.7, 2.3k downloads; Maintenance Mode v17.3.2 v18.2.4 v19.0.0-rc2, 84.8k downloads; PowerToys v17.5.0, 1.2k downloads; Jumoo.Processing v17.6.2 v18.4.2 v19.0.0-rc3, 231k downloads; Jumoo.Json v17.0.3 v18.0.4 v19.0.0-rc2, 259k downloads; uSync Portal v0.1.0-alpha, 0 downloads</title>
+<rect x="0.5" y="0.5" width="585" height="199" rx="6" fill="#0a0f1e" stroke="#1c2740"/>
 <g font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12">
 <text x="10" y="24.2" fill="#c8d3e8" textLength="87" lengthAdjust="spacingAndGlyphs">Linked Pages</text>
 <rect x="142.5" y="10.5" width="64" height="19" rx="4" fill="#101830" stroke="#3ddc97"/>
@@ -58,5 +58,10 @@
 <polyline points="437,148.3 443.5,148.8 450.1,147 456.6,147 463.2,147 469.7,145.7 476.3,142.7 482.8,145.3 489.4,142 495.9,142.5 502.5,140 509,145.3" fill="none" stroke="#3ddc97" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="509" cy="145.3" r="2" fill="#3ddc97"/>
 <text x="518" y="152.2" fill="#7d8eb5" textLength="58" lengthAdjust="spacingAndGlyphs">11.7k/wk</text>
+<rect x="1" y="164" width="584" height="32" fill="#101830"/>
+<text x="10" y="184.2" fill="#c8d3e8" textLength="87" lengthAdjust="spacingAndGlyphs">uSync Portal</text>
+<rect x="142.5" y="170.5" width="100" height="19" rx="4" fill="#101830" stroke="#7d8eb5"/>
+<text x="149" y="184.2" fill="#7d8eb5" font-weight="bold" textLength="87" lengthAdjust="spacingAndGlyphs">v0.1.0-alpha</text>
+<text x="392" y="184.2" fill="#3ddc97" font-weight="bold" textLength="8" lengthAdjust="spacingAndGlyphs">0</text>
 </g>
 </svg>

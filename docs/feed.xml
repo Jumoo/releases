@@ -5,6 +5,40 @@
     <link>https://releases.jumoo.co.uk/</link>
     <description>Latest NuGet package releases from Jumoo</description>
     <item>
+      <title>uSync Portal 0.1.0-alpha</title>
+      <link>https://github.com/Jumoo/uSync.Portal/releases/tag/v0.1.0-alpha</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/uSync.Portal/releases/tag/v0.1.0-alpha</guid>
+      <pubDate>Wed, 09 Dec 2026 15:17:28 GMT</pubDate>
+      <description><![CDATA[## What's Changed
+* Add IIS start/stop component, with components shipping their own client files by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/1
+* Move the Publisher view into the Publisher component by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/2
+* Trim the README to an intro and setup steps by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/3
+* Add the uSync logo and an about box to the header by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/4
+* Support any number of sign-in providers, with access rules by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/5
+* Document sign-in providers and access rules in the README by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/6
+* Install the portal from NuGet with a dotnet new template by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/7
+* Add a landing page with a card per site by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/9
+* Start template sites on HTTPS and require HTTPS outside Development by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/8
+* Security review: fixes and findings by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/10
+* Fix stale hashed bundles breaking the Client build by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/12
+* Add a uSync component: report, import and export by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/11
+* Tidy the portal views, add branding and settings schemas by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/13
+* Add site types so the portal can manage sites other than Umbraco by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/14
+* Add site agent packages for Umbraco deployment info by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/15
+* Add prerelease and release workflows by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/16
+* Add standalone docs, community files and a short README by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/17
+* Build the docs as a VitePress site in the Jumoo brand by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/18
+* Make the docs' Experimental notice a full-width banner by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/19
+* License under MPL-2.0 and tidy internal details before going public by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/20
+* Serve the docs from the root of portal.jumoo.co.uk by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/21
+* Run npm ci once per build, not once per front-end project by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/22
+
+## New Contributors
+* @KevinJump made their first contribution in https://github.com/Jumoo/uSync.Portal/pull/1
+
+**Full Changelog**: https://github.com/Jumoo/uSync.Portal/commits/v0.1.0-alpha]]></description>
+    </item>
+    <item>
       <title>AI Connector 18.5.1</title>
       <link>https://github.com/Jumoo/Jumoo.TranslationManager.AI/releases/tag/v18.5.1</link>
       <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.AI/releases/tag/v18.5.1</guid>
@@ -1086,33 +1120,6 @@ the queue stops with "Pipeline not found", as it did before.
 
 
 **Full Changelog**: https://github.com/Jumoo/uSync.CommandLine/compare/v17.1.0...v17.1.1]]></description>
-    </item>
-    <item>
-      <title>uSync Commerce 18.0.2</title>
-      <link>https://github.com/Jumoo/uSync.Umbraco.Commerce/releases/tag/v18.0.2</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/uSync.Umbraco.Commerce/releases/tag/v18.0.2</guid>
-      <pubDate>Thu, 12 Nov 2026 15:49:34 GMT</pubDate>
-      <description><![CDATA[
-### Fixed
-
-- Shipping method prices were never synced: the export didn't write them, a price change didn't
-  change the file, and an import created the method with no prices. Prices are now exported and
-  imported, including dynamic and real-time calculation configs. A file exported before this fix
-  leaves the existing prices alone, and a file whose calculation mode differs from the method's is
-  skipped with a warning, because Umbraco Commerce only sets the mode when the method is created.
-  Every shipping method file changes on its first export after upgrading ([#23](https://github.com/Jumoo/uSync.Umbraco.Commerce/issues/23)).
-- Nothing was exported on save when the site called `AddUmbracoCommerce` itself in `Program.cs`
-  (as SQLite needs, for `AddSQLite()`). `AddUmbracoCommerce` only runs its setup callback on the
-  first call, so the package's save and delete handlers were dropped. They are now registered
-  against the existing Commerce builder, whichever order the calls run in ([#25](https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/25)).
-- An item deleted in Umbraco Commerce couldn't be added back by importing its file: the import
-  reported no change and the item stayed hidden. Umbraco Commerce keeps deleted items in the
-  database, and uSync treated them as still there. Deleted items are now ignored, and the import
-  creates the item again. Because the deleted item keeps its key, the new one gets a new key and is
-  matched by alias from then on. A deleted store can't be recreated this way, because other items
-  find their store by key, so its import fails with a message saying why ([#24](https://github.com/Jumoo/uSync.Umbraco.Commerce/issues/24)).
-
-]]></description>
     </item>
   </channel>
 </rss>
