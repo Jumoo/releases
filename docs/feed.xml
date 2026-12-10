@@ -5,6 +5,507 @@
     <link>https://releases.jumoo.co.uk/</link>
     <description>Latest NuGet package releases from Jumoo</description>
     <item>
+      <title>Translation Manager 19.0.1</title>
+      <link>https://github.com/Jumoo/Jumoo.TranslationManager.Issues/releases/tag/v19.0.1</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.Issues/releases/tag/v19.0.1</guid>
+      <pubDate>Thu, 10 Dec 2026 10:45:38 GMT</pubDate>
+      <description><![CDATA[Translation Manager 19.0.1 bundles the 19.0.0 releases of the Passthrough, Xliff, Google, Microsoft, DeepL and AI connectors, built for Translation Manager 19. Nothing else changed from [19.0.0](https://github.com/Jumoo/Jumoo.TranslationManager.Issues/releases/tag/v19.0.0), so if you're upgrading from v18, go straight to 19.0.1.
+
+- Update: the bundled connectors move from their 18.x releases to 19.0.0
+]]></description>
+    </item>
+    <item>
+      <title>Translation Manager 19.0.0</title>
+      <link>https://github.com/Jumoo/Jumoo.TranslationManager.Issues/releases/tag/v19.0.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.Issues/releases/tag/v19.0.0</guid>
+      <pubDate>Thu, 10 Dec 2026 10:45:37 GMT</pubDate>
+      <description><![CDATA[Translation Manager for Umbraco 19. It runs on .NET 11, has everything from 18.6.0 (Content Status, per-set auto translate, settings you can edit in the backoffice), and handles the editors Umbraco 19 changes. Your v17 licence works with v19. Umbraco 19 is a short-term support (STS) release, and v17 licences cover every version up to v20. We fix bugs on v19 until Umbraco 20 ships (24 June 2027), and security issues until 10 December 2027. If you'd rather stay on one version for longer, v17 is the LTS release. See [support lifecycles](https://docs.jumoo.co.uk/SupportLifecycles).
+
+- Add: support for Umbraco 19's single URL picker (`Umbraco.UrlPicker.Single`). The Umbraco 19 upgrade moves your existing single link pickers to it, and their link titles and links keep translating
+- Add: the link updater handles multiple document pickers and Single Block properties
+- Fix: a block that pointed at a Library element (in a block list, block grid, single block or rich text) was removed from the target page when a translation was applied. The reference now stays. The element's own content isn't sent with the page, so translate it through a set on the Element Library
+- Fix: values for a named segment inside a block could be sent for translation instead of the default value. Only the default segment is translated now, the same as properties on a page
+- Change: **for connector developers**, the constructors marked obsolete in v18 are gone from `ApplicationStartingNotificationHandler`, `ContentNotificationHandler`, `TranslationJobService`, `AutoApproverNotificationHandler` and `HtmlDocumentMapper`. DI creates all of these, so this only affects code that calls the constructors itself
+- Update: Umbraco 19, Jumoo.Processing 19.0.0 and Jumoo.Json 19.0.0. The bundled connectors (Passthrough, Xliff, Google, Microsoft, DeepL and AI) stay on their 18.x releases, which run on Translation Manager 19. Their 19.0.0 releases come bundled in 19.0.1
+
+To upgrade from v18, change the Umbraco and Translation Manager package versions to 19 together. If you also run uSync.Complete, update it to 19.0.0 at the same time, because both use Jumoo.Processing.
+]]></description>
+    </item>
+    <item>
+      <title>uSync Complete 19.0.0</title>
+      <link>https://github.com/Jumoo/uSync.Complete.Issues/releases/tag/v19.0.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/uSync.Complete.Issues/releases/tag/v19.0.0</guid>
+      <pubDate>Thu, 10 Dec 2026 10:45:35 GMT</pubDate>
+      <description><![CDATA[# v19.0.0
+
+19.0.0 is uSync.Complete for Umbraco 19. It runs on .NET 11, and has
+everything from 18.5.0: trusted servers, the Publisher box on the Info tab,
+Sync Check, and recycle bin deletes.
+
+> [!NOTE]
+> Your v17 licence works with v19. Umbraco 19 is a short-term support (STS)
+> release, and v17 licences cover every version up to v20, so you don't
+> need to buy an upgrade.
+
+Umbraco 19 is an STS release. We fix bugs on v19 until Umbraco 20 ships
+(24 June 2027), and security issues until 10 December 2027. If you want
+to stay on one version for longer, use v17, the LTS release. See
+[support lifecycles](https://docs.jumoo.co.uk/SupportLifecycles).
+
+## Changed
+
+- Runs on Umbraco 19 and .NET 11.
+
+## Updated
+
+- uSync 19.0.0.
+- Jumoo.Processing 19.0.0.
+
+## Upgrading from v18
+
+Update Umbraco, uSync and uSync.Complete to 19 together:
+
+    dotnet add package uSync.Complete --version 19.0.0
+
+As with any major upgrade, we recommend you clear out your uSync folder
+after upgrading and run a fresh export, so the files come from uSync 19.
+]]></description>
+    </item>
+    <item>
+      <title>uSync Commerce 19.0.0</title>
+      <link>https://github.com/Jumoo/uSync.Umbraco.Commerce/releases/tag/v19.0.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/uSync.Umbraco.Commerce/releases/tag/v19.0.0</guid>
+      <pubDate>Thu, 10 Dec 2026 10:24:46 GMT</pubDate>
+      <description><![CDATA[## What's Changed
+* Move to Umbraco 19.0.0-rc1, Commerce 19.0.0-rc.1 and uSync 19.0.0-rc1 by @KevinJump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/30
+* Merge v18/main into v19/main (CI on demand) by @KevinJump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/38
+* Bring v19 up to date: SDK order, net11.0, v19 client by @KevinJump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/40
+* Changelog for 17.2.0 by @KevinJump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/43
+* Merge v17/main into v18/main (2026-12-01) by @KevinJump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/45
+* Merge v18/main into v19/main (2026-12-01) by @KevinJump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/46
+* Bump dompurify and monaco-editor in /src/uSync.Umbraco.Commerce.Complete/Client by @dependabot[bot] in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/47
+* Use forward slashes in Commerce handler folders by @KevinJump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/50
+* Merge v17/main into v18/main (2026-12-10) by @KevinJump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/51
+* Merge v18/main into v19/main (2026-12-10) by @KevinJump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/52
+* Release 19.0.0 by @KevinJump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/48
+
+## New Contributors
+* @dependabot[bot] made their first contribution in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/47
+
+**Full Changelog**: https://github.com/Jumoo/uSync.Umbraco.Commerce/compare/v18.1.0...v19.0.0]]></description>
+    </item>
+    <item>
+      <title>uSync Forms 19.0.0</title>
+      <link>https://github.com/Jumoo/uSync.Forms/releases/tag/v19.0.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/uSync.Forms/releases/tag/v19.0.0</guid>
+      <pubDate>Thu, 10 Dec 2026 10:11:43 GMT</pubDate>
+      <description><![CDATA[## What's Changed
+* Correct the nightly feed checkout comment by @KevinJump in https://github.com/Jumoo/uSync.Forms/pull/76
+* Correct the nightly feed checkout comment by @KevinJump in https://github.com/Jumoo/uSync.Forms/pull/77
+* Bump vite from 8.3.3 to 8.3.4 in /uSync.Forms/forms-client in the npm-dependencies group by @dependabot[bot] in https://github.com/Jumoo/uSync.Forms/pull/79
+* Bump vite from 8.3.3 to 8.3.4 in /uSync.Forms.Complete/Client in the npm-dependencies group by @dependabot[bot] in https://github.com/Jumoo/uSync.Forms/pull/78
+* Merge v17/main into v18/main (2026-10-26) by @henryjump in https://github.com/Jumoo/uSync.Forms/pull/80
+* Bump vite from 8.3.4 to 8.3.5 in /uSync.Forms.Complete/Client in the npm-dependencies group by @dependabot[bot] in https://github.com/Jumoo/uSync.Forms/pull/82
+* Bump vite from 8.3.4 to 8.3.5 in /uSync.Forms/forms-client in the npm-dependencies group by @dependabot[bot] in https://github.com/Jumoo/uSync.Forms/pull/81
+* Merge v17/main into v18/main (2026-11-06) by @KevinJump in https://github.com/Jumoo/uSync.Forms/pull/83
+* Move to Umbraco 19.0.0-rc1 (net11, Forms 19, uSync 19) by @KevinJump in https://github.com/Jumoo/uSync.Forms/pull/86
+* Bump vite from 8.3.5 to 8.3.6 in /uSync.Forms.Complete/Client in the npm-dependencies group by @dependabot[bot] in https://github.com/Jumoo/uSync.Forms/pull/84
+* Bump vite from 8.3.5 to 8.3.6 in /uSync.Forms/forms-client in the npm-dependencies group by @dependabot[bot] in https://github.com/Jumoo/uSync.Forms/pull/85
+* Build on demand, scan CodeQL weekly, update Dependabot monthly by @KevinJump in https://github.com/Jumoo/uSync.Forms/pull/89
+* Merge v17/main into v18/main (CI on demand) by @KevinJump in https://github.com/Jumoo/uSync.Forms/pull/90
+* Merge v18/main into v19/main (CI on demand) by @KevinJump in https://github.com/Jumoo/uSync.Forms/pull/91
+* Bump vite from 8.3.6 to 8.3.8 in /uSync.Forms.Complete/Client in the npm-dependencies group across 1 directory by @dependabot[bot] in https://github.com/Jumoo/uSync.Forms/pull/87
+* Bump vite from 8.3.6 to 8.3.8 in /uSync.Forms/forms-client in the npm-dependencies group across 1 directory by @dependabot[bot] in https://github.com/Jumoo/uSync.Forms/pull/88
+* Merge v17/main into v18/main (2026-11-18) by @KevinJump in https://github.com/Jumoo/uSync.Forms/pull/92
+* Merge v18/main into v19/main (2026-11-18) by @KevinJump in https://github.com/Jumoo/uSync.Forms/pull/93
+* Merge v17/main into v18/main (2026-12-01) by @KevinJump in https://github.com/Jumoo/uSync.Forms/pull/96
+* Merge v18/main into v19/main (2026-12-01) by @KevinJump in https://github.com/Jumoo/uSync.Forms/pull/97
+* Release 19.0.0 by @KevinJump in https://github.com/Jumoo/uSync.Forms/pull/100
+
+## New Contributors
+* @henryjump made their first contribution in https://github.com/Jumoo/uSync.Forms/pull/80
+
+**Full Changelog**: https://github.com/Jumoo/uSync.Forms/compare/v18.1.0...v19.0.0]]></description>
+    </item>
+    <item>
+      <title>uSync Commerce 18.1.1</title>
+      <link>https://github.com/Jumoo/uSync.Umbraco.Commerce/releases/tag/v18.1.1</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/uSync.Umbraco.Commerce/releases/tag/v18.1.1</guid>
+      <pubDate>Thu, 10 Dec 2026 09:56:47 GMT</pubDate>
+      <description><![CDATA[## What's Changed
+* Changelog for 17.2.0 by @KevinJump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/43
+* Merge v17/main into v18/main (2026-12-01) by @KevinJump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/45
+* Bump dompurify and monaco-editor in /src/uSync.Umbraco.Commerce.Complete/Client by @dependabot[bot] in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/47
+* Use forward slashes in Commerce handler folders by @KevinJump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/50
+* Merge v17/main into v18/main (2026-12-10) by @KevinJump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/51
+* Changelog for 18.1.1 by @KevinJump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/54
+
+## New Contributors
+* @dependabot[bot] made their first contribution in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/47
+
+**Full Changelog**: https://github.com/Jumoo/uSync.Umbraco.Commerce/compare/v18.1.0...v18.1.1]]></description>
+    </item>
+    <item>
+      <title>uSync Commerce 17.2.1</title>
+      <link>https://github.com/Jumoo/uSync.Umbraco.Commerce/releases/tag/v17.2.1</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/uSync.Umbraco.Commerce/releases/tag/v17.2.1</guid>
+      <pubDate>Thu, 10 Dec 2026 09:56:21 GMT</pubDate>
+      <description><![CDATA[## What's Changed
+* Bump dompurify and monaco-editor in /src/uSync.Umbraco.Commerce.Complete/Client by @dependabot[bot] in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/47
+* Use forward slashes in Commerce handler folders by @KevinJump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/50
+* Changelog for 17.2.1 by @KevinJump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/53
+
+## New Contributors
+* @dependabot[bot] made their first contribution in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/47
+
+**Full Changelog**: https://github.com/Jumoo/uSync.Umbraco.Commerce/compare/v17.2.0...v17.2.1]]></description>
+    </item>
+    <item>
+      <title>GlobalLink Connector 19.0.0</title>
+      <link>https://github.com/Jumoo/Jumoo.TranslationManager.GlobalLink/releases/tag/v19.0.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.GlobalLink/releases/tag/v19.0.0</guid>
+      <pubDate>Thu, 10 Dec 2026 09:51:07 GMT</pubDate>
+      <description><![CDATA[First stable release for Umbraco 19. Includes everything in 18.0.3.
+
+### Changed
+
+- Targets `net11.0` (.NET 11) and Umbraco 19.
+- Depends on `Jumoo.TranslationManager.Core` and `Jumoo.TranslationManager.Serializers`
+  19.0.0, and `Umbraco.Cms.Web.Website` and `Umbraco.Cms.Api.Management` 19.0.0.
+- Backoffice client built against `@umbraco-cms/backoffice` 19.0.0 and `@jumoo/translate`
+  19.0.0.
+- The client resolves `@umbraco-cms` packages from npmjs instead of the Umbraco MyGet
+  prerelease feed.
+- Release and build workflows now call the shared Jumoo workflows, and the release generates
+  SBOMs.
+
+### Security
+
+- Reading or changing the GlobalLink credentials and service URL now needs access to the
+  Settings section. Before, any backoffice user could change them or point the connector at
+  another URL. `saveOutgoingFiles` now defaults to off, and files the connector saves under
+  `LocalTempPath/GlobalLink` are deleted once they are seven days old (Jumoo/jumoo-context#223).
+
+]]></description>
+    </item>
+    <item>
+      <title>LanguageWire Connector 19.0.0</title>
+      <link>https://github.com/Jumoo/LanguageWire.Connector/releases/tag/v19.0.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/LanguageWire.Connector/releases/tag/v19.0.0</guid>
+      <pubDate>Thu, 10 Dec 2026 09:51:00 GMT</pubDate>
+      <description><![CDATA[First stable release for Umbraco 19. Includes everything in 18.0.4.
+
+### Changed
+
+- Targets `net11.0` (.NET 11) and Umbraco 19.
+- Depends on `Jumoo.TranslationManager.Connectors` and `.Serializers` 19.0.0, Umbraco 19.0.0
+  and `Jumoo.Json` 19.0.0 (previously a floating `18.*` reference).
+- The background sync service uses Umbraco 19's `RecurringHostedServiceBase`, which takes a
+  `TimeProvider`.
+- Backoffice client built against `@umbraco-cms/backoffice` 19.0.0 and `@jumoo/translate`
+  19.0.0. The lockable option element uses `UUISelectOption`, as Umbraco 19 drops the global
+  `Option` type.
+- The client resolves `@umbraco-cms` packages from npmjs instead of the Umbraco MyGet
+  prerelease feed.
+- Release and build workflows now call the shared Jumoo workflows, and the release generates
+  SBOMs.
+
+]]></description>
+    </item>
+    <item>
+      <title>CrowdIn Connector 19.0.0</title>
+      <link>https://github.com/Jumoo/Jumoo.TranslationManager.CrowdIn/releases/tag/v19.0.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.CrowdIn/releases/tag/v19.0.0</guid>
+      <pubDate>Thu, 10 Dec 2026 09:50:54 GMT</pubDate>
+      <description><![CDATA[First stable release for Umbraco 19. Includes everything in 18.1.2.
+
+### Changed
+
+- Targets `net11.0` (.NET 11) and Umbraco 19 (`Umbraco.Cms.Api.Management` 19.0.0).
+- Depends on `Jumoo.TranslationManager.Core` and `Jumoo.TranslationManager.Serializers`
+  19.0.0.
+- Backoffice client built against `@umbraco-cms/backoffice` 19.0.0 and `@jumoo/translate`
+  19.0.0.
+- Release and build workflows now call the shared Jumoo workflows, and the release generates
+  SBOMs.
+
+]]></description>
+    </item>
+    <item>
+      <title>CSV Connector 19.0.0</title>
+      <link>https://github.com/Jumoo/Jumoo.TranslationManager.CSV/releases/tag/v19.0.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.CSV/releases/tag/v19.0.0</guid>
+      <pubDate>Thu, 10 Dec 2026 09:50:51 GMT</pubDate>
+      <description><![CDATA[First stable release for Umbraco 19. Includes everything in 18.0.3.
+
+### Changed
+
+- Targets `net11.0` (.NET 11) and Umbraco 19.
+- Depends on `Jumoo.TranslationManager.Core` and `.Serializers` 19.0.0, and
+  `Umbraco.Cms.Api.Management` 19.0.0.
+- Backoffice client built against `@umbraco-cms/backoffice` 19.0.0 and `@jumoo/translate`
+  19.0.0.
+- Release and build workflows now call the shared Jumoo workflows, and the release generates
+  SBOMs.
+
+### Fixed
+
+- Removing a job deletes its generated and uploaded CSV files. Before, `Remove()` threw
+  `NotImplementedException` and the files stayed in the translations folder
+  (Jumoo/jumoo-context#224).
+
+]]></description>
+    </item>
+    <item>
+      <title>AI Connector 19.0.0</title>
+      <link>https://github.com/Jumoo/Jumoo.TranslationManager.AI/releases/tag/v19.0.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.AI/releases/tag/v19.0.0</guid>
+      <pubDate>Thu, 10 Dec 2026 09:50:49 GMT</pubDate>
+      <description><![CDATA[First stable release for Umbraco 19 and Translation Manager 19. No code changes since
+18.5.0; this release moves the connector to the 19 line.
+
+### Changed
+
+- Targets `net11.0` (.NET 11 SDK) and Umbraco 19.
+- Depends on `Jumoo.TranslationManager.Core`, `.Serializers` and `.Connectors` 19.0.0
+  (range `[19.0.0,20.0.0)`) and `Umbraco.Cms.Api.Management` 19.0.0.
+- Backoffice client built against `@umbraco-cms/backoffice` 19 and `@jumoo/translate` 19,
+  resolved from npmjs. The `@jumoo/translate-ai` npm package is published as 19.0.0.
+
+]]></description>
+    </item>
+    <item>
+      <title>DeepL Connector 19.0.0</title>
+      <link>https://github.com/Jumoo/Jumoo.TranslationManager.Connector.DeepL/releases/tag/v19.0.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.Connector.DeepL/releases/tag/v19.0.0</guid>
+      <pubDate>Thu, 10 Dec 2026 09:50:44 GMT</pubDate>
+      <description><![CDATA[First stable release for Umbraco 19 and Translation Manager 19. No code changes since
+18.2.2; this release moves the connector to the 19 line.
+
+### Changed
+
+- Targets `net11.0` (.NET 11 SDK) and Umbraco 19.
+- Depends on `Jumoo.TranslationManager.Core`, `.Connectors` and `.Serializers` 19.0.0.
+- Backoffice client built against `@umbraco-cms/backoffice` 19 and `@jumoo/translate` 19,
+  resolved from npmjs.
+
+]]></description>
+    </item>
+    <item>
+      <title>Xliff Connector 19.0.0</title>
+      <link>https://github.com/Jumoo/Xliff.Connector/releases/tag/v19.0.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Xliff.Connector/releases/tag/v19.0.0</guid>
+      <pubDate>Thu, 10 Dec 2026 09:50:32 GMT</pubDate>
+      <description><![CDATA[First stable release for Umbraco 19 and Translation Manager 19. No code changes since
+18.0.3; this release moves the connector to the 19 line.
+
+### Changed
+
+- Targets `net11.0` (.NET 11 SDK) and Umbraco 19.
+- Depends on `Jumoo.TranslationManager.Connectors`, `Jumoo.TranslationManager.Serializers` and
+  `Jumoo.XliffLib` 19.0.0.
+- Backoffice client built against `@umbraco-cms/backoffice` 19 and `@jumoo/translate` 19,
+  resolved from npmjs.
+
+]]></description>
+    </item>
+    <item>
+      <title>Google Connector 19.0.0</title>
+      <link>https://github.com/Jumoo/Google.Connector/releases/tag/v19.0.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Google.Connector/releases/tag/v19.0.0</guid>
+      <pubDate>Thu, 10 Dec 2026 09:50:31 GMT</pubDate>
+      <description><![CDATA[First stable release for Umbraco 19 and Translation Manager 19. No code changes since
+18.0.2; this release moves the connector to the 19 line.
+
+### Changed
+
+- Targets `net11.0` (.NET 11 SDK) and Umbraco 19.
+- Depends on `Jumoo.TranslationManager.Connectors` 19.0.0 and `Umbraco.Cms.Api.Management`
+  19.0.0.
+- Backoffice client built against `@umbraco-cms/backoffice` 19 and `@jumoo/translate` 19,
+  resolved from npmjs.
+
+]]></description>
+    </item>
+    <item>
+      <title>Microsoft Connector 19.0.0</title>
+      <link>https://github.com/Jumoo/Microsoft.Connector/releases/tag/v19.0.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Microsoft.Connector/releases/tag/v19.0.0</guid>
+      <pubDate>Thu, 10 Dec 2026 09:50:28 GMT</pubDate>
+      <description><![CDATA[First stable release for Umbraco 19 and Translation Manager 19. No code changes since
+18.2.1; this release moves the connector to the 19 line.
+
+### Changed
+
+- Targets `net11.0` (.NET 11 SDK) and Umbraco 19.
+- Depends on `Jumoo.TranslationManager.Core`, `.Connectors` and `.Serializers` 19.0.0.
+- Backoffice client built against `@umbraco-cms/backoffice` 19 and `@jumoo/translate` 19,
+  resolved from npmjs.
+
+]]></description>
+    </item>
+    <item>
+      <title>Passthrough Connector 19.0.0</title>
+      <link>https://github.com/Jumoo/Passthrough.Connector/releases/tag/v19.0.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Passthrough.Connector/releases/tag/v19.0.0</guid>
+      <pubDate>Thu, 10 Dec 2026 09:50:17 GMT</pubDate>
+      <description><![CDATA[First stable release for Umbraco 19 and Translation Manager 19. No code changes since
+18.0.1; this release moves the connector to the 19 line.
+
+### Changed
+
+- Targets `net11.0` (.NET 11 SDK) and Umbraco 19.
+- Depends on `Jumoo.TranslationManager.Connectors` 19.0.0.
+- Backoffice client built against `@umbraco-cms/backoffice` 19 and `@jumoo/translate` 19,
+  resolved from npmjs.
+
+]]></description>
+    </item>
+    <item>
+      <title>uSync 19.0.0</title>
+      <link>https://github.com/Jumoo/uSync/releases/tag/v19.0.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/uSync/releases/tag/v19.0.0</guid>
+      <pubDate>Thu, 10 Dec 2026 09:32:04 GMT</pubDate>
+      <description><![CDATA[## What's Changed
+* Migrate deprecated editors in the legacy flow by @KevinJump in https://github.com/Jumoo/uSync/pull/1155
+* Show uSync in its own section by default by @KevinJump in https://github.com/Jumoo/uSync/pull/1156
+* Label PRs with their expected release by @KevinJump in https://github.com/Jumoo/uSync/pull/1158
+* Remove members marked obsolete for v18 and v19 by @KevinJump in https://github.com/Jumoo/uSync/pull/1161
+* Show uSync/v19 as the latest folder on the Migrate tab by @KevinJump in https://github.com/Jumoo/uSync/pull/1164
+* Stop using obsolete Constants.Security.SuperUserId by @KevinJump in https://github.com/Jumoo/uSync/pull/1165
+* Merge v18/main into v19/main (2026-10-29) by @KevinJump in https://github.com/Jumoo/uSync/pull/1172
+* Merge v18/main into v19/main (2026-10-30) by @KevinJump in https://github.com/Jumoo/uSync/pull/1174
+* Merge v18/main into v19/main (2026-10-30) by @KevinJump in https://github.com/Jumoo/uSync/pull/1178
+* Bump Jumoo.Json to 19.0.0-beta1 by @KevinJump in https://github.com/Jumoo/uSync/pull/1188
+* Merge v18/main into v19/main (2026-11-07) by @KevinJump in https://github.com/Jumoo/uSync/pull/1207
+* Merge v18/main into v19/main (2026-11-07) by @KevinJump in https://github.com/Jumoo/uSync/pull/1209
+* Merge v18/main into v19/main (2026-11-09) by @KevinJump in https://github.com/Jumoo/uSync/pull/1212
+* Base v19 nightly versions on the branch's own major by @KevinJump in https://github.com/Jumoo/uSync/pull/1213
+* Move to Umbraco 19.0.0-rc1 by @KevinJump in https://github.com/Jumoo/uSync/pull/1220
+* Merge v18/main into v19/main (CI on demand) by @KevinJump in https://github.com/Jumoo/uSync/pull/1231
+* Merge v18/main into v19/main (2026-11-18) by @KevinJump in https://github.com/Jumoo/uSync/pull/1234
+* Merge v18/main into v19/main (2026-11-19) by @KevinJump in https://github.com/Jumoo/uSync/pull/1258
+* Merge v18/main into v19/main (2026-11-19) by @KevinJump in https://github.com/Jumoo/uSync/pull/1261
+* Merge v18/main into v19/main (2026-11-20) by @KevinJump in https://github.com/Jumoo/uSync/pull/1268
+* Merge v18/main into v19/main (2026-11-21) by @KevinJump in https://github.com/Jumoo/uSync/pull/1275
+* Merge v18/main into v19/main (2026-11-21) by @KevinJump in https://github.com/Jumoo/uSync/pull/1279
+* Merge v18/main into v19/main (2026-11-21) by @KevinJump in https://github.com/Jumoo/uSync/pull/1282
+* Merge v18/main into v19/main (2026-11-21) by @KevinJump in https://github.com/Jumoo/uSync/pull/1286
+* Update Jumoo.Json to 19.0.0-rc2 by @KevinJump in https://github.com/Jumoo/uSync/pull/1288
+* Merge v18/main into v19/main (2026-11-23) by @KevinJump in https://github.com/Jumoo/uSync/pull/1291
+* Update uSync.Extend lock file for the Jumoo.Json bump (v19) by @KevinJump in https://github.com/Jumoo/uSync/pull/1293
+* Merge v18/main into v19/main (2026-11-24) by @KevinJump in https://github.com/Jumoo/uSync/pull/1297
+* Merge v18/main into v19/main (2026-11-26) by @KevinJump in https://github.com/Jumoo/uSync/pull/1303
+* Merge v18/main into v19/main (2026-11-27) by @KevinJump in https://github.com/Jumoo/uSync/pull/1308
+* Merge v18/main into v19/main (2026-11-27) by @KevinJump in https://github.com/Jumoo/uSync/pull/1311
+* Merge v18/main into v19/main (2026-11-30) by @KevinJump in https://github.com/Jumoo/uSync/pull/1317
+* Merge v18/main into v19/main (2026-12-01) by @KevinJump in https://github.com/Jumoo/uSync/pull/1319
+* Update changelog for v19.0.0-rc3 release by @KevinJump in https://github.com/Jumoo/uSync/pull/1320
+* Bump Umbraco to 19.0.0-rc3 by @KevinJump in https://github.com/Jumoo/uSync/pull/1327
+* Release 19.0.0 by @KevinJump in https://github.com/Jumoo/uSync/pull/1328
+* Point repository URLs at Jumoo/uSync by @KevinJump in https://github.com/Jumoo/uSync/pull/1331
+
+
+**Full Changelog**: https://github.com/Jumoo/uSync/compare/v18.3.4...v19.0.0]]></description>
+    </item>
+    <item>
+      <title>Jumoo.Processing 19.0.0</title>
+      <link>https://github.com/Jumoo/Jumoo.Processing/releases/tag/release/v19.0.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.Processing/releases/tag/release/v19.0.0</guid>
+      <pubDate>Thu, 10 Dec 2026 09:04:48 GMT</pubDate>
+      <description><![CDATA[First stable release for Umbraco 19. Includes everything in 18.4.2.
+
+### Changed
+
+- Targets `net11.0` and Umbraco 19.0.0, and depends on `Jumoo.Json` 19.0.0.
+- The `@jumoo/processing` npm package is built against `@umbraco-cms/backoffice` 19.0.0 and
+  `@microsoft/signalr` 11.
+- The breaking changes, deprecations and fixes from the 19.0.0 betas and rcs all apply:
+  `IPipelineProcessor.Create(string)` removed, `startHub(methods)` replacing
+  `startHub(token, methods)`, the hub signing in with the backoffice cookie, and pipelines that
+  carry on after a session timeout.
+
+]]></description>
+    </item>
+    <item>
+      <title>Maintenance Mode 19.0.0</title>
+      <link>https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/releases/tag/v19.0.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/releases/tag/v19.0.0</guid>
+      <pubDate>Thu, 10 Dec 2026 08:29:33 GMT</pubDate>
+      <description><![CDATA[## What's Changed
+* Bump the entry point cache-buster for Umbraco 19 by @henryjump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/137
+* Block Library Elements while content is frozen or the site is locked by @henryjump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/138
+* Merge v18/main into v19/main (2026-11-10) by @henryjump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/139
+* Release 19.0.0-beta01 by @henryjump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/140
+* Move to Umbraco 19.0.0-rc1 by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/141
+* Bump the npm-dependencies group in /Our.Umbraco.MaintenanceMode.Client/maintenance-client with 2 updates by @dependabot[bot] in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/142
+* Build on demand and monthly Dependabot (#159) by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/143
+* Merge v17 into v18: build on demand, monthly Dependabot (#159) by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/145
+* Add the #159 build changes to dotnet-build.yml on v18 by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/147
+* Merge v18 into v19: build on demand, monthly Dependabot (#159) by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/146
+* Bump prettier from 3.10.0 to 3.10.1 in /Our.Umbraco.MaintenanceMode.Client/maintenance-client in the npm-dependencies group by @dependabot[bot] in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/144
+* Merge v17/main into v18/main (2026-11-18) by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/148
+* Merge v18/main into v19/main (2026-11-18) by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/149
+* Fix maintenance mode saves on database mode by @josephheqj in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/151
+* Merge v17/main into v18/main (2026-11-23) by @henryjump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/152
+* Merge v18/main into v19/main (2026-11-23) by @henryjump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/153
+* Add 17.3.2 changelog entry by @henryjump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/154
+* Merge v17/main into v18/main (2026-12-01) by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/155
+* Merge v18/main into v19/main (2026-12-01) by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/156
+* Update security policy by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/158
+* Generate SBOMs in the release workflow by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/159
+* Ignore .NET major bumps in dependabot by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/161
+* Call the shared build workflow from Jumoo/workflows by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/162
+* Call the shared release workflow by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/163
+* Bump vite from 8.3.8 to 8.4.0 in /Our.Umbraco.MaintenanceMode.Client/maintenance-client in the npm-dependencies group across 1 directory by @dependabot[bot] in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/157
+* Bump dompurify and monaco-editor in /Our.Umbraco.MaintenanceMode.Client/maintenance-client by @dependabot[bot] in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/160
+* Add a prerelease workflow for the nightly feed by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/165
+* Merge v17 into v18 (2026-12-07) by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/166
+* Merge v18 into v19 (2026-12-07) by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/167
+* Release 19.0.0 by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/164
+
+## New Contributors
+* @josephheqj made their first contribution in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/151
+
+**Full Changelog**: https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/compare/v18.2.2...v19.0.0]]></description>
+    </item>
+    <item>
+      <title>Jumoo.Json 19.0.0</title>
+      <link>https://github.com/Jumoo/Jumoo.Json/releases/tag/v19.0.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.Json/releases/tag/v19.0.0</guid>
+      <pubDate>Thu, 10 Dec 2026 08:29:27 GMT</pubDate>
+      <description><![CDATA[## What's Changed
+* Changelog for 18.0.4 by @KevinJump in https://github.com/Jumoo/Jumoo.Json/pull/48
+* Merge v18/main into v19/main (2026-11-29) by @KevinJump in https://github.com/Jumoo/Jumoo.Json/pull/50
+* Bump github/codeql-action from 4.39.3 to 4.39.5 in the github-actions group across 1 directory by @dependabot[bot] in https://github.com/Jumoo/Jumoo.Json/pull/51
+* Add a prerelease workflow for the nightly feed by @KevinJump in https://github.com/Jumoo/Jumoo.Json/pull/53
+* Merge v17 into v18 (2026-12-07) by @KevinJump in https://github.com/Jumoo/Jumoo.Json/pull/54
+* Merge v18 into v19 (2026-12-07) by @KevinJump in https://github.com/Jumoo/Jumoo.Json/pull/55
+* Release 19.0.0 by @KevinJump in https://github.com/Jumoo/Jumoo.Json/pull/52
+
+
+**Full Changelog**: https://github.com/Jumoo/Jumoo.Json/compare/v19.0.0-rc2...v19.0.0]]></description>
+    </item>
+    <item>
+      <title>Linked Pages 19.0.0</title>
+      <link>https://github.com/Jumoo/Our.Umbraco.LinkedPages/releases/tag/v19.0.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Our.Umbraco.LinkedPages/releases/tag/v19.0.0</guid>
+      <pubDate>Thu, 10 Dec 2026 08:29:22 GMT</pubDate>
+      <description><![CDATA[## What's Changed
+* Authenticate the client with configureClient (v17) by @henryjump in https://github.com/Jumoo/Our.Umbraco.LinkedPages/pull/55
+* Bump vite from 8.3.5 to 8.3.8 in /src/Umbraco.Community.LinkedPages/Client in the npm-dependencies group by @dependabot[bot] in https://github.com/Jumoo/Our.Umbraco.LinkedPages/pull/57
+* Build on demand, nightly and for Dependabot only by @KevinJump in https://github.com/Jumoo/Our.Umbraco.LinkedPages/pull/58
+* Merge v17/main into v18/main: build on demand by @KevinJump in https://github.com/Jumoo/Our.Umbraco.LinkedPages/pull/60
+* Sync the client lock file with package.json by @KevinJump in https://github.com/Jumoo/Our.Umbraco.LinkedPages/pull/61
+* Bump prettier from 3.9.10 to 3.10.1 in /src/Umbraco.Community.LinkedPages/Client in the npm-dependencies group by @dependabot[bot] in https://github.com/Jumoo/Our.Umbraco.LinkedPages/pull/59
+* Merge v17/main into v18/main (2026-11-18) by @KevinJump in https://github.com/Jumoo/Our.Umbraco.LinkedPages/pull/62
+* Move to Umbraco 19.0.0-rc2 and .NET 11 by @KevinJump in https://github.com/Jumoo/Our.Umbraco.LinkedPages/pull/64
+* Release 19.0.0 by @KevinJump in https://github.com/Jumoo/Our.Umbraco.LinkedPages/pull/67
+
+
+**Full Changelog**: https://github.com/Jumoo/Our.Umbraco.LinkedPages/compare/v18.0.7...v19.0.0]]></description>
+    </item>
+    <item>
       <title>uSync Portal 0.1.0-alpha</title>
       <link>https://github.com/Jumoo/uSync.Portal/releases/tag/v0.1.0-alpha</link>
       <guid isPermaLink="true">https://github.com/Jumoo/uSync.Portal/releases/tag/v0.1.0-alpha</guid>
@@ -645,481 +1146,6 @@ The workflows that use it are in [usync-actions: docs/getting-started-deploy-cal
 * @josephheqj made their first contribution in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/151
 
 **Full Changelog**: https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/compare/v18.2.3...v18.2.4]]></description>
-    </item>
-    <item>
-      <title>Maintenance Mode 19.0.0-rc2</title>
-      <link>https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/releases/tag/v19.0.0-rc2</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/releases/tag/v19.0.0-rc2</guid>
-      <pubDate>Mon, 23 Nov 2026 11:53:41 GMT</pubDate>
-      <description><![CDATA[Release candidate for Umbraco 19, still built against Umbraco 19.0.0-rc1 on .NET 11. Use the 18.x releases on Umbraco 18.
-## What's Changed
-* Bump the npm-dependencies group in /Our.Umbraco.MaintenanceMode.Client/maintenance-client with 2 updates by @dependabot[bot] in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/142
-* Build on demand and monthly Dependabot (#159) by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/143
-* Merge v17 into v18: build on demand, monthly Dependabot (#159) by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/145
-* Add the #159 build changes to dotnet-build.yml on v18 by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/147
-* Merge v18 into v19: build on demand, monthly Dependabot (#159) by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/146
-* Bump prettier from 3.10.0 to 3.10.1 in /Our.Umbraco.MaintenanceMode.Client/maintenance-client in the npm-dependencies group by @dependabot[bot] in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/144
-* Merge v17/main into v18/main (2026-11-18) by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/148
-* Merge v18/main into v19/main (2026-11-18) by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/149
-* Fix maintenance mode saves on database mode by @josephheqj in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/151
-* Merge v17/main into v18/main (2026-11-23) by @henryjump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/152
-* Merge v18/main into v19/main (2026-11-23) by @henryjump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/153
-
-## New Contributors
-* @josephheqj made their first contribution in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/151
-
-**Full Changelog**: https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/compare/v19.0.0-rc1...v19.0.0-rc2]]></description>
-    </item>
-    <item>
-      <title>Maintenance Mode 17.3.2</title>
-      <link>https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/releases/tag/v17.3.2</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/releases/tag/v17.3.2</guid>
-      <pubDate>Mon, 23 Nov 2026 11:53:40 GMT</pubDate>
-      <description><![CDATA[## What's Changed
-* Bump ws from 7.5.10 to 7.5.13 in /Our.Umbraco.MaintenanceMode.Client/maintenance-client by @dependabot[bot] in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/128
-* Override js-yaml to 4.3.2 (Dependabot alert 233) by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/133
-* Bump the npm-dependencies group in /Our.Umbraco.MaintenanceMode.Client/maintenance-client with 2 updates by @dependabot[bot] in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/142
-* Build on demand and monthly Dependabot (#159) by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/143
-* Bump prettier from 3.10.0 to 3.10.1 in /Our.Umbraco.MaintenanceMode.Client/maintenance-client in the npm-dependencies group by @dependabot[bot] in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/144
-* Fix maintenance mode saves on database mode by @josephheqj in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/151
-
-## New Contributors
-* @josephheqj made their first contribution in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/151
-
-**Full Changelog**: https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/compare/v17.3.1...v17.3.2]]></description>
-    </item>
-    <item>
-      <title>uSync 19.0.0-rc2</title>
-      <link>https://github.com/Jumoo/uSync/releases/tag/v19.0.0-rc2</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/uSync/releases/tag/v19.0.0-rc2</guid>
-      <pubDate>Mon, 23 Nov 2026 11:37:34 GMT</pubDate>
-      <description><![CDATA[## What's Changed
-* Refresh the README with new screenshots and setup notes by @KevinJump in https://github.com/KevinJump/uSync/pull/1214
-* Bump vite from 8.3.5 to 8.3.6 in /uSync.History/history-client in the npm-dependencies group by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1216
-* Bump vite from 8.3.5 to 8.3.6 in /uSync.Backoffice.Management.Client/usync-assets in the npm-dependencies group by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1217
-* Bump the nuget-dependencies group with 3 updates by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1218
-* Bump Microsoft.SourceLink.GitHub from 10.0.404 to 11.0.100 by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1219
-* Merge v17/main into v18/main (2026-11-17) by @henryjump in https://github.com/KevinJump/uSync/pull/1222
-* Build on demand, scan CodeQL weekly, update Dependabot monthly by @KevinJump in https://github.com/KevinJump/uSync/pull/1224
-* Merge v17/main into v18/main (CI on demand) by @KevinJump in https://github.com/KevinJump/uSync/pull/1229
-* Merge v18/main into v19/main (CI on demand) by @KevinJump in https://github.com/KevinJump/uSync/pull/1231
-* Bump coverlet.collector from 8.0.1 to 10.1.1 by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1230
-* Bump vite-plugin-checker from 0.14.5 to 1.0.0 in /uSync.History/history-client by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1227
-* Bump the npm-dependencies group in /uSync.Backoffice.Management.Client/usync-assets with 3 updates by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1226
-* Bump the npm-dependencies group across 1 directory with 2 updates by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1225
-* Ignore signalr 11 and Clean majors in dependabot by @KevinJump in https://github.com/KevinJump/uSync/pull/1232
-* Merge v17/main into v18/main (2026-11-18) by @KevinJump in https://github.com/KevinJump/uSync/pull/1233
-* Merge v18/main into v19/main (2026-11-18) by @KevinJump in https://github.com/KevinJump/uSync/pull/1234
-* Compare content schedule dates against UTC by @KevinJump in https://github.com/KevinJump/uSync/pull/1251
-* uSync.History retention settings by @KevinJump in https://github.com/KevinJump/uSync/pull/1252
-* KeepTemplates: match site-only templates by whole alias by @KevinJump in https://github.com/KevinJump/uSync/pull/1254
-* Delete markers for dictionary item descendants by @KevinJump in https://github.com/KevinJump/uSync/pull/1253
-* Serializable payloads for uSync webhook events by @KevinJump in https://github.com/KevinJump/uSync/pull/1255
-* Merge v17/main into v18/main (2026-11-19) by @KevinJump in https://github.com/KevinJump/uSync/pull/1256
-* Merge v17/main into v18/main (2026-11-19) by @KevinJump in https://github.com/KevinJump/uSync/pull/1257
-* Merge v18/main into v19/main (2026-11-19) by @KevinJump in https://github.com/KevinJump/uSync/pull/1258
-* Document type round-trip regression tests by @KevinJump in https://github.com/KevinJump/uSync/pull/1259
-* Merge v17/main into v18/main (2026-11-19) by @KevinJump in https://github.com/KevinJump/uSync/pull/1260
-* Merge v18/main into v19/main (2026-11-19) by @KevinJump in https://github.com/KevinJump/uSync/pull/1261
-* Keep usync.once when the startup import has errors by @KevinJump in https://github.com/KevinJump/uSync/pull/1262
-* Startup import status in the key-value store plus a StartupStatus endpoint by @KevinJump in https://github.com/KevinJump/uSync/pull/1263
-* Results view: change-type summary, errors-only filter and search by @KevinJump in https://github.com/KevinJump/uSync/pull/1264
-* Add Time Machine (timeline) to the add-ons view by @KevinJump in https://github.com/KevinJump/uSync/pull/1265
-* Add import failed webhook event and summary counts to bulk webhook payloads by @KevinJump in https://github.com/KevinJump/uSync/pull/1266
-* Merge v17/main into v18/main (2026-11-20) by @KevinJump in https://github.com/KevinJump/uSync/pull/1267
-* Merge v18/main into v19/main (2026-11-20) by @KevinJump in https://github.com/KevinJump/uSync/pull/1268
-* Reduce disk IO and DB calls in save cleanup, export and preview by @KevinJump in https://github.com/KevinJump/uSync/pull/1269
-* Use the entity cache for mapper dependency lookups and reuse report nodes by @KevinJump in https://github.com/KevinJump/uSync/pull/1270
-* Skip the sibling name search for items under parents the import created by @KevinJump in https://github.com/KevinJump/uSync/pull/1271
-* Merge v17/main into v18/main (2026-11-21) by @KevinJump in https://github.com/KevinJump/uSync/pull/1272
-* Give mappers the entity cache from the mapper collection by @KevinJump in https://github.com/KevinJump/uSync/pull/1273
-* Merge v17/main into v18/main (2026-11-21) by @KevinJump in https://github.com/KevinJump/uSync/pull/1274
-* Merge v18/main into v19/main (2026-11-21) by @KevinJump in https://github.com/KevinJump/uSync/pull/1275
-* Report key conflicts clearly when Umbraco won't change a key by @KevinJump in https://github.com/KevinJump/uSync/pull/1276
-* Add KeyConflict: Map, an opt-in per-site key map by @KevinJump in https://github.com/KevinJump/uSync/pull/1277
-* Merge v17/main into v18/main (2026-11-21) by @KevinJump in https://github.com/KevinJump/uSync/pull/1278
-* Merge v18/main into v19/main (2026-11-21) by @KevinJump in https://github.com/KevinJump/uSync/pull/1279
-* Use CountChildren in the key map import test by @KevinJump in https://github.com/KevinJump/uSync/pull/1280
-* Merge v17/main into v18/main (2026-11-21) by @KevinJump in https://github.com/KevinJump/uSync/pull/1281
-* Merge v18/main into v19/main (2026-11-21) by @KevinJump in https://github.com/KevinJump/uSync/pull/1282
-* Cut allocations on the import, export and report paths by @KevinJump in https://github.com/KevinJump/uSync/pull/1283
-* Cut more allocations in xml merging, tracking and file loading by @KevinJump in https://github.com/KevinJump/uSync/pull/1284
-* Merge v17/main into v18/main (2026-11-21) by @KevinJump in https://github.com/KevinJump/uSync/pull/1285
-* Merge v18/main into v19/main (2026-11-21) by @KevinJump in https://github.com/KevinJump/uSync/pull/1286
-* Update Jumoo.Json to 18.0.4 by @KevinJump in https://github.com/KevinJump/uSync/pull/1287
-* Update Jumoo.Json to 19.0.0-rc2 by @KevinJump in https://github.com/KevinJump/uSync/pull/1288
-* Leave languages out of the key map by @KevinJump in https://github.com/KevinJump/uSync/pull/1289
-* Merge v17/main into v18/main (2026-11-23) by @KevinJump in https://github.com/KevinJump/uSync/pull/1290
-* Merge v18/main into v19/main (2026-11-23) by @KevinJump in https://github.com/KevinJump/uSync/pull/1291
-* Update uSync.Extend lock file for the Jumoo.Json bump (v19) by @KevinJump in https://github.com/KevinJump/uSync/pull/1293
-
-
-**Full Changelog**: https://github.com/KevinJump/uSync/compare/v19.0.0-rc1...v19.0.0-rc2]]></description>
-    </item>
-    <item>
-      <title>uSync 18.3.2</title>
-      <link>https://github.com/Jumoo/uSync/releases/tag/v18.3.2</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/uSync/releases/tag/v18.3.2</guid>
-      <pubDate>Mon, 23 Nov 2026 11:37:32 GMT</pubDate>
-      <description><![CDATA[## What's Changed
-* Refresh the README with new screenshots and setup notes by @KevinJump in https://github.com/KevinJump/uSync/pull/1214
-* Bump vite from 8.3.5 to 8.3.6 in /uSync.History/history-client in the npm-dependencies group by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1216
-* Bump vite from 8.3.5 to 8.3.6 in /uSync.Backoffice.Management.Client/usync-assets in the npm-dependencies group by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1217
-* Bump the nuget-dependencies group with 3 updates by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1218
-* Bump Microsoft.SourceLink.GitHub from 10.0.404 to 11.0.100 by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1219
-* Merge v17/main into v18/main (2026-11-17) by @henryjump in https://github.com/KevinJump/uSync/pull/1222
-* Build on demand, scan CodeQL weekly, update Dependabot monthly by @KevinJump in https://github.com/KevinJump/uSync/pull/1224
-* Merge v17/main into v18/main (CI on demand) by @KevinJump in https://github.com/KevinJump/uSync/pull/1229
-* Bump coverlet.collector from 8.0.1 to 10.1.1 by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1230
-* Bump vite-plugin-checker from 0.14.5 to 1.0.0 in /uSync.History/history-client by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1227
-* Bump the npm-dependencies group in /uSync.Backoffice.Management.Client/usync-assets with 3 updates by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1226
-* Bump the npm-dependencies group across 1 directory with 2 updates by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1225
-* Ignore signalr 11 and Clean majors in dependabot by @KevinJump in https://github.com/KevinJump/uSync/pull/1232
-* Merge v17/main into v18/main (2026-11-18) by @KevinJump in https://github.com/KevinJump/uSync/pull/1233
-* Compare content schedule dates against UTC by @KevinJump in https://github.com/KevinJump/uSync/pull/1251
-* uSync.History retention settings by @KevinJump in https://github.com/KevinJump/uSync/pull/1252
-* KeepTemplates: match site-only templates by whole alias by @KevinJump in https://github.com/KevinJump/uSync/pull/1254
-* Delete markers for dictionary item descendants by @KevinJump in https://github.com/KevinJump/uSync/pull/1253
-* Serializable payloads for uSync webhook events by @KevinJump in https://github.com/KevinJump/uSync/pull/1255
-* Merge v17/main into v18/main (2026-11-19) by @KevinJump in https://github.com/KevinJump/uSync/pull/1256
-* Merge v17/main into v18/main (2026-11-19) by @KevinJump in https://github.com/KevinJump/uSync/pull/1257
-* Document type round-trip regression tests by @KevinJump in https://github.com/KevinJump/uSync/pull/1259
-* Merge v17/main into v18/main (2026-11-19) by @KevinJump in https://github.com/KevinJump/uSync/pull/1260
-* Keep usync.once when the startup import has errors by @KevinJump in https://github.com/KevinJump/uSync/pull/1262
-* Startup import status in the key-value store plus a StartupStatus endpoint by @KevinJump in https://github.com/KevinJump/uSync/pull/1263
-* Results view: change-type summary, errors-only filter and search by @KevinJump in https://github.com/KevinJump/uSync/pull/1264
-* Add Time Machine (timeline) to the add-ons view by @KevinJump in https://github.com/KevinJump/uSync/pull/1265
-* Add import failed webhook event and summary counts to bulk webhook payloads by @KevinJump in https://github.com/KevinJump/uSync/pull/1266
-* Merge v17/main into v18/main (2026-11-20) by @KevinJump in https://github.com/KevinJump/uSync/pull/1267
-* Reduce disk IO and DB calls in save cleanup, export and preview by @KevinJump in https://github.com/KevinJump/uSync/pull/1269
-* Use the entity cache for mapper dependency lookups and reuse report nodes by @KevinJump in https://github.com/KevinJump/uSync/pull/1270
-* Skip the sibling name search for items under parents the import created by @KevinJump in https://github.com/KevinJump/uSync/pull/1271
-* Merge v17/main into v18/main (2026-11-21) by @KevinJump in https://github.com/KevinJump/uSync/pull/1272
-* Give mappers the entity cache from the mapper collection by @KevinJump in https://github.com/KevinJump/uSync/pull/1273
-* Merge v17/main into v18/main (2026-11-21) by @KevinJump in https://github.com/KevinJump/uSync/pull/1274
-* Report key conflicts clearly when Umbraco won't change a key by @KevinJump in https://github.com/KevinJump/uSync/pull/1276
-* Add KeyConflict: Map, an opt-in per-site key map by @KevinJump in https://github.com/KevinJump/uSync/pull/1277
-* Merge v17/main into v18/main (2026-11-21) by @KevinJump in https://github.com/KevinJump/uSync/pull/1278
-* Use CountChildren in the key map import test by @KevinJump in https://github.com/KevinJump/uSync/pull/1280
-* Merge v17/main into v18/main (2026-11-21) by @KevinJump in https://github.com/KevinJump/uSync/pull/1281
-* Cut allocations on the import, export and report paths by @KevinJump in https://github.com/KevinJump/uSync/pull/1283
-* Cut more allocations in xml merging, tracking and file loading by @KevinJump in https://github.com/KevinJump/uSync/pull/1284
-* Merge v17/main into v18/main (2026-11-21) by @KevinJump in https://github.com/KevinJump/uSync/pull/1285
-* Update Jumoo.Json to 18.0.4 by @KevinJump in https://github.com/KevinJump/uSync/pull/1287
-* Leave languages out of the key map by @KevinJump in https://github.com/KevinJump/uSync/pull/1289
-* Merge v17/main into v18/main (2026-11-23) by @KevinJump in https://github.com/KevinJump/uSync/pull/1290
-* Update uSync.Extend lock file for the Jumoo.Json bump (v18) by @KevinJump in https://github.com/KevinJump/uSync/pull/1292
-
-
-**Full Changelog**: https://github.com/KevinJump/uSync/compare/v18.3.1...v18.3.2]]></description>
-    </item>
-    <item>
-      <title>uSync 17.6.3</title>
-      <link>https://github.com/Jumoo/uSync/releases/tag/v17.6.3</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/uSync/releases/tag/v17.6.3</guid>
-      <pubDate>Mon, 23 Nov 2026 11:28:46 GMT</pubDate>
-      <description><![CDATA[## What's Changed
-* Refresh the README with new screenshots and setup notes by @KevinJump in https://github.com/KevinJump/uSync/pull/1214
-* Bump vite from 8.3.5 to 8.3.6 in /uSync.History/history-client in the npm-dependencies group by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1216
-* Bump vite from 8.3.5 to 8.3.6 in /uSync.Backoffice.Management.Client/usync-assets in the npm-dependencies group by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1217
-* Bump the nuget-dependencies group with 3 updates by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1218
-* Bump Microsoft.SourceLink.GitHub from 10.0.404 to 11.0.100 by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1219
-* Build on demand, scan CodeQL weekly, update Dependabot monthly by @KevinJump in https://github.com/KevinJump/uSync/pull/1224
-* Bump coverlet.collector from 8.0.1 to 10.1.1 by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1230
-* Bump vite-plugin-checker from 0.14.5 to 1.0.0 in /uSync.History/history-client by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1227
-* Bump the npm-dependencies group in /uSync.Backoffice.Management.Client/usync-assets with 3 updates by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1226
-* Bump the npm-dependencies group across 1 directory with 2 updates by @dependabot[bot] in https://github.com/KevinJump/uSync/pull/1225
-* Ignore signalr 11 and Clean majors in dependabot by @KevinJump in https://github.com/KevinJump/uSync/pull/1232
-* Compare content schedule dates against UTC by @KevinJump in https://github.com/KevinJump/uSync/pull/1251
-* uSync.History retention settings by @KevinJump in https://github.com/KevinJump/uSync/pull/1252
-* KeepTemplates: match site-only templates by whole alias by @KevinJump in https://github.com/KevinJump/uSync/pull/1254
-* Delete markers for dictionary item descendants by @KevinJump in https://github.com/KevinJump/uSync/pull/1253
-* Serializable payloads for uSync webhook events by @KevinJump in https://github.com/KevinJump/uSync/pull/1255
-* Document type round-trip regression tests by @KevinJump in https://github.com/KevinJump/uSync/pull/1259
-* Keep usync.once when the startup import has errors by @KevinJump in https://github.com/KevinJump/uSync/pull/1262
-* Startup import status in the key-value store plus a StartupStatus endpoint by @KevinJump in https://github.com/KevinJump/uSync/pull/1263
-* Results view: change-type summary, errors-only filter and search by @KevinJump in https://github.com/KevinJump/uSync/pull/1264
-* Add Time Machine (timeline) to the add-ons view by @KevinJump in https://github.com/KevinJump/uSync/pull/1265
-* Add import failed webhook event and summary counts to bulk webhook payloads by @KevinJump in https://github.com/KevinJump/uSync/pull/1266
-* Reduce disk IO and DB calls in save cleanup, export and preview by @KevinJump in https://github.com/KevinJump/uSync/pull/1269
-* Use the entity cache for mapper dependency lookups and reuse report nodes by @KevinJump in https://github.com/KevinJump/uSync/pull/1270
-* Skip the sibling name search for items under parents the import created by @KevinJump in https://github.com/KevinJump/uSync/pull/1271
-* Give mappers the entity cache from the mapper collection by @KevinJump in https://github.com/KevinJump/uSync/pull/1273
-* Report key conflicts clearly when Umbraco won't change a key by @KevinJump in https://github.com/KevinJump/uSync/pull/1276
-* Add KeyConflict: Map, an opt-in per-site key map by @KevinJump in https://github.com/KevinJump/uSync/pull/1277
-* Use CountChildren in the key map import test by @KevinJump in https://github.com/KevinJump/uSync/pull/1280
-* Cut allocations on the import, export and report paths by @KevinJump in https://github.com/KevinJump/uSync/pull/1283
-* Cut more allocations in xml merging, tracking and file loading by @KevinJump in https://github.com/KevinJump/uSync/pull/1284
-* Leave languages out of the key map by @KevinJump in https://github.com/KevinJump/uSync/pull/1289
-
-
-**Full Changelog**: https://github.com/KevinJump/uSync/compare/v17.6.2...v17.6.3]]></description>
-    </item>
-    <item>
-      <title>Jumoo.Processing 19.0.0-rc3</title>
-      <link>https://github.com/Jumoo/Jumoo.Processing/releases/tag/release/v19.0.0-rc3</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.Processing/releases/tag/release/v19.0.0-rc3</guid>
-      <pubDate>Sun, 22 Nov 2026 12:13:33 GMT</pubDate>
-      <description><![CDATA[Includes everything in 18.4.1, merged forward from `v18/main`: the queue no longer writes a copy of
-the whole pipeline onto the queue row. A run whose pipeline is cleared or deleted while it waits on
-the queue stops with "Pipeline not found", as it did before.
-
-### Changed
-
-- The `@jumoo/processing` npm package depends on `@microsoft/signalr` 11, which matches the .NET 11
-  SignalR hub that Umbraco 19 runs. Code that imports signalr through
-  `@jumoo/processing/external/signalr` gets the 11.x client.
-
-]]></description>
-    </item>
-    <item>
-      <title>Jumoo.Processing 18.4.1</title>
-      <link>https://github.com/Jumoo/Jumoo.Processing/releases/tag/release/v18.4.1</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.Processing/releases/tag/release/v18.4.1</guid>
-      <pubDate>Sun, 22 Nov 2026 12:13:32 GMT</pubDate>
-      <description><![CDATA[Includes the changes in 17.6.1, merged forward from `v17/main`.
-
-### Changed
-
-- The queue no longer writes a copy of the whole pipeline onto the queue row when a run starts,
-  resumes or moves to the background. The queue only ever read that copy if the pipeline's own
-  row had gone, and it couldn't read it back even then, so nothing used it. A run whose pipeline
-  is cleared or deleted while it waits on the queue stops with "Pipeline not found", as it did
-  before. The `Data` column stays, and is ignored on rows queued before the upgrade.
-
-]]></description>
-    </item>
-    <item>
-      <title>Jumoo.Processing 17.6.1</title>
-      <link>https://github.com/Jumoo/Jumoo.Processing/releases/tag/release/v17.6.1</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.Processing/releases/tag/release/v17.6.1</guid>
-      <pubDate>Sun, 22 Nov 2026 12:13:30 GMT</pubDate>
-      <description><![CDATA[### Changed
-
-- The queue no longer writes a copy of the whole pipeline onto the queue row when a run starts,
-  resumes or moves to the background. The queue only ever read that copy if the pipeline's own
-  row had gone, and it couldn't read it back even then, so nothing used it. A run whose pipeline
-  is cleared or deleted while it waits on the queue stops with "Pipeline not found", as it did
-  before. The `Data` column stays, and is ignored on rows queued before the upgrade.
-
-]]></description>
-    </item>
-    <item>
-      <title>Jumoo.Json 19.0.0-rc2</title>
-      <link>https://github.com/Jumoo/Jumoo.Json/releases/tag/v19.0.0-rc2</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.Json/releases/tag/v19.0.0-rc2</guid>
-      <pubDate>Sun, 22 Nov 2026 12:11:13 GMT</pubDate>
-      <description><![CDATA[
-### Changed
-
-- `TryConvertToJsonNode(object)` and `TryParseToJsonNode(object)` no longer turn a `JsonObject`,
-  `JsonArray` or object/array `JsonElement` into an indented string just to parse it back. They
-  write compact UTF-8 into a pooled buffer, or read the element's raw bytes, and parse that. On a
-  large payload this cuts allocations by more than half (829 KB to 313 KB for a node). The result
-  is unchanged: a fresh, parentless node with the library's node options.
-- Test and build dependency updates.
-
-]]></description>
-    </item>
-    <item>
-      <title>Jumoo.Json 18.0.4</title>
-      <link>https://github.com/Jumoo/Jumoo.Json/releases/tag/v18.0.4</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.Json/releases/tag/v18.0.4</guid>
-      <pubDate>Sun, 22 Nov 2026 12:11:12 GMT</pubDate>
-      <description><![CDATA[
-### Changed
-
-- `TryConvertToJsonNode(object)` and `TryParseToJsonNode(object)` no longer turn a `JsonObject`,
-  `JsonArray` or object/array `JsonElement` into an indented string just to parse it back. They
-  write compact UTF-8 into a pooled buffer, or read the element's raw bytes, and parse that. On a
-  large payload this cuts allocations by more than half (829 KB to 313 KB for a node). The result
-  is unchanged: a fresh, parentless node with the library's node options.
-- Test and build dependency updates.
-
-]]></description>
-    </item>
-    <item>
-      <title>Jumoo.Json 17.0.3</title>
-      <link>https://github.com/Jumoo/Jumoo.Json/releases/tag/v17.0.3</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.Json/releases/tag/v17.0.3</guid>
-      <pubDate>Sun, 22 Nov 2026 12:03:12 GMT</pubDate>
-      <description><![CDATA[Brings the v17 line level with v18 (18.0.3 and 18.0.4). Targets Umbraco 17.3.2 and up, as before.
-
-### Added
-
-- Helpers used by uSync: `ConvertToJsonNode(string)` / `ConvertToJsonNode(object)`, a non-generic `TryGetValueAs(object?, Type, out object?)`, `AddOrRemoveIfNull<TNode>`, `IsNonStringJsonValue` and a `GetPropertyAsBool(..., bool defaultValue)` overload.
-- UTF-8 span and `Stream` overloads on `JsonSerialization`: `TryDeserialize`, `DeserializeJsonAsync`, `TrySerializeToStream`, `TrySerializeToStreamAsync`.
-- XML documentation now ships in the package.
-
-### Changed
-
-- Large allocation cuts across comparison, expansion, JSON detection and the property accessors.
-- `TryConvertToJsonNode(object)` and `TryParseToJsonNode(object)` no longer round-trip nodes and elements through an indented string.
-- `TryExpandJsonNodeValue` returns the original node when there is nothing to expand, rather than a clone. Don't mutate the result unless something was expanded.
-- `AddConverter` / `RemoveConverter` now work after first use.
-]]></description>
-    </item>
-    <item>
-      <title>uSync Forms 17.2.1</title>
-      <link>https://github.com/Jumoo/uSync.Forms/releases/tag/v17.2.1</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/uSync.Forms/releases/tag/v17.2.1</guid>
-      <pubDate>Thu, 19 Nov 2026 13:58:45 GMT</pubDate>
-      <description><![CDATA[## What's Changed
-* Correct the nightly feed checkout comment by @KevinJump in https://github.com/KevinJump/uSync.Forms/pull/76
-* Bump vite from 8.3.3 to 8.3.4 in /uSync.Forms/forms-client by @dependabot[bot] in https://github.com/KevinJump/uSync.Forms/pull/79
-* Bump vite from 8.3.3 to 8.3.4 in /uSync.Forms.Complete/Client by @dependabot[bot] in https://github.com/KevinJump/uSync.Forms/pull/78
-* Bump vite from 8.3.4 to 8.3.5 in /uSync.Forms.Complete/Client by @dependabot[bot] in https://github.com/KevinJump/uSync.Forms/pull/82
-* Bump vite from 8.3.4 to 8.3.5 in /uSync.Forms/forms-client by @dependabot[bot] in https://github.com/KevinJump/uSync.Forms/pull/81
-* Bump vite from 8.3.5 to 8.3.6 in /uSync.Forms.Complete/Client by @dependabot[bot] in https://github.com/KevinJump/uSync.Forms/pull/84
-* Bump vite from 8.3.5 to 8.3.6 in /uSync.Forms/forms-client by @dependabot[bot] in https://github.com/KevinJump/uSync.Forms/pull/85
-* Build on demand, scan CodeQL weekly, update Dependabot monthly by @KevinJump in https://github.com/KevinJump/uSync.Forms/pull/89
-* Bump vite from 8.3.6 to 8.3.8 in /uSync.Forms.Complete/Client by @dependabot[bot] in https://github.com/KevinJump/uSync.Forms/pull/87
-* Bump vite from 8.3.6 to 8.3.8 in /uSync.Forms/forms-client by @dependabot[bot] in https://github.com/KevinJump/uSync.Forms/pull/88
-
-**Full Changelog**: https://github.com/KevinJump/uSync.Forms/compare/v17.2.0...v17.2.1
-]]></description>
-    </item>
-    <item>
-      <title>LanguageWire Connector 17.1.5</title>
-      <link>https://github.com/Jumoo/LanguageWire.Connector/releases/tag/v17.1.5</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/LanguageWire.Connector/releases/tag/v17.1.5</guid>
-      <pubDate>Wed, 18 Nov 2026 13:35:50 GMT</pubDate>
-      <description><![CDATA[### Fixed
-
-- The connector's options now return the whitespace and inline-code settings under the keys
-  they are read from (`prependWhitespace`, `appendWhitespace`, `inlineCodes`), so saving the
-  settings keeps them and the Inline Codes field shows the saved value. Settings saved under
-  the old `prependSpaceBeforeTag` / `appendSpaceAfterTag` keys are still read.
-
-]]></description>
-    </item>
-    <item>
-      <title>CSV Connector 17.0.1</title>
-      <link>https://github.com/Jumoo/Jumoo.TranslationManager.CSV/releases/tag/v17.0.1</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.CSV/releases/tag/v17.0.1</guid>
-      <pubDate>Wed, 18 Nov 2026 13:35:48 GMT</pubDate>
-      <description><![CDATA[### Fixed
-
-- The date format set on the settings screen is now used in file names. The connector read
-  `dateTemplate` while the screen saves `fileDate`; it now reads `fileDate`, and still reads
-  `dateTemplate` for config set under the old key.
-- Uploaded files are saved under the configured folder. The upload path read its folder setting
-  from the wrong connector alias.
-- The default Include header line option reads `includeHeaderLine`, the key the screen and the
-  connector use.
-]]></description>
-    </item>
-    <item>
-      <title>Google Connector 17.1.2</title>
-      <link>https://github.com/Jumoo/Google.Connector/releases/tag/v17.1.2</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/Google.Connector/releases/tag/v17.1.2</guid>
-      <pubDate>Wed, 18 Nov 2026 13:35:47 GMT</pubDate>
-      <description><![CDATA[### Fixed
-
-- The Map glossaries setting is returned with the connector's options as `mapGlossaries`, the
-  key the settings screen and the connector use, so the toggle shows its saved value instead of
-  always showing off. Settings saved under the old `useGlossaries` key are still read.
-
-### Changed
-
-- The backoffice client is built with Vite 8, and `@jumoo/translate` now resolves from
-  npmjs.org.
-
-]]></description>
-    </item>
-    <item>
-      <title>DeepL Connector 17.4.2</title>
-      <link>https://github.com/Jumoo/Jumoo.TranslationManager.Connector.DeepL/releases/tag/v17.4.2</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.Connector.DeepL/releases/tag/v17.4.2</guid>
-      <pubDate>Tue, 17 Nov 2026 16:58:38 GMT</pubDate>
-      <description><![CDATA[### Fixed
-
-- Map glossaries and the advanced settings (model type, tag handling version, outline detection, preserve formatting, ignore, splitting and non-splitting tags) now load on the config page. They were saved but never returned, so the page showed defaults and the next save removed them.
-- Ignore tags and non-splitting tags were swapped when building the DeepL request.
-- Upgrading from v13: a stored `mapGlossary` value is honoured when `mapGlossaries` isn't set.
-]]></description>
-    </item>
-    <item>
-      <title>uSync Engage 17.0.0</title>
-      <link>https://github.com/Jumoo/uSync.Engage/releases/tag/v17.0.0</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/uSync.Engage/releases/tag/v17.0.0</guid>
-      <pubDate>Tue, 17 Nov 2026 11:58:00 GMT</pubDate>
-      <description><![CDATA[## What's Changed
-* Fix segment sort order, Engage icon references and export grouping by @henryjump in https://github.com/Jumoo/uSync.Engage/pull/4
-
-
-**Full Changelog**: https://github.com/Jumoo/uSync.Engage/compare/v17.0.0-beta02...v17.0.0]]></description>
-    </item>
-    <item>
-      <title>uSync Engage 17.0.0-beta02</title>
-      <link>https://github.com/Jumoo/uSync.Engage/releases/tag/v17.0.0-beta02</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/uSync.Engage/releases/tag/v17.0.0-beta02</guid>
-      <pubDate>Mon, 16 Nov 2026 15:26:58 GMT</pubDate>
-      <description><![CDATA[## What's Changed
-* Add uSync.Engage.Complete for uSync.Complete push and pull by @henryjump in https://github.com/Jumoo/uSync.Engage/pull/3
-
-## New Contributors
-* @henryjump made their first contribution in https://github.com/Jumoo/uSync.Engage/pull/3
-
-**Full Changelog**: https://github.com/Jumoo/uSync.Engage/compare/v17.0.0-beta01...v17.0.0-beta02]]></description>
-    </item>
-    <item>
-      <title>uSync Migrations 17.0.4</title>
-      <link>https://github.com/Jumoo/uSyncMigrations/releases/tag/v17.0.4</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/uSyncMigrations/releases/tag/v17.0.4</guid>
-      <pubDate>Mon, 16 Nov 2026 10:36:38 GMT</pubDate>
-      <description><![CDATA[## What's Changed
-* Bump vite from 7.3.1 to 8.2.2 in /src/uSync.Migrations.Client/Migrations-Client by @dependabot[bot] in https://github.com/Jumoo/uSyncMigrations/pull/327
-* Bump chalk from 5.6.2 to 6.0.0 in /src/uSync.Migrations.Client/Migrations-Client by @dependabot[bot] in https://github.com/Jumoo/uSyncMigrations/pull/328
-* Ignore TypeScript 6+ and hey-api minors in dependabot by @henryjump in https://github.com/Jumoo/uSyncMigrations/pull/332
-* Bump the npm-dependencies group in /src/uSync.Migrations.Client/Migrations-Client with 2 updates by @dependabot[bot] in https://github.com/Jumoo/uSyncMigrations/pull/333
-* Bump hey-api to 0.99 and override js-yaml by @henryjump in https://github.com/Jumoo/uSyncMigrations/pull/335
-* Invert Switcher hideLabel when migrating to showLabels by @johnkhigginson in https://github.com/Jumoo/uSyncMigrations/pull/334
-* Bump vite from 8.3.5 to 8.3.6 in /src/uSync.Migrations.Client/Migrations-Client in the npm-dependencies group by @dependabot[bot] in https://github.com/Jumoo/uSyncMigrations/pull/337
-
-## New Contributors
-* @dependabot[bot] made their first contribution in https://github.com/Jumoo/uSyncMigrations/pull/327
-* @henryjump made their first contribution in https://github.com/Jumoo/uSyncMigrations/pull/332
-* @johnkhigginson made their first contribution in https://github.com/Jumoo/uSyncMigrations/pull/334
-
-**Full Changelog**: https://github.com/Jumoo/uSyncMigrations/compare/v17.0.3...v17.0.4]]></description>
-    </item>
-    <item>
-      <title>Maintenance Mode 18.2.3</title>
-      <link>https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/releases/tag/v18.2.3</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/releases/tag/v18.2.3</guid>
-      <pubDate>Mon, 16 Nov 2026 10:32:54 GMT</pubDate>
-      <description><![CDATA[## What's Changed
-* Block Library Elements while content is frozen or the site is locked by @henryjump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/138
-
-
-**Full Changelog**: https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/compare/v18.2.2...v18.2.3]]></description>
-    </item>
-    <item>
-      <title>PowerToys 17.5.0</title>
-      <link>https://github.com/Jumoo/umbraco.community.powertoys/releases/tag/v17.5.0</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/umbraco.community.powertoys/releases/tag/v17.5.0</guid>
-      <pubDate>Fri, 13 Nov 2026 14:32:55 GMT</pubDate>
-      <description><![CDATA[## What's Changed
-* Add the Tab Icons docs page by @KevinJump in https://github.com/Jumoo/umbraco.community.powertoys/pull/79
-* Add the Right-Click Actions power toy by @KevinJump in https://github.com/Jumoo/umbraco.community.powertoys/pull/81
-* Add the Toast Durations power toy by @KevinJump in https://github.com/Jumoo/umbraco.community.powertoys/pull/82
-* Add a login screen message to the Login Customizer by @KevinJump in https://github.com/Jumoo/umbraco.community.powertoys/pull/83
-* Bump vite from 8.3.5 to 8.3.6 in /src/PowerToys/Client in the minor-and-patch group by @dependabot[bot] in https://github.com/Jumoo/umbraco.community.powertoys/pull/80
-
-
-**Full Changelog**: https://github.com/Jumoo/umbraco.community.powertoys/compare/v17.4.0...v17.5.0]]></description>
-    </item>
-    <item>
-      <title>uSync CLI 17.1.1</title>
-      <link>https://github.com/Jumoo/uSync.CommandLine/releases/tag/v17.1.1</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/uSync.CommandLine/releases/tag/v17.1.1</guid>
-      <pubDate>Thu, 12 Nov 2026 17:07:03 GMT</pubDate>
-      <description><![CDATA[## What's Changed
-* Follow background runs instead of exiting by @KevinJump in https://github.com/Jumoo/uSync.CommandLine/pull/24
-
-
-**Full Changelog**: https://github.com/Jumoo/uSync.CommandLine/compare/v17.1.0...v17.1.1]]></description>
     </item>
   </channel>
 </rss>

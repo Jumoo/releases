@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T00:37:49.386Z",
+  "generatedAt": "2026-12-10T10:49:33.814Z",
   "packages": [
     {
       "package": "uSync",
@@ -43,11 +43,11 @@
       "category": "uSync Addon",
       "repo": "Jumoo/uSync.Umbraco.Commerce",
       "ltsBranch": "v17/main",
-      "lastReleaseTag": "v17.2.0",
-      "lastReleaseDate": "2026-12-01T12:09:23Z",
-      "lastReleaseUrl": "https://github.com/Jumoo/uSync.Umbraco.Commerce/releases/tag/v17.2.0",
-      "commitsSince": 10,
-      "lastCommitDate": "2026-12-04T16:03:25Z"
+      "lastReleaseTag": "v17.2.1",
+      "lastReleaseDate": "2026-12-10T09:56:21Z",
+      "lastReleaseUrl": "https://github.com/Jumoo/uSync.Umbraco.Commerce/releases/tag/v17.2.1",
+      "commitsSince": 0,
+      "lastCommitDate": "2026-12-10T09:56:21Z"
     },
     {
       "package": "uSync.Cli",
