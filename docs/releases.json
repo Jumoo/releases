@@ -1,5 +1,31 @@
 [
   {
+    "package": "uSync.Complete",
+    "title": "uSync Complete",
+    "category": "",
+    "repo": "Jumoo/uSync.Complete.Issues",
+    "version": "13.4.0",
+    "publishedAt": "2026-12-10T18:14:17Z",
+    "nugetUrl": "https://www.nuget.org/packages/uSync.Complete/13.4.0",
+    "githubUrl": "https://github.com/Jumoo/uSync.Complete.Issues/releases",
+    "notes": "This is the last release of uSync.Complete for Umbraco v13. Umbraco 13 reaches end of life on 14 December 2026, and our support for v13 ends on the same day. See https://docs.jumoo.co.uk/SupportLifecycles.\n\n13.4.0 has the same code as `13.4.0-final`, built against uSync 13.4.0 and released as a stable version so NuGet offers it as the default update.\n\n## Changes in the 13.4 line\n* Publisher: an \"Include shared values\" option on the language step\n* Publisher: show imported files in the publish results\n* Publisher: report media files that fail to save on the target, and don't send or restore empty media files\n* Build the media and file lists even when the report step is skipped\n* Run clean deletes when the post import succeeds\n* New `AllowDeletingOfOrphanedItemsForTypes` option to choose which types \"delete missing\" applies to\n* Export by folder checks there is an item manager for the entity\n* Fallback for Umbraco Commerce items in the desktop controller\n* Security checks go through the SyncManager\n* Licence updates so the new v17 forever keys work\n* Updated to uSync 13.4.0\n",
+    "prerelease": false,
+    "umbracoMajor": 13
+  },
+  {
+    "package": "uSync",
+    "title": "uSync",
+    "category": "",
+    "repo": "Jumoo/uSync",
+    "version": "13.4.0",
+    "publishedAt": "2026-12-10T17:27:05Z",
+    "nugetUrl": "https://www.nuget.org/packages/uSync/13.4.0",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v13.4.0",
+    "notes": "This is the last release of uSync for Umbraco v13. Umbraco 13 reaches end of life on 14 December 2026, and uSync's support for v13 ends on the same day. See https://docs.jumoo.co.uk/SupportLifecycles.\n\n13.4.0 has the same code as `13.4.0-final`, released as a stable version so NuGet offers it as the default update. It rolls up the fixes made since v13.3.2.\n\n## What's Changed\n* Check \"ShouldImport\" on all report steps by @KevinJump in https://github.com/Jumoo/uSync/pull/817\n* Use `Clear(key)` instead of `ClearByKey(key)` for exact-key cache removal by @AndersKaae in https://github.com/Jumoo/uSync/pull/1022\n* Make the bad file name list configurable (`AdditionalBadNames`, `IncludeWindowsReservedNames`) by @NikRimington in https://github.com/Jumoo/uSync/pull/1084\n* Fix content import ordering overflowing past 1000 siblings (mis-parented nodes) by @AndersKaae in https://github.com/Jumoo/uSync/pull/1118\n* Keep JSON booleans and numbers in block values as they are by @KevinJump in https://github.com/Jumoo/uSync/pull/1196\n* Match content and media by name when the name has spaces or symbols by @KevinJump in https://github.com/Jumoo/uSync/pull/1197 and https://github.com/Jumoo/uSync/pull/1199\n\n**Full Changelog**: https://github.com/Jumoo/uSync/compare/v13.3.2...v13.4.0\n",
+    "prerelease": false,
+    "umbracoMajor": 13
+  },
+  {
     "package": "uSync.Automate",
     "title": "uSync Automate",
     "category": "uSync.Automate Extensions",
@@ -14911,19 +14937,6 @@
     "umbracoMajor": 12
   },
   {
-    "package": "uSync",
-    "title": "uSync",
-    "category": "",
-    "repo": "Jumoo/uSync",
-    "version": "12.0.2",
-    "publishedAt": "2023-06-29T23:14:37Z",
-    "nugetUrl": "https://www.nuget.org/packages/uSync/12.0.2",
-    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v12.0.2",
-    "notes": "Doh! \r\n\r\nSince the release of uSync v12. we had had a couple of issues with the notification caching. these are mainly because we didn't quite impliment it correctly 😢  we saw two issues \r\n\r\n- items would be added but then not published in the cache\r\n- on firstboot / startup items would not actually be imported. \r\n\r\nWe have quickly released updates(s) to fix this:\r\n\r\n- We thought we fixed these issues with v12.0.1 - by chaning the defauts for how usync uses the new notification feature.\r\n- but we missed the fisrtboot element and have had to release v12.0.2.\r\n\r\nEverything else is the same between v12.0.0 and v12.0.2 - we just do a little less notification caching for now. We will take a look and get this feature working prop-properly soon. \r\n\r\n_thanks to #509 @nikcio for reporting the fastboot issue, and giving us a great way to test it with the tests in his Nikcio.UHeadless repo._ \r\n",
-    "prerelease": false,
-    "umbracoMajor": 12
-  },
-  {
     "package": "uSync.Complete",
     "title": "uSync Complete",
     "category": "",
@@ -14932,6 +14945,19 @@
     "publishedAt": "2023-06-29T23:03:57.257+00:00",
     "nugetUrl": "https://www.nuget.org/packages/uSync.Complete/12.0.2",
     "githubUrl": "https://github.com/Jumoo/uSync.Complete.Issues/releases",
+    "notes": null,
+    "prerelease": false,
+    "umbracoMajor": 12
+  },
+  {
+    "package": "uSync",
+    "title": "uSync",
+    "category": "",
+    "repo": "Jumoo/uSync",
+    "version": "12.0.2",
+    "publishedAt": "2023-06-29T23:03:50.897+00:00",
+    "nugetUrl": "https://www.nuget.org/packages/uSync/12.0.2",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases",
     "notes": null,
     "prerelease": false,
     "umbracoMajor": 12

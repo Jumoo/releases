@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T12:22:28.816Z",
+  "generatedAt": "2026-12-10T18:45:33.577Z",
   "packages": [
     {
       "package": "uSync",
@@ -689,6 +689,10 @@
         {
           "version": "13.4.0-final",
           "downloads": 685
+        },
+        {
+          "version": "13.4.0",
+          "downloads": 0
         },
         {
           "version": "14.0.0-rc1",
@@ -1476,6 +1480,10 @@
         {
           "version": "13.4.0-final",
           "downloads": 557
+        },
+        {
+          "version": "13.4.0",
+          "downloads": 0
         },
         {
           "version": "14.0.0-preview001",

@@ -5,6 +5,49 @@
     <link>https://releases.jumoo.co.uk/</link>
     <description>Latest NuGet package releases from Jumoo</description>
     <item>
+      <title>uSync Complete 13.4.0</title>
+      <link>https://github.com/Jumoo/uSync.Complete.Issues/releases</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/uSync.Complete.Issues/releases</guid>
+      <pubDate>Thu, 10 Dec 2026 18:14:17 GMT</pubDate>
+      <description><![CDATA[This is the last release of uSync.Complete for Umbraco v13. Umbraco 13 reaches end of life on 14 December 2026, and our support for v13 ends on the same day. See https://docs.jumoo.co.uk/SupportLifecycles.
+
+13.4.0 has the same code as `13.4.0-final`, built against uSync 13.4.0 and released as a stable version so NuGet offers it as the default update.
+
+## Changes in the 13.4 line
+* Publisher: an "Include shared values" option on the language step
+* Publisher: show imported files in the publish results
+* Publisher: report media files that fail to save on the target, and don't send or restore empty media files
+* Build the media and file lists even when the report step is skipped
+* Run clean deletes when the post import succeeds
+* New `AllowDeletingOfOrphanedItemsForTypes` option to choose which types "delete missing" applies to
+* Export by folder checks there is an item manager for the entity
+* Fallback for Umbraco Commerce items in the desktop controller
+* Security checks go through the SyncManager
+* Licence updates so the new v17 forever keys work
+* Updated to uSync 13.4.0
+]]></description>
+    </item>
+    <item>
+      <title>uSync 13.4.0</title>
+      <link>https://github.com/Jumoo/uSync/releases/tag/v13.4.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/uSync/releases/tag/v13.4.0</guid>
+      <pubDate>Thu, 10 Dec 2026 17:27:05 GMT</pubDate>
+      <description><![CDATA[This is the last release of uSync for Umbraco v13. Umbraco 13 reaches end of life on 14 December 2026, and uSync's support for v13 ends on the same day. See https://docs.jumoo.co.uk/SupportLifecycles.
+
+13.4.0 has the same code as `13.4.0-final`, released as a stable version so NuGet offers it as the default update. It rolls up the fixes made since v13.3.2.
+
+## What's Changed
+* Check "ShouldImport" on all report steps by @KevinJump in https://github.com/Jumoo/uSync/pull/817
+* Use `Clear(key)` instead of `ClearByKey(key)` for exact-key cache removal by @AndersKaae in https://github.com/Jumoo/uSync/pull/1022
+* Make the bad file name list configurable (`AdditionalBadNames`, `IncludeWindowsReservedNames`) by @NikRimington in https://github.com/Jumoo/uSync/pull/1084
+* Fix content import ordering overflowing past 1000 siblings (mis-parented nodes) by @AndersKaae in https://github.com/Jumoo/uSync/pull/1118
+* Keep JSON booleans and numbers in block values as they are by @KevinJump in https://github.com/Jumoo/uSync/pull/1196
+* Match content and media by name when the name has spaces or symbols by @KevinJump in https://github.com/Jumoo/uSync/pull/1197 and https://github.com/Jumoo/uSync/pull/1199
+
+**Full Changelog**: https://github.com/Jumoo/uSync/compare/v13.3.2...v13.4.0
+]]></description>
+    </item>
+    <item>
       <title>uSync Automate 19.0.0</title>
       <link>https://github.com/Jumoo/uSync.Automate/releases/tag/v19.0.0</link>
       <guid isPermaLink="true">https://github.com/Jumoo/uSync.Automate/releases/tag/v19.0.0</guid>
@@ -1120,49 +1163,6 @@ The workflows that use it are in [usync-actions: docs/getting-started-deploy-cal
 
 
 **Full Changelog**: https://github.com/KevinJump/uSync/compare/v18.3.2...v18.3.3]]></description>
-    </item>
-    <item>
-      <title>uSync CLI 17.2.0</title>
-      <link>https://github.com/Jumoo/uSync.CommandLine/releases/tag/v17.2.0</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/uSync.CommandLine/releases/tag/v17.2.0</guid>
-      <pubDate>Mon, 23 Nov 2026 22:02:14 GMT</pubDate>
-      <description><![CDATA[## New
-* `files-verify` checks a uSync folder before you import it: invalid XML, merge conflict markers, duplicate keys, alias clashes, broken references and unknown files.
-* `usync-report` reports what an import would change without running it. On GitHub Actions it also writes a step summary.
-* `usync-ping --timeout` waits for a site to come up.
-* The server and credentials can now come from environment variables, so they don't have to be on the command line.
-
-## Changed
-* `healthcheck-group-check` now exits with 1 when the results contain errors. A pipeline step that ran it will now fail on those errors.
-* `usync-ping` fails straight away when the site rejects the credentials, instead of retrying until the timeout.
-* Errors print as one line rather than a stack trace. Set `USYNC_DEBUG` to get the full trace.
-* The tool rolls forward to newer .NET runtimes.
-
-## What's Changed
-* Build on demand, scan CodeQL weekly, update Dependabot monthly by @KevinJump in https://github.com/Jumoo/uSync.CommandLine/pull/25
-* Pipeline commands: files-verify, usync-report, env-var credentials, clean errors by @KevinJump in https://github.com/Jumoo/uSync.CommandLine/pull/26
-
-**Full Changelog**: https://github.com/Jumoo/uSync.CommandLine/compare/v17.1.1...v17.2.0
-]]></description>
-    </item>
-    <item>
-      <title>Google Connector 18.0.2</title>
-      <link>https://github.com/Jumoo/Google.Connector/releases/tag/v18.0.2</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/Google.Connector/releases/tag/v18.0.2</guid>
-      <pubDate>Mon, 23 Nov 2026 14:21:45 GMT</pubDate>
-      <description><![CDATA[
-### Fixed
-
-- The Map glossaries setting is returned with the connector's options as `mapGlossaries`, the
-  key the settings screen and the connector use, so the toggle shows its saved value instead of
-  always showing off. Settings saved under the old `useGlossaries` key are still read (also in
-  17.1.2).
-
-### Changed
-
-- Backoffice client dependency updates (Vite, Prettier).
-
-]]></description>
     </item>
   </channel>
 </rss>
