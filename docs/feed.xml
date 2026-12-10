@@ -5,6 +5,26 @@
     <link>https://releases.jumoo.co.uk/</link>
     <description>Latest NuGet package releases from Jumoo</description>
     <item>
+      <title>UmbracoAI Connector 19.0.0</title>
+      <link>https://github.com/Jumoo/Jumoo.TranslationManager.UmbracoAI/releases/tag/v19.0.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.UmbracoAI/releases/tag/v19.0.0</guid>
+      <pubDate>Thu, 10 Dec 2026 11:10:08 GMT</pubDate>
+      <description><![CDATA[First stable release for Umbraco 19. Includes everything in 18.0.0.
+
+### Changed
+
+- Targets `net11.0` (.NET 11) and Umbraco 19.
+- Depends on `Jumoo.TranslationManager.AI` 19.0.0, `Umbraco.AI.Core` 19.0.0 and Umbraco
+  19.0.0. `Jumoo.UmbracoAI.Translations` needs Translation Manager 19.0.1 or later (the
+  first 19 release with the 19.0.0 connectors) and Umbraco.AI 19.0.0 or later (below 20).
+- Backoffice client built against `@umbraco-cms/backoffice` 19.0.0, `@jumoo/translate` 19.0.0
+  and `@jumoo/translate-ai` 19.0.0.
+- Release and build workflows now call the shared Jumoo workflows, and the release generates
+  SBOMs.
+
+]]></description>
+    </item>
+    <item>
       <title>Translation Manager 19.0.1</title>
       <link>https://github.com/Jumoo/Jumoo.TranslationManager.Issues/releases/tag/v19.0.1</link>
       <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.Issues/releases/tag/v19.0.1</guid>
@@ -12,23 +32,6 @@
       <description><![CDATA[Translation Manager 19.0.1 bundles the 19.0.0 releases of the Passthrough, Xliff, Google, Microsoft, DeepL and AI connectors, built for Translation Manager 19. Nothing else changed from [19.0.0](https://github.com/Jumoo/Jumoo.TranslationManager.Issues/releases/tag/v19.0.0), so if you're upgrading from v18, go straight to 19.0.1.
 
 - Update: the bundled connectors move from their 18.x releases to 19.0.0
-]]></description>
-    </item>
-    <item>
-      <title>Translation Manager 19.0.0</title>
-      <link>https://github.com/Jumoo/Jumoo.TranslationManager.Issues/releases/tag/v19.0.0</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.Issues/releases/tag/v19.0.0</guid>
-      <pubDate>Thu, 10 Dec 2026 10:45:37 GMT</pubDate>
-      <description><![CDATA[Translation Manager for Umbraco 19. It runs on .NET 11, has everything from 18.6.0 (Content Status, per-set auto translate, settings you can edit in the backoffice), and handles the editors Umbraco 19 changes. Your v17 licence works with v19. Umbraco 19 is a short-term support (STS) release, and v17 licences cover every version up to v20. We fix bugs on v19 until Umbraco 20 ships (24 June 2027), and security issues until 10 December 2027. If you'd rather stay on one version for longer, v17 is the LTS release. See [support lifecycles](https://docs.jumoo.co.uk/SupportLifecycles).
-
-- Add: support for Umbraco 19's single URL picker (`Umbraco.UrlPicker.Single`). The Umbraco 19 upgrade moves your existing single link pickers to it, and their link titles and links keep translating
-- Add: the link updater handles multiple document pickers and Single Block properties
-- Fix: a block that pointed at a Library element (in a block list, block grid, single block or rich text) was removed from the target page when a translation was applied. The reference now stays. The element's own content isn't sent with the page, so translate it through a set on the Element Library
-- Fix: values for a named segment inside a block could be sent for translation instead of the default value. Only the default segment is translated now, the same as properties on a page
-- Change: **for connector developers**, the constructors marked obsolete in v18 are gone from `ApplicationStartingNotificationHandler`, `ContentNotificationHandler`, `TranslationJobService`, `AutoApproverNotificationHandler` and `HtmlDocumentMapper`. DI creates all of these, so this only affects code that calls the constructors itself
-- Update: Umbraco 19, Jumoo.Processing 19.0.0 and Jumoo.Json 19.0.0. The bundled connectors (Passthrough, Xliff, Google, Microsoft, DeepL and AI) stay on their 18.x releases, which run on Translation Manager 19. Their 19.0.0 releases come bundled in 19.0.1
-
-To upgrade from v18, change the Umbraco and Translation Manager package versions to 19 together. If you also run uSync.Complete, update it to 19.0.0 at the same time, because both use Jumoo.Processing.
 ]]></description>
     </item>
     <item>
