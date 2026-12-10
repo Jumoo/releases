@@ -1,9 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="191" height="32" viewBox="0 0 191 32" role="img" aria-label="uSync.Automate: v17.0.1">
-<title>uSync.Automate: v17.0.1</title>
-<rect x="0.5" y="0.5" width="190" height="31" rx="6" fill="#0a0f1e" stroke="#1c2740"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="261" height="32" viewBox="0 0 261 32" role="img" aria-label="uSync.Automate: v17.0.1, v19.0.0">
+<title>uSync.Automate: v17.0.1, v19.0.0</title>
+<rect x="0.5" y="0.5" width="260" height="31" rx="6" fill="#0a0f1e" stroke="#1c2740"/>
 <g font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12">
 <text x="10" y="20.2" fill="#7d8eb5" textLength="101" lengthAdjust="spacingAndGlyphs">uSync.Automate</text>
 <rect x="120.5" y="6.5" width="64" height="19" rx="4" fill="#101830" stroke="#3ddc97"/>
 <text x="127" y="20.2" fill="#3ddc97" font-weight="bold" textLength="51" lengthAdjust="spacingAndGlyphs">v17.0.1</text>
+<rect x="190.5" y="6.5" width="64" height="19" rx="4" fill="#101830" stroke="#3ddc97"/>
+<text x="197" y="20.2" fill="#3ddc97" font-weight="bold" textLength="51" lengthAdjust="spacingAndGlyphs">v19.0.0</text>
 </g>
 </svg>

@@ -1,5 +1,31 @@
 [
   {
+    "package": "uSync.Automate",
+    "title": "uSync Automate",
+    "category": "uSync.Automate Extensions",
+    "repo": "Jumoo/uSync.Automate",
+    "version": "19.0.0",
+    "publishedAt": "2026-12-10T11:48:52Z",
+    "nugetUrl": "https://www.nuget.org/packages/uSync.Automate/19.0.0",
+    "githubUrl": "https://github.com/Jumoo/uSync.Automate/releases/tag/v19.0.0",
+    "notes": "## What's Changed\n* Bump vite from 8.3.4 to 8.3.5 in /uSync.Automate/automate-client in the npm-dependencies group by @dependabot[bot] in https://github.com/Jumoo/uSync.Automate/pull/29\n* Bump vite from 8.3.5 to 8.3.6 in /uSync.Automate/automate-client in the npm-dependencies group by @dependabot[bot] in https://github.com/Jumoo/uSync.Automate/pull/30\n* Bump the nuget-dependencies group with 1 update by @dependabot[bot] in https://github.com/Jumoo/uSync.Automate/pull/31\n* Ignore Clean major updates in Dependabot by @henryjump in https://github.com/Jumoo/uSync.Automate/pull/33\n* Build and version from v17/main by @KevinJump in https://github.com/Jumoo/uSync.Automate/pull/36\n* Build on demand, scan CodeQL weekly, update Dependabot monthly by @KevinJump in https://github.com/Jumoo/uSync.Automate/pull/37\n* Bump vite from 8.3.6 to 8.3.8 in /uSync.Automate/automate-client in the npm-dependencies group across 1 directory by @dependabot[bot] in https://github.com/Jumoo/uSync.Automate/pull/34\n* Bump coverlet.collector from 10.1.0 to 10.1.1 by @dependabot[bot] in https://github.com/Jumoo/uSync.Automate/pull/35\n* Bump the nuget-dependencies group with 1 update by @dependabot[bot] in https://github.com/Jumoo/uSync.Automate/pull/39\n* Bump vite from 8.3.8 to 8.4.0 in /uSync.Automate/automate-client in the npm-dependencies group across 1 directory by @dependabot[bot] in https://github.com/Jumoo/uSync.Automate/pull/38\n* v19: move to Umbraco 19 / .NET 11 (19.0.0) by @KevinJump in https://github.com/Jumoo/uSync.Automate/pull/40\n\n## New Contributors\n* @henryjump made their first contribution in https://github.com/Jumoo/uSync.Automate/pull/33\n\n**Full Changelog**: https://github.com/Jumoo/uSync.Automate/compare/v17.0.1...v19.0.0",
+    "prerelease": false,
+    "umbracoMajor": 19
+  },
+  {
+    "package": "Jumoo.TranslationManager.Automate",
+    "title": "Translation Manager Automate",
+    "category": "uSync.Automate Extensions",
+    "repo": "Jumoo/Jumoo.TranslationManager.Automate",
+    "version": "19.0.0",
+    "publishedAt": "2026-12-10T11:46:20Z",
+    "nugetUrl": "https://www.nuget.org/packages/Jumoo.TranslationManager.Automate/19.0.0",
+    "githubUrl": "https://github.com/Jumoo/Jumoo.TranslationManager.Automate/releases/tag/v19.0.0",
+    "notes": "## What's Changed\n* Build and version from v17/main by @KevinJump in https://github.com/Jumoo/Jumoo.TranslationManager.Automate/pull/14\n* Build on demand, nightly and for Dependabot only by @KevinJump in https://github.com/Jumoo/Jumoo.TranslationManager.Automate/pull/17\n* Bump coverlet.collector and Microsoft.NET.Test.Sdk by @dependabot[bot] in https://github.com/Jumoo/Jumoo.TranslationManager.Automate/pull/15\n* Ignore Clean major updates in dependabot by @KevinJump in https://github.com/Jumoo/Jumoo.TranslationManager.Automate/pull/18\n* Bump the nuget-dependencies group with 1 update by @dependabot[bot] in https://github.com/Jumoo/Jumoo.TranslationManager.Automate/pull/19\n* Umbraco 19: move to Umbraco 19 and .NET 11 by @KevinJump in https://github.com/Jumoo/Jumoo.TranslationManager.Automate/pull/20\n\n\n**Full Changelog**: https://github.com/Jumoo/Jumoo.TranslationManager.Automate/compare/v17.0.1...v19.0.0",
+    "prerelease": false,
+    "umbracoMajor": 19
+  },
+  {
     "package": "uSync.Engage",
     "title": "uSync Engage",
     "category": "uSync Addon",

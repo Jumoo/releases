@@ -5,6 +5,45 @@
     <link>https://releases.jumoo.co.uk/</link>
     <description>Latest NuGet package releases from Jumoo</description>
     <item>
+      <title>uSync Automate 19.0.0</title>
+      <link>https://github.com/Jumoo/uSync.Automate/releases/tag/v19.0.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/uSync.Automate/releases/tag/v19.0.0</guid>
+      <pubDate>Thu, 10 Dec 2026 11:48:52 GMT</pubDate>
+      <description><![CDATA[## What's Changed
+* Bump vite from 8.3.4 to 8.3.5 in /uSync.Automate/automate-client in the npm-dependencies group by @dependabot[bot] in https://github.com/Jumoo/uSync.Automate/pull/29
+* Bump vite from 8.3.5 to 8.3.6 in /uSync.Automate/automate-client in the npm-dependencies group by @dependabot[bot] in https://github.com/Jumoo/uSync.Automate/pull/30
+* Bump the nuget-dependencies group with 1 update by @dependabot[bot] in https://github.com/Jumoo/uSync.Automate/pull/31
+* Ignore Clean major updates in Dependabot by @henryjump in https://github.com/Jumoo/uSync.Automate/pull/33
+* Build and version from v17/main by @KevinJump in https://github.com/Jumoo/uSync.Automate/pull/36
+* Build on demand, scan CodeQL weekly, update Dependabot monthly by @KevinJump in https://github.com/Jumoo/uSync.Automate/pull/37
+* Bump vite from 8.3.6 to 8.3.8 in /uSync.Automate/automate-client in the npm-dependencies group across 1 directory by @dependabot[bot] in https://github.com/Jumoo/uSync.Automate/pull/34
+* Bump coverlet.collector from 10.1.0 to 10.1.1 by @dependabot[bot] in https://github.com/Jumoo/uSync.Automate/pull/35
+* Bump the nuget-dependencies group with 1 update by @dependabot[bot] in https://github.com/Jumoo/uSync.Automate/pull/39
+* Bump vite from 8.3.8 to 8.4.0 in /uSync.Automate/automate-client in the npm-dependencies group across 1 directory by @dependabot[bot] in https://github.com/Jumoo/uSync.Automate/pull/38
+* v19: move to Umbraco 19 / .NET 11 (19.0.0) by @KevinJump in https://github.com/Jumoo/uSync.Automate/pull/40
+
+## New Contributors
+* @henryjump made their first contribution in https://github.com/Jumoo/uSync.Automate/pull/33
+
+**Full Changelog**: https://github.com/Jumoo/uSync.Automate/compare/v17.0.1...v19.0.0]]></description>
+    </item>
+    <item>
+      <title>Translation Manager Automate 19.0.0</title>
+      <link>https://github.com/Jumoo/Jumoo.TranslationManager.Automate/releases/tag/v19.0.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.Automate/releases/tag/v19.0.0</guid>
+      <pubDate>Thu, 10 Dec 2026 11:46:20 GMT</pubDate>
+      <description><![CDATA[## What's Changed
+* Build and version from v17/main by @KevinJump in https://github.com/Jumoo/Jumoo.TranslationManager.Automate/pull/14
+* Build on demand, nightly and for Dependabot only by @KevinJump in https://github.com/Jumoo/Jumoo.TranslationManager.Automate/pull/17
+* Bump coverlet.collector and Microsoft.NET.Test.Sdk by @dependabot[bot] in https://github.com/Jumoo/Jumoo.TranslationManager.Automate/pull/15
+* Ignore Clean major updates in dependabot by @KevinJump in https://github.com/Jumoo/Jumoo.TranslationManager.Automate/pull/18
+* Bump the nuget-dependencies group with 1 update by @dependabot[bot] in https://github.com/Jumoo/Jumoo.TranslationManager.Automate/pull/19
+* Umbraco 19: move to Umbraco 19 and .NET 11 by @KevinJump in https://github.com/Jumoo/Jumoo.TranslationManager.Automate/pull/20
+
+
+**Full Changelog**: https://github.com/Jumoo/Jumoo.TranslationManager.Automate/compare/v17.0.1...v19.0.0]]></description>
+    </item>
+    <item>
       <title>uSync Engage 19.0.0</title>
       <link>https://github.com/Jumoo/uSync.Engage/releases/tag/v19.0.0</link>
       <guid isPermaLink="true">https://github.com/Jumoo/uSync.Engage/releases/tag/v19.0.0</guid>
@@ -1122,26 +1161,6 @@ The workflows that use it are in [usync-actions: docs/getting-started-deploy-cal
 
 - Backoffice client dependency updates (Vite, Prettier).
 
-]]></description>
-    </item>
-    <item>
-      <title>Jumoo.Processing 18.4.2</title>
-      <link>https://github.com/Jumoo/Jumoo.Processing/releases/tag/release/v18.4.2</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.Processing/releases/tag/release/v18.4.2</guid>
-      <pubDate>Mon, 23 Nov 2026 12:18:38 GMT</pubDate>
-      <description><![CDATA[### Changed
-
-- Depends on `Jumoo.Json` 18.0.4 (was 18.0.3).
-]]></description>
-    </item>
-    <item>
-      <title>Jumoo.Processing 17.6.2</title>
-      <link>https://github.com/Jumoo/Jumoo.Processing/releases/tag/release/v17.6.2</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.Processing/releases/tag/release/v17.6.2</guid>
-      <pubDate>Mon, 23 Nov 2026 12:18:37 GMT</pubDate>
-      <description><![CDATA[### Changed
-
-- Depends on `Jumoo.Json` 17.0.3 (was 17.0.2).
 ]]></description>
     </item>
   </channel>
