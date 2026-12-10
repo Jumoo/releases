@@ -28,6 +28,28 @@
 **Full Changelog**: https://github.com/Jumoo/uSync.Automate/compare/v17.0.1...v19.0.0]]></description>
     </item>
     <item>
+      <title>uSync AI 19.0.0</title>
+      <link>https://github.com/Jumoo/uSync.AI/releases/tag/v19.0.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/uSync.AI/releases/tag/v19.0.0</guid>
+      <pubDate>Thu, 10 Dec 2026 11:48:14 GMT</pubDate>
+      <description><![CDATA[## What's Changed
+* Bump the npm-dependencies group across 2 directories with 1 update by @dependabot[bot] in https://github.com/Jumoo/uSync.AI/pull/28
+* Bump the npm-dependencies group across 2 directories with 1 update by @dependabot[bot] in https://github.com/Jumoo/uSync.AI/pull/29
+* Bump the nuget-dependencies group with 1 update by @dependabot[bot] in https://github.com/Jumoo/uSync.AI/pull/30
+* Ignore Clean major updates in Dependabot by @henryjump in https://github.com/Jumoo/uSync.AI/pull/32
+* Build on demand, scan CodeQL weekly, update Dependabot monthly by @KevinJump in https://github.com/Jumoo/uSync.AI/pull/35
+* Bump the npm-dependencies group across 2 directories with 1 update by @dependabot[bot] in https://github.com/Jumoo/uSync.AI/pull/33
+* Bump coverlet.collector from 10.1.0 to 10.1.1 by @dependabot[bot] in https://github.com/Jumoo/uSync.AI/pull/34
+* Bump the nuget-dependencies group with 1 update by @dependabot[bot] in https://github.com/Jumoo/uSync.AI/pull/37
+* Bump the npm-dependencies group across 2 directories with 1 update by @dependabot[bot] in https://github.com/Jumoo/uSync.AI/pull/36
+* Umbraco 19: move to Umbraco 19.0.0 and .NET 11 by @KevinJump in https://github.com/Jumoo/uSync.AI/pull/38
+
+## New Contributors
+* @henryjump made their first contribution in https://github.com/Jumoo/uSync.AI/pull/32
+
+**Full Changelog**: https://github.com/Jumoo/uSync.AI/compare/v17.0.1...v19.0.0]]></description>
+    </item>
+    <item>
       <title>Translation Manager Automate 19.0.0</title>
       <link>https://github.com/Jumoo/Jumoo.TranslationManager.Automate/releases/tag/v19.0.0</link>
       <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.Automate/releases/tag/v19.0.0</guid>
@@ -1135,27 +1157,6 @@ The workflows that use it are in [usync-actions: docs/getting-started-deploy-cal
   key the settings screen and the connector use, so the toggle shows its saved value instead of
   always showing off. Settings saved under the old `useGlossaries` key are still read (also in
   17.1.2).
-
-### Changed
-
-- Backoffice client dependency updates (Vite, Prettier).
-
-]]></description>
-    </item>
-    <item>
-      <title>DeepL Connector 18.2.2</title>
-      <link>https://github.com/Jumoo/Jumoo.TranslationManager.Connector.DeepL/releases/tag/v18.2.2</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.Connector.DeepL/releases/tag/v18.2.2</guid>
-      <pubDate>Mon, 23 Nov 2026 14:21:44 GMT</pubDate>
-      <description><![CDATA[
-### Fixed
-
-- Map glossaries and the advanced settings (model type, tag handling version, outline detection,
-  preserve formatting, ignore, splitting and non-splitting tags) now load on the config page.
-  They were saved but never returned, so the page showed defaults and the next save removed them
-  (also in 17.4.2).
-- Ignore tags and non-splitting tags were swapped when building the DeepL request.
-- Upgrading from v13: a stored `mapGlossary` value is honoured when `mapGlossaries` isn't set.
 
 ### Changed
 

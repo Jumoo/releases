@@ -13,6 +13,19 @@
     "umbracoMajor": 19
   },
   {
+    "package": "uSync.AI",
+    "title": "uSync AI",
+    "category": "uSync Addon",
+    "repo": "Jumoo/uSync.AI",
+    "version": "19.0.0",
+    "publishedAt": "2026-12-10T11:48:14Z",
+    "nugetUrl": "https://www.nuget.org/packages/uSync.AI/19.0.0",
+    "githubUrl": "https://github.com/Jumoo/uSync.AI/releases/tag/v19.0.0",
+    "notes": "## What's Changed\n* Bump the npm-dependencies group across 2 directories with 1 update by @dependabot[bot] in https://github.com/Jumoo/uSync.AI/pull/28\n* Bump the npm-dependencies group across 2 directories with 1 update by @dependabot[bot] in https://github.com/Jumoo/uSync.AI/pull/29\n* Bump the nuget-dependencies group with 1 update by @dependabot[bot] in https://github.com/Jumoo/uSync.AI/pull/30\n* Ignore Clean major updates in Dependabot by @henryjump in https://github.com/Jumoo/uSync.AI/pull/32\n* Build on demand, scan CodeQL weekly, update Dependabot monthly by @KevinJump in https://github.com/Jumoo/uSync.AI/pull/35\n* Bump the npm-dependencies group across 2 directories with 1 update by @dependabot[bot] in https://github.com/Jumoo/uSync.AI/pull/33\n* Bump coverlet.collector from 10.1.0 to 10.1.1 by @dependabot[bot] in https://github.com/Jumoo/uSync.AI/pull/34\n* Bump the nuget-dependencies group with 1 update by @dependabot[bot] in https://github.com/Jumoo/uSync.AI/pull/37\n* Bump the npm-dependencies group across 2 directories with 1 update by @dependabot[bot] in https://github.com/Jumoo/uSync.AI/pull/36\n* Umbraco 19: move to Umbraco 19.0.0 and .NET 11 by @KevinJump in https://github.com/Jumoo/uSync.AI/pull/38\n\n## New Contributors\n* @henryjump made their first contribution in https://github.com/Jumoo/uSync.AI/pull/32\n\n**Full Changelog**: https://github.com/Jumoo/uSync.AI/compare/v17.0.1...v19.0.0",
+    "prerelease": false,
+    "umbracoMajor": 19
+  },
+  {
     "package": "Jumoo.TranslationManager.Automate",
     "title": "Translation Manager Automate",
     "category": "uSync.Automate Extensions",
