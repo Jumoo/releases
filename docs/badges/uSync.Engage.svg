@@ -1,9 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="177" height="32" viewBox="0 0 177 32" role="img" aria-label="uSync.Engage: v17.1.1">
-<title>uSync.Engage: v17.1.1</title>
-<rect x="0.5" y="0.5" width="176" height="31" rx="6" fill="#0a0f1e" stroke="#1c2740"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="247" height="32" viewBox="0 0 247 32" role="img" aria-label="uSync.Engage: v17.1.1, v19.0.0">
+<title>uSync.Engage: v17.1.1, v19.0.0</title>
+<rect x="0.5" y="0.5" width="246" height="31" rx="6" fill="#0a0f1e" stroke="#1c2740"/>
 <g font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12">
 <text x="10" y="20.2" fill="#7d8eb5" textLength="87" lengthAdjust="spacingAndGlyphs">uSync.Engage</text>
 <rect x="106.5" y="6.5" width="64" height="19" rx="4" fill="#101830" stroke="#3ddc97"/>
 <text x="113" y="20.2" fill="#3ddc97" font-weight="bold" textLength="51" lengthAdjust="spacingAndGlyphs">v17.1.1</text>
+<rect x="176.5" y="6.5" width="64" height="19" rx="4" fill="#101830" stroke="#3ddc97"/>
+<text x="183" y="20.2" fill="#3ddc97" font-weight="bold" textLength="51" lengthAdjust="spacingAndGlyphs">v19.0.0</text>
 </g>
 </svg>

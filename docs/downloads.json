@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T11:50:50.878Z",
+  "generatedAt": "2026-12-10T11:53:22.064Z",
   "packages": [
     {
       "package": "uSync",
@@ -2193,6 +2193,10 @@
         {
           "version": "17.1.1",
           "downloads": 109
+        },
+        {
+          "version": "19.0.0",
+          "downloads": 0
         }
       ]
     },

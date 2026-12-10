@@ -5,6 +5,20 @@
     <link>https://releases.jumoo.co.uk/</link>
     <description>Latest NuGet package releases from Jumoo</description>
     <item>
+      <title>uSync Engage 19.0.0</title>
+      <link>https://github.com/Jumoo/uSync.Engage/releases/tag/v19.0.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/uSync.Engage/releases/tag/v19.0.0</guid>
+      <pubDate>Thu, 10 Dec 2026 11:43:45 GMT</pubDate>
+      <description><![CDATA[## What's Changed
+* Bump vite from 8.3.8 to 8.4.0 in /src/uSync.Engage.Complete/Client in the npm-dependencies group across 1 directory by @dependabot[bot] in https://github.com/Jumoo/uSync.Engage/pull/10
+* Move to Umbraco 19, uSync 19 and Engage 19 by @KevinJump in https://github.com/Jumoo/uSync.Engage/pull/11
+
+## New Contributors
+* @dependabot[bot] made their first contribution in https://github.com/Jumoo/uSync.Engage/pull/10
+
+**Full Changelog**: https://github.com/Jumoo/uSync.Engage/compare/v17.1.1...v19.0.0]]></description>
+    </item>
+    <item>
       <title>UmbracoAI Connector 19.0.0</title>
       <link>https://github.com/Jumoo/Jumoo.TranslationManager.UmbracoAI/releases/tag/v19.0.0</link>
       <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.UmbracoAI/releases/tag/v19.0.0</guid>
@@ -1129,26 +1143,6 @@ The workflows that use it are in [usync-actions: docs/getting-started-deploy-cal
 
 - Depends on `Jumoo.Json` 17.0.3 (was 17.0.2).
 ]]></description>
-    </item>
-    <item>
-      <title>Maintenance Mode 18.2.4</title>
-      <link>https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/releases/tag/v18.2.4</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/releases/tag/v18.2.4</guid>
-      <pubDate>Mon, 23 Nov 2026 11:53:42 GMT</pubDate>
-      <description><![CDATA[## What's Changed
-* Bump the npm-dependencies group in /Our.Umbraco.MaintenanceMode.Client/maintenance-client with 2 updates by @dependabot[bot] in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/142
-* Build on demand and monthly Dependabot (#159) by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/143
-* Merge v17 into v18: build on demand, monthly Dependabot (#159) by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/145
-* Add the #159 build changes to dotnet-build.yml on v18 by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/147
-* Bump prettier from 3.10.0 to 3.10.1 in /Our.Umbraco.MaintenanceMode.Client/maintenance-client in the npm-dependencies group by @dependabot[bot] in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/144
-* Merge v17/main into v18/main (2026-11-18) by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/148
-* Fix maintenance mode saves on database mode by @josephheqj in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/151
-* Merge v17/main into v18/main (2026-11-23) by @henryjump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/152
-
-## New Contributors
-* @josephheqj made their first contribution in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/151
-
-**Full Changelog**: https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/compare/v18.2.3...v18.2.4]]></description>
     </item>
   </channel>
 </rss>
