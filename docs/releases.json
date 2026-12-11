@@ -1,5 +1,18 @@
 [
   {
+    "package": "uSync.Portal",
+    "title": "uSync Portal",
+    "category": "Other",
+    "repo": "Jumoo/uSync.Portal",
+    "version": "0.1.0-beta",
+    "publishedAt": "2026-12-11T10:47:57Z",
+    "nugetUrl": "https://www.nuget.org/packages/uSync.Portal/0.1.0-beta",
+    "githubUrl": "https://github.com/Jumoo/uSync.Portal/releases/tag/v0.1.0-beta",
+    "notes": "## What's Changed\n* Add a package readme and icon, and point the docs at nuget.org by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/23\n* Version nightlies from Version.props, now 0.1.1 by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/24\n* Move the docs to VitePress 2, clearing the vite and esbuild alerts by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/25\n* Move the nightly feed step from Getting started to CONTRIBUTING by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/26\n* Pin the template version in the install instructions by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/27\n* Let a GitHub Org rule added while running work, and bump Bcl.Cryptography by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/28\n* Add optional Role (Entra ID app roles) and Team (GitHub teams) access conditions by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/29\n* Add an Azure App Service hosting guide by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/30\n* Use letters-and-digits secret names in examples, so they work on App Service by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/31\n\n\n**Full Changelog**: https://github.com/Jumoo/uSync.Portal/compare/v0.1.0-alpha...v0.1.0-beta",
+    "prerelease": true,
+    "umbracoMajor": 0
+  },
+  {
     "package": "uSync.Complete",
     "title": "uSync Complete",
     "category": "",

@@ -5,6 +5,25 @@
     <link>https://releases.jumoo.co.uk/</link>
     <description>Latest NuGet package releases from Jumoo</description>
     <item>
+      <title>uSync Portal 0.1.0-beta</title>
+      <link>https://github.com/Jumoo/uSync.Portal/releases/tag/v0.1.0-beta</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/uSync.Portal/releases/tag/v0.1.0-beta</guid>
+      <pubDate>Fri, 11 Dec 2026 10:47:57 GMT</pubDate>
+      <description><![CDATA[## What's Changed
+* Add a package readme and icon, and point the docs at nuget.org by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/23
+* Version nightlies from Version.props, now 0.1.1 by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/24
+* Move the docs to VitePress 2, clearing the vite and esbuild alerts by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/25
+* Move the nightly feed step from Getting started to CONTRIBUTING by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/26
+* Pin the template version in the install instructions by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/27
+* Let a GitHub Org rule added while running work, and bump Bcl.Cryptography by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/28
+* Add optional Role (Entra ID app roles) and Team (GitHub teams) access conditions by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/29
+* Add an Azure App Service hosting guide by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/30
+* Use letters-and-digits secret names in examples, so they work on App Service by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/31
+
+
+**Full Changelog**: https://github.com/Jumoo/uSync.Portal/compare/v0.1.0-alpha...v0.1.0-beta]]></description>
+    </item>
+    <item>
       <title>uSync Complete 13.4.0</title>
       <link>https://github.com/Jumoo/uSync.Complete.Issues/releases</link>
       <guid isPermaLink="true">https://github.com/Jumoo/uSync.Complete.Issues/releases</guid>
@@ -1151,18 +1170,6 @@ The workflows that use it are in [usync-actions: docs/getting-started-deploy-cal
 
 **Full Changelog**: https://github.com/Jumoo/uSync.CommandLine/compare/v17.2.0...v17.2.1
 ]]></description>
-    </item>
-    <item>
-      <title>uSync 18.3.3</title>
-      <link>https://github.com/Jumoo/uSync/releases/tag/v18.3.3</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/uSync/releases/tag/v18.3.3</guid>
-      <pubDate>Tue, 24 Nov 2026 14:43:24 GMT</pubDate>
-      <description><![CDATA[## What's Changed
-* Skip the management API services when the back office is off by @KevinJump in https://github.com/KevinJump/uSync/pull/1296
-* Update changelog for v18.3.3 release by @KevinJump in https://github.com/KevinJump/uSync/pull/1298
-
-
-**Full Changelog**: https://github.com/KevinJump/uSync/compare/v18.3.2...v18.3.3]]></description>
     </item>
   </channel>
 </rss>
