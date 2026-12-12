@@ -1,7 +1,7 @@
 const mainEl = document.getElementById("activity-main");
 const statusEl = document.getElementById("status");
 
-const ENGAGEMENT_COLORS = { issuesOpened: "#5b9dff", issuesClosed: "#e8a94b", prsMerged: "#3ddc97", commits: "#9d7bff" };
+const ENGAGEMENT_COLORS = { issuesOpened: BRAND_COLORS.orange, issuesClosed: BRAND_COLORS.slate, prsMerged: BRAND_COLORS.green, commits: BRAND_COLORS.blue };
 
 function monthKey(date) {
   const d = new Date(date);

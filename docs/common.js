@@ -1,3 +1,16 @@
+// Chart colours from the Jumoo palette, mid-tones that read on both the
+// light and the dark theme. Supported versions are green, the security phase
+// brand orange, as on the packages page.
+const BRAND_COLORS = {
+  blue: "#2f6fe4",
+  orange: "#e8590c",
+  green: "#2e9a5c",
+  violet: "#7b5bd6",
+  rose: "#d6336c",
+  slate: "#7e8ca2",
+};
+const BRAND_SERIES = [BRAND_COLORS.blue, BRAND_COLORS.orange, BRAND_COLORS.green, BRAND_COLORS.violet, BRAND_COLORS.rose, BRAND_COLORS.slate];
+
 // Shared helpers used by both the homepage (app.js) and the
 // per-package page (package.js).
 
