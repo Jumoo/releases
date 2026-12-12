@@ -28,9 +28,9 @@
       <guid isPermaLink="true">https://github.com/Jumoo/uSync/releases/tag/v19.0.1</guid>
       <pubDate>Sat, 12 Dec 2026 07:21:31 GMT</pubDate>
       <description><![CDATA[## Summary
-- Zip upload (Import from file) now needs admin access, the same as zip download. Non-admin users no longer see the File import/export buttons, which would only return a 403.
 - Clearing uSync history is now a POST request rather than a GET.
 - Repository links in the package and README point at [Jumoo/uSync](https://github.com/Jumoo/uSync).
+- Zip upload (Import from file) Non-admin users no longer see the File import/export buttons, which would only return a 403.
 - Dependency updates.
 
 ## What's Changed
