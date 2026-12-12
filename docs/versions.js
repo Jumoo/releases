@@ -14,11 +14,11 @@ function renderVersionGroup(group, eol) {
   nameEl.textContent = group.title;
   el.appendChild(nameEl);
 
+  const phaseOf = majorPhase(group.releases, eol);
   const chips = document.createElement("div");
   chips.className = "version-chips";
   for (const r of majors) {
-    const supported = isMajorSupported(effectiveMajor(r), eol);
-    chips.appendChild(renderVersionChip(r, supported));
+    chips.appendChild(renderVersionChip(r, phaseOf(effectiveMajor(r))));
   }
   el.appendChild(chips);
 

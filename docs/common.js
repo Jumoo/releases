@@ -69,13 +69,16 @@ function releaseAnchorId(version) {
   return `v${version}`;
 }
 
-function renderVersionChip(release, supported) {
+// `phase` is "active", "security" or "eol", from majorPhase.
+function renderVersionChip(release, phase) {
   const el = document.createElement("a");
   el.className = "version-chip";
-  if (!supported) el.className += " version-chip-eol";
+  if (phase === "eol") el.className += " version-chip-eol";
+  else if (phase === "security") el.className += " version-chip-security";
   else if (release.prerelease) el.className += " version-chip-pre";
   el.href = `package.html?name=${encodeURIComponent(release.package)}#${releaseAnchorId(release.version)}`;
-  el.title = `${release.version} — ${formatDate(release.publishedAt)}${supported ? "" : " (end of life)"}`;
+  const note = { eol: " (end of life)", security: " (security fixes only)" }[phase] ?? "";
+  el.title = `${release.version} — ${formatDate(release.publishedAt)}${note}`;
   el.textContent = `v${release.version}`;
   return el;
 }
@@ -247,6 +250,39 @@ function isMajorSupported(major, eol) {
   return new Date(entry.eol).getTime() >= Date.now();
 }
 
+// A supported major is in Umbraco's security phase (only security issues
+// fixed) once eol.json's "security" date for it has passed.
+function isMajorInSecurityPhase(major, eol) {
+  const entry = eol[String(major)];
+  return Boolean(entry?.security) && new Date(entry.security).getTime() <= Date.now();
+}
+
+// Returns major -> "active" | "security" | "eol" for one package's releases.
+// A standalone package's newest major is always active (see majorSupport).
+function majorPhase(packageReleases, eol) {
+  const isSupported = majorSupport(packageReleases, eol);
+  const newest = packageReleases.some((r) => r.standalone)
+    ? Math.max(...packageReleases.map(effectiveMajor))
+    : null;
+  return (major) => {
+    if (!isSupported(major)) return "eol";
+    if (major !== newest && isMajorInSecurityPhase(major, eol)) return "security";
+    return "active";
+  };
+}
+
+// Returns major -> supported? for one package's releases, from Umbraco's
+// dates in eol.json. A standalone package (no Umbraco dependency, e.g.
+// uSync.Portal; fetch-releases.mjs marks these) has no support lifecycle of
+// its own yet, so its newest major always counts as supported too.
+// scripts/build-badges.mjs has a copy; keep the two in step.
+function majorSupport(packageReleases, eol) {
+  const newest = packageReleases.some((r) => r.standalone)
+    ? Math.max(...packageReleases.map(effectiveMajor))
+    : null;
+  return (major) => major === newest || isMajorSupported(major, eol);
+}
+
 // Buckets package groups (from groupByPackage) by category. Order is:
 // 1. the uncategorized bucket (empty category) always first, no heading;
 // 2. categories listed in `order` (see fetchCategoryOrder), in that order;
@@ -271,4 +307,49 @@ function groupByCategory(packageGroups, order = []) {
     if (rankDiff !== 0) return rankDiff;
     return new Date(b.packages[0].latest.publishedAt) - new Date(a.packages[0].latest.publishedAt);
   });
+}
+
+// Downloads per week for the last `trendWeeks` weeks, oldest first, from the
+// daily running totals in downloads-history.json. A copy of weeklyDownloads in
+// scripts/build-badges.mjs, which draws the download badges; keep the two in
+// step. NuGet's counts sometimes stall for days and then catch up in one jump,
+// so a stall, its catch-up and any stall straight after are one stretch, its
+// downloads spread evenly across it. A day missing from the log counts as flat.
+function weeklyDownloads(rows, trendWeeks = 12) {
+  const day = 24 * 60 * 60 * 1000;
+  const totals = new Map(rows.map((r) => [r.date, r.totalDownloads]));
+  const dates = [...totals.keys()].sort();
+  if (dates.length < 2) return [];
+
+  const daily = [];
+  let prev = totals.get(dates[0]);
+  let stretchStart = null;
+  let stretchSum = 0;
+  let caughtUp = false;
+  const last = new Date(dates[dates.length - 1]).getTime();
+  for (let t = new Date(dates[0]).getTime() + day; t <= last; t += day) {
+    const total = totals.get(new Date(t).toISOString().slice(0, 10)) ?? prev;
+    const diff = Math.max(0, total - prev);
+    prev = total;
+
+    if (diff > 0 && (stretchStart === null || caughtUp)) {
+      stretchStart = null;
+      stretchSum = 0;
+      caughtUp = false;
+      daily.push(diff);
+      continue;
+    }
+    if (stretchStart === null) stretchStart = daily.length;
+    daily.push(0);
+    stretchSum += diff;
+    caughtUp = diff > 0;
+    const share = stretchSum / (daily.length - stretchStart);
+    for (let i = stretchStart; i < daily.length; i++) daily[i] = share;
+  }
+
+  const weeks = [];
+  for (let end = daily.length; end >= 7 && weeks.length < trendWeeks; end -= 7) {
+    weeks.unshift(Math.round(daily.slice(end - 7, end).reduce((a, b) => a + b, 0)));
+  }
+  return weeks;
 }

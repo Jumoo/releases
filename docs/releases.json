@@ -10,7 +10,8 @@
     "githubUrl": "https://github.com/Jumoo/uSync.Portal/releases/tag/v0.1.1-beta",
     "notes": "## What's Changed\n* Say the portal is in beta, and install the 0.1.0-beta template by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/32\n* Document running the portal as a container on App Service by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/33\n* Add a ready-made Docker image and compose file by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/34\n* Show the sign-in settings as environment variables by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/35\n* Say the portal needs no database, and what it does keep by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/36\n\n\n**Full Changelog**: https://github.com/Jumoo/uSync.Portal/compare/v0.1.0-beta...v0.1.1-beta",
     "prerelease": true,
-    "umbracoMajor": 0
+    "umbracoMajor": 0,
+    "standalone": true
   },
   {
     "package": "uSync.Portal",
@@ -23,7 +24,8 @@
     "githubUrl": "https://github.com/Jumoo/uSync.Portal/releases/tag/v0.1.0-beta",
     "notes": "## What's Changed\n* Add a package readme and icon, and point the docs at nuget.org by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/23\n* Version nightlies from Version.props, now 0.1.1 by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/24\n* Move the docs to VitePress 2, clearing the vite and esbuild alerts by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/25\n* Move the nightly feed step from Getting started to CONTRIBUTING by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/26\n* Pin the template version in the install instructions by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/27\n* Let a GitHub Org rule added while running work, and bump Bcl.Cryptography by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/28\n* Add optional Role (Entra ID app roles) and Team (GitHub teams) access conditions by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/29\n* Add an Azure App Service hosting guide by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/30\n* Use letters-and-digits secret names in examples, so they work on App Service by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/31\n\n\n**Full Changelog**: https://github.com/Jumoo/uSync.Portal/compare/v0.1.0-alpha...v0.1.0-beta",
     "prerelease": true,
-    "umbracoMajor": 0
+    "umbracoMajor": 0,
+    "standalone": true
   },
   {
     "package": "uSync.Complete",
@@ -400,7 +402,8 @@
     "githubUrl": "https://github.com/Jumoo/uSync.Portal/releases/tag/v0.1.0-alpha",
     "notes": "## What's Changed\n* Add IIS start/stop component, with components shipping their own client files by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/1\n* Move the Publisher view into the Publisher component by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/2\n* Trim the README to an intro and setup steps by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/3\n* Add the uSync logo and an about box to the header by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/4\n* Support any number of sign-in providers, with access rules by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/5\n* Document sign-in providers and access rules in the README by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/6\n* Install the portal from NuGet with a dotnet new template by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/7\n* Add a landing page with a card per site by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/9\n* Start template sites on HTTPS and require HTTPS outside Development by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/8\n* Security review: fixes and findings by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/10\n* Fix stale hashed bundles breaking the Client build by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/12\n* Add a uSync component: report, import and export by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/11\n* Tidy the portal views, add branding and settings schemas by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/13\n* Add site types so the portal can manage sites other than Umbraco by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/14\n* Add site agent packages for Umbraco deployment info by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/15\n* Add prerelease and release workflows by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/16\n* Add standalone docs, community files and a short README by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/17\n* Build the docs as a VitePress site in the Jumoo brand by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/18\n* Make the docs' Experimental notice a full-width banner by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/19\n* License under MPL-2.0 and tidy internal details before going public by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/20\n* Serve the docs from the root of portal.jumoo.co.uk by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/21\n* Run npm ci once per build, not once per front-end project by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/22\n\n## New Contributors\n* @KevinJump made their first contribution in https://github.com/Jumoo/uSync.Portal/pull/1\n\n**Full Changelog**: https://github.com/Jumoo/uSync.Portal/commits/v0.1.0-alpha",
     "prerelease": true,
-    "umbracoMajor": 0
+    "umbracoMajor": 0,
+    "standalone": true
   },
   {
     "package": "Jumoo.TranslationManager.AI",
@@ -647,7 +650,8 @@
     "githubUrl": "https://github.com/Jumoo/uSync.CommandLine/releases/tag/v17.3.0",
     "notes": "## What's Changed\n* Deploy commands: server-status, package-migrations, log-errors, cache-status, healthcheck-run-all by @KevinJump in https://github.com/Jumoo/uSync.CommandLine/pull/28\n* Diagnostic commands: server-troubleshoot, redirects-list, webhook-list, index health by @KevinJump in https://github.com/Jumoo/uSync.CommandLine/pull/29\n* Content checks: content-urls and recyclebin-list by @KevinJump in https://github.com/Jumoo/uSync.CommandLine/pull/30\n* Offline file commands: files-diff, files-find, files-clean by @KevinJump in https://github.com/Jumoo/uSync.CommandLine/pull/31\n* config-check and --json output for the list commands by @KevinJump in https://github.com/Jumoo/uSync.CommandLine/pull/32\n* --json for the new list commands by @KevinJump in https://github.com/Jumoo/uSync.CommandLine/pull/33\n* Rename uSync.Files to uSync.FolderChecks by @KevinJump in https://github.com/Jumoo/uSync.CommandLine/pull/34\n\n\n**Full Changelog**: https://github.com/Jumoo/uSync.CommandLine/compare/v17.2.1...v17.3.0",
     "prerelease": false,
-    "umbracoMajor": 17
+    "umbracoMajor": 17,
+    "standalone": true
   },
   {
     "package": "uSync.Cli",
@@ -660,7 +664,8 @@
     "githubUrl": "https://github.com/Jumoo/uSync.CommandLine/releases/tag/v17.2.1",
     "notes": "## New\n* **uSync.Command.Notify**, a new package for the site. It adds a \"uSync Site Started\" webhook event that fires once per new build, with a GitHub `repository_dispatch` shaped payload. A deploy pipeline can stop after the deploy and run the import when the site says it's up, instead of a runner waiting for the restart.\n* The webhook can name a token (`uSync-Notify-Token` header) and the package adds it as the `Authorization` header when it sends, from `uSync:Notify:Secrets` on the site. The token stays out of the database, the uSync files and the webhook log, and is only sent to hosts in `uSync:Notify:AllowedHosts` (default `api.github.com`).\n* `files-webhook --repo owner/name` writes the webhook into your uSync folder, so it ships with the rest of your settings.\n\nThe workflows that use it are in [usync-actions: docs/getting-started-deploy-callback.md](https://github.com/Jumoo/usync-actions/blob/main/docs/getting-started-deploy-callback.md).\n\n**Full Changelog**: https://github.com/Jumoo/uSync.CommandLine/compare/v17.2.0...v17.2.1\n",
     "prerelease": false,
-    "umbracoMajor": 17
+    "umbracoMajor": 17,
+    "standalone": true
   },
   {
     "package": "uSync",
@@ -686,7 +691,8 @@
     "githubUrl": "https://github.com/Jumoo/uSync.CommandLine/releases/tag/v17.2.0",
     "notes": "## New\n* `files-verify` checks a uSync folder before you import it: invalid XML, merge conflict markers, duplicate keys, alias clashes, broken references and unknown files.\n* `usync-report` reports what an import would change without running it. On GitHub Actions it also writes a step summary.\n* `usync-ping --timeout` waits for a site to come up.\n* The server and credentials can now come from environment variables, so they don't have to be on the command line.\n\n## Changed\n* `healthcheck-group-check` now exits with 1 when the results contain errors. A pipeline step that ran it will now fail on those errors.\n* `usync-ping` fails straight away when the site rejects the credentials, instead of retrying until the timeout.\n* Errors print as one line rather than a stack trace. Set `USYNC_DEBUG` to get the full trace.\n* The tool rolls forward to newer .NET runtimes.\n\n## What's Changed\n* Build on demand, scan CodeQL weekly, update Dependabot monthly by @KevinJump in https://github.com/Jumoo/uSync.CommandLine/pull/25\n* Pipeline commands: files-verify, usync-report, env-var credentials, clean errors by @KevinJump in https://github.com/Jumoo/uSync.CommandLine/pull/26\n\n**Full Changelog**: https://github.com/Jumoo/uSync.CommandLine/compare/v17.1.1...v17.2.0\n",
     "prerelease": false,
-    "umbracoMajor": 17
+    "umbracoMajor": 17,
+    "standalone": true
   },
   {
     "package": "Jumoo.TranslationManager.Google",
@@ -1037,7 +1043,8 @@
     "githubUrl": "https://github.com/Jumoo/uSync.CommandLine/releases/tag/v17.1.1",
     "notes": "## What's Changed\n* Follow background runs instead of exiting by @KevinJump in https://github.com/Jumoo/uSync.CommandLine/pull/24\n\n\n**Full Changelog**: https://github.com/Jumoo/uSync.CommandLine/compare/v17.1.0...v17.1.1",
     "prerelease": false,
-    "umbracoMajor": 17
+    "umbracoMajor": 17,
+    "standalone": true
   },
   {
     "package": "uSync.Umbraco.Commerce",
@@ -1232,7 +1239,8 @@
     "githubUrl": "https://github.com/Jumoo/uSync.CommandLine/releases/tag/v17.1.0",
     "notes": "## What's Changed\n* Fix usync-ping last attempt result and readme ping example by @KevinJump in https://github.com/Jumoo/uSync.CommandLine/pull/22\n* Report progress and failures from usync-import/export, update packages by @KevinJump in https://github.com/Jumoo/uSync.CommandLine/pull/23\n\n\n**Full Changelog**: https://github.com/Jumoo/uSync.CommandLine/compare/v17.0.0...v17.1.0",
     "prerelease": false,
-    "umbracoMajor": 17
+    "umbracoMajor": 17,
+    "standalone": true
   },
   {
     "package": "uSync.Complete",
@@ -3481,7 +3489,8 @@
     "githubUrl": "https://github.com/Jumoo/uSync.CommandLine/releases/tag/v17.0.0",
     "notes": "## What's Changed\n* add setup package. by @KevinJump in https://github.com/Jumoo/uSync.CommandLine/pull/13\n* if the server url isn't passed in the parameters, look in config, to see if you can find it. by @KevinJump in https://github.com/Jumoo/uSync.CommandLine/pull/12\n* Migrate to Umbraco/uSync v17 (net10.0) by @KevinJump in https://github.com/Jumoo/uSync.CommandLine/pull/16\n* Sync v16/main into v17/main by @KevinJump in https://github.com/Jumoo/uSync.CommandLine/pull/17\n* Add dependabot config by @KevinJump in https://github.com/Jumoo/uSync.CommandLine/pull/18\n\n\n**Full Changelog**: https://github.com/Jumoo/uSync.CommandLine/compare/v16.0.0...v17.0.0",
     "prerelease": false,
-    "umbracoMajor": 17
+    "umbracoMajor": 17,
+    "standalone": true
   },
   {
     "package": "Umbraco.Community.PowerToys",
@@ -7030,7 +7039,8 @@
     "githubUrl": "https://github.com/Jumoo/uSync.CommandLine/releases",
     "notes": null,
     "prerelease": false,
-    "umbracoMajor": 16
+    "umbracoMajor": 16,
+    "standalone": true
   },
   {
     "package": "Jumoo.Processing",
@@ -8200,7 +8210,8 @@
     "githubUrl": "https://github.com/Jumoo/uSync.CommandLine/releases/tag/v16.0.0",
     "notes": "This is the v16 release of the uSync.CommandLine tool which lets you send commands to Umbraco from a terminal.\r\n\r\n# What's new\r\n- Support for v16 (some changes to hubs, and callbacks).\r\n\r\nSee the [readme](https://github.com/Jumoo/uSync.CommandLine/blob/v16/main/readme.md) for usage !\r\n\r\n",
     "prerelease": false,
-    "umbracoMajor": 16
+    "umbracoMajor": 16,
+    "standalone": true
   },
   {
     "package": "uSync.Forms",
@@ -8863,7 +8874,8 @@
     "githubUrl": "https://github.com/Jumoo/uSync.CommandLine/releases",
     "notes": null,
     "prerelease": true,
-    "umbracoMajor": 15
+    "umbracoMajor": 15,
+    "standalone": true
   },
   {
     "package": "uSync.Complete",
@@ -8902,7 +8914,8 @@
     "githubUrl": "https://github.com/Jumoo/uSync.CommandLine/releases",
     "notes": null,
     "prerelease": true,
-    "umbracoMajor": 15
+    "umbracoMajor": 15,
+    "standalone": true
   },
   {
     "package": "uSync.Complete",
@@ -9526,7 +9539,8 @@
     "githubUrl": "https://github.com/Jumoo/uSync.CommandLine/releases",
     "notes": null,
     "prerelease": true,
-    "umbracoMajor": 15
+    "umbracoMajor": 15,
+    "standalone": true
   },
   {
     "package": "uSync.Complete",
@@ -11658,7 +11672,8 @@
     "githubUrl": "https://github.com/Jumoo/uSync.CommandLine/releases",
     "notes": null,
     "prerelease": false,
-    "umbracoMajor": 13
+    "umbracoMajor": 13,
+    "standalone": true
   },
   {
     "package": "uSync.Forms",
@@ -15987,7 +16002,8 @@
     "githubUrl": "https://github.com/Jumoo/uSync.CommandLine/releases",
     "notes": null,
     "prerelease": false,
-    "umbracoMajor": 10
+    "umbracoMajor": 10,
+    "standalone": true
   },
   {
     "package": "uSync.Migrations",
@@ -16052,7 +16068,8 @@
     "githubUrl": "https://github.com/Jumoo/uSync.CommandLine/releases",
     "notes": null,
     "prerelease": false,
-    "umbracoMajor": 10
+    "umbracoMajor": 10,
+    "standalone": true
   },
   {
     "package": "uSync.Cli",
@@ -16065,7 +16082,8 @@
     "githubUrl": "https://github.com/Jumoo/uSync.CommandLine/releases",
     "notes": null,
     "prerelease": false,
-    "umbracoMajor": 10
+    "umbracoMajor": 10,
+    "standalone": true
   },
   {
     "package": "uSync.Cli",
@@ -16078,7 +16096,8 @@
     "githubUrl": "https://github.com/Jumoo/uSync.CommandLine/releases",
     "notes": null,
     "prerelease": false,
-    "umbracoMajor": 10
+    "umbracoMajor": 10,
+    "standalone": true
   },
   {
     "package": "Jumoo.TranslationManager.GlobalLink",
@@ -16975,7 +16994,8 @@
     "githubUrl": "https://github.com/Jumoo/uSync.CommandLine/releases",
     "notes": null,
     "prerelease": false,
-    "umbracoMajor": 10
+    "umbracoMajor": 10,
+    "standalone": true
   },
   {
     "package": "Jumoo.TranslationManager.CrowdIn",

@@ -330,8 +330,61 @@ function resolveUmbracoMajors(releases, packages) {
 
   for (const r of releases) {
     r.umbracoMajor = resolve(r, 0);
+  }
+}
+
+// Marks every release of a package that has never depended on Umbraco (e.g.
+// uSync.Portal, an app in its own right, or the uSync.Cli tool) with
+// `standalone: true`. Those packages have no support lifecycle of their own,
+// so the site always treats their newest major as supported.
+//
+// A package counts as on Umbraco when any release depends on an Umbraco.*
+// or UmbracoCms.* package, on a tracked package that is, or on one of our own
+// untracked sub-packages that is. The connectors only reach Umbraco through
+// Jumoo.TranslationManager.Core, so those sub-packages are fetched from NuGet
+// and followed. Run before the dependencies are dropped.
+async function markStandalone(releases, packages) {
+  const trackedIds = new Set(packages.map((p) => p.nugetId.toLowerCase()));
+  const ownPrefixes = new Set([...trackedIds].map((id) => `${id.split(".")[0]}.`));
+  const isUmbraco = (id) => id.startsWith("umbraco");
+  const isOwnSubPackage = (id) => !trackedIds.has(id) && [...ownPrefixes].some((p) => id.startsWith(p));
+
+  const depsOf = new Map(); // package id -> Set of dependency ids, all versions
+  for (const r of releases) {
+    const key = r.package.toLowerCase();
+    if (!depsOf.has(key)) depsOf.set(key, new Set());
+    for (const d of r.dependencies ?? []) depsOf.get(key).add(d.id.toLowerCase());
+  }
+
+  // Fetch our own sub-packages' dependencies, and theirs, until none are new.
+  let pending = [...depsOf.values()].flatMap((deps) => [...deps]).filter(isOwnSubPackage);
+  while (pending.length > 0) {
+    const ids = [...new Set(pending)].filter((id) => !depsOf.has(id));
+    pending = [];
+    for (const id of ids) {
+      const deps = new Set((await fetchNugetVersionsForId(id)).flatMap((v) => v.dependencies.map((d) => d.id.toLowerCase())));
+      depsOf.set(id, deps);
+      pending.push(...[...deps].filter(isOwnSubPackage));
+    }
+  }
+
+  const linked = new Set([...depsOf].filter(([, deps]) => [...deps].some(isUmbraco)).map(([id]) => id));
+  let grew = true;
+  while (grew) {
+    grew = false;
+    for (const [id, deps] of depsOf) {
+      if (linked.has(id) || ![...deps].some((d) => linked.has(d))) continue;
+      linked.add(id);
+      grew = true;
+    }
+  }
+
+  for (const r of releases) {
+    if (!linked.has(r.package.toLowerCase())) r.standalone = true;
     delete r.dependencies;
   }
+  const standalone = [...new Set(releases.filter((r) => r.standalone).map((r) => r.package))];
+  if (standalone.length > 0) console.log(`Standalone (no Umbraco dependency): ${standalone.join(", ")}`);
 }
 
 function toRssItem(release) {
@@ -530,6 +583,7 @@ async function main() {
   }
 
   resolveUmbracoMajors(all, packages);
+  await markStandalone(all, packages);
   all.sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt));
 
   const outJson = path.join(ROOT, "docs", "releases.json");

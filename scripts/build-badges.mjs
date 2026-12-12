@@ -8,7 +8,7 @@
 //
 // Reads docs/releases.json, docs/downloads.json, docs/downloads-history.json
 // and the support dates, so run it after `npm run fetch`. The version logic
-// mirrors highestPerMajor / isMajorSupported in docs/common.js, which is a
+// mirrors highestPerMajor / isMajorSupported / majorSupport in docs/common.js, which is a
 // browser script with no exports; keep the two in step.
 
 import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
@@ -29,6 +29,7 @@ const colours = {
   fg: "#c8d3e8",
   stable: "#3ddc97",
   pre: "#e8a94b",
+  security: "#9d7bff",
   eol: "#7d8eb5",
 };
 
@@ -83,24 +84,25 @@ function highestPerMajor(releases) {
 // Support end dates per major, from docs/lifecycle.json when it exists
 // (the shared jumoo.co.uk copy, which only lists current majors, so an
 // unlisted older major has ended) or else docs/eol.json (which lists every
-// major, so an unlisted one counts as supported).
+// major, so an unlisted one counts as supported). Security-phase start dates
+// come from eol.json either way: lifecycle.json doesn't carry them.
 async function loadSupport() {
+  const eolJson = await readJson("eol.json").catch(() => ({}));
+  const security = Object.fromEntries(
+    Object.entries(eolJson).filter(([m, v]) => /^\d+$/.test(m) && v?.security).map(([m, v]) => [m, v.security])
+  );
   try {
     const lifecycle = await readJson("lifecycle.json");
     const dates = Object.fromEntries(
       Object.entries(lifecycle.versions ?? {}).map(([m, v]) => [m, v.eolDate])
     );
-    return { dates, unlistedOlderEnded: true };
+    return { dates, security, unlistedOlderEnded: true };
   } catch {}
-  try {
-    const eol = await readJson("eol.json");
-    const dates = Object.fromEntries(
-      Object.entries(eol).filter(([m]) => /^\d+$/.test(m)).map(([m, v]) => [m, v?.eol])
-    );
-    return { dates, unlistedOlderEnded: false };
-  } catch {}
-  console.warn("No support dates found: every major counts as supported.");
-  return { dates: {}, unlistedOlderEnded: false };
+  const dates = Object.fromEntries(
+    Object.entries(eolJson).filter(([m]) => /^\d+$/.test(m)).map(([m, v]) => [m, v?.eol])
+  );
+  if (Object.keys(dates).length === 0) console.warn("No support dates found: every major counts as supported.");
+  return { dates, security, unlistedOlderEnded: false };
 }
 
 function isMajorSupported(major, { dates, unlistedOlderEnded }) {
@@ -111,14 +113,35 @@ function isMajorSupported(major, { dates, unlistedOlderEnded }) {
   return listed.length === 0 || major > Math.max(...listed);
 }
 
+// major -> supported? for one package. A standalone package (no Umbraco
+// dependency, e.g. uSync.Portal) has no support lifecycle of its own yet, so
+// its newest major always counts too. Mirrors majorSupport in docs/common.js.
+function majorSupport(releases, support) {
+  const newest = releases.some((r) => r.standalone) ? Math.max(...releases.map(effectiveMajor)) : null;
+  return (major) => major === newest || isMajorSupported(major, support);
+}
+
+// The chip colour for a supported major: purple once the major is in
+// Umbraco's security phase (a standalone package's newest major never is),
+// then amber for a prerelease, green otherwise. Mirrors majorPhase and
+// renderVersionChip in docs/common.js.
+function supportedColour(release, releases, support) {
+  const major = effectiveMajor(release);
+  const newestStandalone = releases.some((r) => r.standalone) && major === Math.max(...releases.map(effectiveMajor));
+  const date = support.security[String(major)];
+  if (!newestStandalone && date && new Date(date).getTime() <= Date.now()) return colours.security;
+  return release.prerelease ? colours.pre : colours.stable;
+}
+
 // Supported majors only: a long-lived package (uSync.Complete goes back to
 // v8) would otherwise make a badge too wide for a README. A package with no
 // supported major shows its newest release, greyed out.
 function versionChips(releases, eol) {
   const perMajor = highestPerMajor(releases);
-  const supported = perMajor.filter((r) => isMajorSupported(effectiveMajor(r), eol));
+  const isSupported = majorSupport(releases, eol);
+  const supported = perMajor.filter((r) => isSupported(effectiveMajor(r)));
   if (supported.length > 0) {
-    return supported.map((r) => chip(`v${r.version}`, r.prerelease ? colours.pre : colours.stable));
+    return supported.map((r) => chip(`v${r.version}`, supportedColour(r, releases, eol)));
   }
   const newest = perMajor[perMajor.length - 1];
   return newest ? [chip(`v${newest.version}`, colours.eol)] : [];
@@ -139,7 +162,8 @@ function formatCount(n) {
 // one jump, or stall again after a partial catch-up (uSync.Complete, October
 // 2026). So a stall, its catch-up and any stall straight after are one
 // stretch, its downloads spread evenly across it. A day missing from the log
-// counts as flat.
+// counts as flat. docs/common.js has a copy for the stats page; keep the two
+// in step.
 function weeklyDownloads(rows) {
   const totals = new Map(rows.map((r) => [r.date, r.totalDownloads]));
   const dates = [...totals.keys()].sort();

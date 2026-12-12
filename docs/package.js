@@ -30,8 +30,9 @@ async function loadPackage() {
     document.title = `${displayTitle} — Jumoo Releases`;
 
     versionsEl.innerHTML = "";
+    const phaseOf = majorPhase(packageReleases, eol);
     for (const r of highestPerMajor(packageReleases)) {
-      versionsEl.appendChild(renderVersionChip(r, isMajorSupported(effectiveMajor(r), eol)));
+      versionsEl.appendChild(renderVersionChip(r, phaseOf(effectiveMajor(r))));
     }
 
     feedEl.innerHTML = "";

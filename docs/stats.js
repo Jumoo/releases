@@ -161,32 +161,45 @@ function renderReleaseCadence(releases) {
 
 // --- Downloads per package -------------------------------------------------
 
+// Weekly downloads for the last 12 weeks, the same numbers the download
+// badges draw, with last week's count beside the line.
 function renderSparkline(container, packageId, history) {
-  const rows = history
-    .filter((h) => h.package === packageId)
-    .sort((a, b) => new Date(a.date) - new Date(b.date));
+  const rows = history.filter((h) => h.package === packageId);
+  const weeks = weeklyDownloads(rows);
 
-  if (rows.length < 2) {
-    const since = rows[0] ? formatDate(rows[0].date) : "today";
+  if (weeks.length < 3) {
+    const first = rows.map((r) => r.date).sort()[0];
     const note = document.createElement("span");
     note.className = "sparkline-placeholder";
-    note.textContent = `Collecting data since ${since}`;
+    note.textContent = `Collecting data since ${first ? formatDate(first) : "today"}`;
     container.appendChild(note);
     return;
   }
+
+  const row = document.createElement("div");
+  row.className = "sparkline-row";
+  container.appendChild(row);
 
   const canvas = document.createElement("canvas");
   canvas.className = "sparkline";
   canvas.width = 140;
   canvas.height = 32;
-  container.appendChild(canvas);
+  row.appendChild(canvas);
+
+  const label = document.createElement("span");
+  label.className = "sparkline-week";
+  label.textContent = `${weeks[weeks.length - 1].toLocaleString()}/wk`;
+  row.appendChild(label);
+
   new Chart(canvas, {
     type: "line",
     data: {
-      labels: rows.map((r) => r.date),
+      labels: weeks.map((_, i) => i),
       datasets: [{
-        data: rows.map((r) => r.totalDownloads),
+        data: weeks,
         borderColor: "#3ddc97",
+        backgroundColor: "rgba(61, 220, 151, 0.15)",
+        fill: true,
         borderWidth: 1.5,
         pointRadius: 0,
         tension: 0.2,
@@ -195,13 +208,14 @@ function renderSparkline(container, packageId, history) {
     options: {
       responsive: false,
       plugins: { legend: { display: false }, tooltip: { enabled: false } },
-      scales: { x: { display: false }, y: { display: false } },
+      // From zero, so a small wobble doesn't look like a crash.
+      scales: { x: { display: false }, y: { display: false, beginAtZero: true } },
     },
   });
 }
 
 function renderDownloadsTable(downloads, history) {
-  const { details, body: el } = section("Downloads per package", "All-time cumulative NuGet downloads, not a live install count");
+  const { details, body: el } = section("Downloads per package", "All-time cumulative NuGet downloads, not a live install count. Trend is downloads per week over the last 12 weeks");
 
   if (downloads.packages.length === 0) {
     const p = document.createElement("p");
@@ -216,7 +230,7 @@ function renderDownloadsTable(downloads, history) {
   const table = document.createElement("table");
   table.className = "stats-table downloads-table";
   const tbody = document.createElement("tbody");
-  table.innerHTML = `<thead><tr><th>Package</th><th>Total downloads</th><th>Trend</th></tr></thead>`;
+  table.innerHTML = `<thead><tr><th>Package</th><th>Total downloads</th><th>Weekly trend</th></tr></thead>`;
   table.appendChild(tbody);
 
   for (const pkg of sorted) {
@@ -233,7 +247,7 @@ function renderDownloadsTable(downloads, history) {
   return details;
 }
 
-// --- Version adoption / legacy debt shared helpers ----------------------
+// --- Version downloads / legacy debt shared helpers ----------------------
 
 // package@version -> resolved Umbraco major, from the releases feed.
 function buildMajorByPackageVersion(releases) {
@@ -257,7 +271,7 @@ function computeMajorDownloads(pkg, majorByPackageVersion) {
 
 // --- Legacy debt ---------------------------------------------------------
 
-function renderLegacyDebt(downloads, majorByPackageVersion, eol) {
+function renderLegacyDebt(downloads, majorByPackageVersion, releases, eol) {
   const { details, body: el } = section(
     "Legacy debt",
     "Share of cumulative downloads sitting on Umbraco major versions that are already end-of-life"
@@ -266,11 +280,12 @@ function renderLegacyDebt(downloads, majorByPackageVersion, eol) {
   const perPackage = downloads.packages
     .map((pkg) => {
       const byMajor = computeMajorDownloads(pkg, majorByPackageVersion);
+      const isSupported = majorSupport(releases.filter((r) => r.package === pkg.package), eol);
       let total = 0;
       let eolDownloads = 0;
       for (const [major, count] of byMajor) {
         total += count;
-        if (!isMajorSupported(major, eol)) eolDownloads += count;
+        if (!isSupported(major)) eolDownloads += count;
       }
       return { title: pkg.title, total, eolPct: total > 0 ? (eolDownloads / total) * 100 : 0 };
     })
@@ -372,12 +387,12 @@ function renderLegacyDebt(downloads, majorByPackageVersion, eol) {
   return details;
 }
 
-// --- Version adoption ----------------------------------------------------
+// --- Version downloads ---------------------------------------------------
 
-function renderVersionAdoption(downloads, majorByPackageVersion) {
+function renderVersionDownloads(downloads, majorByPackageVersion) {
   const { details, body: el } = section(
-    "Version adoption",
-    "Share of each package's cumulative downloads by Umbraco major version — a proxy for upgrade speed, not current active installs"
+    "Version downloads",
+    "Share of each package's cumulative downloads by Umbraco major version. Counts downloads, not sites running each version"
   );
 
   let anyRendered = false;
@@ -465,8 +480,8 @@ async function loadStats() {
     mainEl.appendChild(renderTrivia(releases, downloads));
     mainEl.appendChild(renderReleaseCadence(releases));
     mainEl.appendChild(renderDownloadsTable(downloads, history));
-    mainEl.appendChild(renderLegacyDebt(downloads, majorByPackageVersion, eol));
-    mainEl.appendChild(renderVersionAdoption(downloads, majorByPackageVersion));
+    mainEl.appendChild(renderLegacyDebt(downloads, majorByPackageVersion, releases, eol));
+    mainEl.appendChild(renderVersionDownloads(downloads, majorByPackageVersion));
   } catch (err) {
     statusEl.textContent = `Couldn't load stats: ${err.message}`;
     mainEl.innerHTML = "";

@@ -264,6 +264,7 @@ async function loadActivity() {
     const titleByPackage = new Map(groupByPackage(releases).map((g) => [g.package, g.title]));
 
     mainEl.appendChild(renderAtAGlance(engagement));
+    mainEl.appendChild(renderEngagementSection(engagement, titleByPackage));
 
     const { details, body } = section(
       "Commit activity",
@@ -272,8 +273,6 @@ async function loadActivity() {
     body.appendChild(renderUntaggedNote(untagged));
     body.appendChild(renderActivityTable([...tagged, ...untagged]));
     mainEl.appendChild(details);
-
-    mainEl.appendChild(renderEngagementSection(engagement, titleByPackage));
   } catch (err) {
     statusEl.textContent = `Couldn't load activity: ${err.message}`;
     mainEl.innerHTML = "";
