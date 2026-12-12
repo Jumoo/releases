@@ -8,7 +8,7 @@ const summaryEl = document.getElementById("package-summary");
 const params = new URLSearchParams(location.search);
 const packageId = params.get("name") || "";
 
-const SERIES = { downloads: "#3ddc97", commits: "#9d7bff", prsMerged: "#5b9dff", issuesOpened: "#e8a94b" };
+const SERIES = { downloads: BRAND_COLORS.blue, commits: BRAND_COLORS.blue, prsMerged: BRAND_COLORS.green, issuesOpened: BRAND_COLORS.orange };
 
 const day = 24 * 60 * 60 * 1000;
 const daysSince = (date) => Math.floor((Date.now() - new Date(date).getTime()) / day);
@@ -113,7 +113,7 @@ function renderDownloads(dl, weeks, packageReleases, eol) {
         datasets: [{
           data: weeks,
           borderColor: SERIES.downloads,
-          backgroundColor: "rgba(61, 220, 151, 0.15)",
+          backgroundColor: "rgba(47, 111, 228, 0.12)",
           fill: true,
           borderWidth: 1.5,
           pointRadius: 0,
@@ -219,6 +219,19 @@ function renderReleases(packageReleases) {
   return details;
 }
 
+// Opens the release a #v1.2.3 link names and scrolls its header into view.
+// Also runs when only the hash changes, e.g. a version chip on this page.
+function openReleaseFromHash() {
+  const id = decodeURIComponent(location.hash.slice(1));
+  const el = id && document.getElementById(id);
+  if (!el || !el.matches("details.release")) return;
+  el.open = true;
+  el.closest("details")?.parentElement?.closest("details")?.setAttribute("open", "");
+  el.scrollIntoView({ block: "start" });
+}
+
+window.addEventListener("hashchange", openReleaseFromHash);
+
 // --- Boot ---------------------------------------------------------------
 
 async function loadPackage() {
@@ -269,7 +282,9 @@ async function loadPackage() {
     feedEl.innerHTML = "";
     feedEl.appendChild(renderReleases(packageReleases));
 
-    if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+    // Charts above the releases size themselves a frame after they're added,
+    // so wait for that before scrolling, or the release ends up off screen.
+    requestAnimationFrame(() => requestAnimationFrame(openReleaseFromHash));
   } catch (err) {
     statusEl.textContent = `Couldn't load releases: ${err.message}`;
     feedEl.innerHTML = "";

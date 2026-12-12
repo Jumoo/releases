@@ -19,18 +19,20 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const docs = join(root, "docs");
 const outDir = join(docs, "badges");
 
-// Colours from docs/style.css. The badge carries its own dark background,
-// so it reads the same on GitHub's light and dark themes.
+// Colours from the dark theme in docs/style.css (the Jumoo palette). The
+// badge carries its own dark background, so it reads the same on GitHub's
+// light and dark themes. Supported green, security-phase orange, prerelease
+// blue, as on the packages page.
 const colours = {
-  bg: "#0a0f1e",
-  border: "#1c2740",
-  chipBg: "#101830",
-  label: "#7d8eb5",
-  fg: "#c8d3e8",
-  stable: "#3ddc97",
-  pre: "#e8a94b",
-  security: "#9d7bff",
-  eol: "#7d8eb5",
+  bg: "#141b25",
+  border: "#26313f",
+  chipBg: "#1b2431",
+  label: "#7e8ca2",
+  fg: "#e7edf6",
+  stable: "#4bbd7c",
+  pre: "#6d9dff",
+  security: "#e8590c",
+  eol: "#7e8ca2",
 };
 
 // Monospace, so text width is predictable: about 0.6em per character.

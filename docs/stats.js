@@ -1,8 +1,8 @@
 const mainEl = document.getElementById("stats-main");
 const statusEl = document.getElementById("status");
 
-const CHART_COLORS = ["#5b9dff", "#e8a94b", "#3ddc97", "#e05b8f", "#9d7bff", "#7d8eb5"];
-const LEGACY_COLORS = { supported: "#3ddc97", eol: "#e05b8f" };
+const CHART_COLORS = BRAND_SERIES;
+const LEGACY_COLORS = { supported: BRAND_COLORS.green, eol: BRAND_COLORS.rose };
 
 // --- Trivia + big counter ---------------------------------------------
 
@@ -177,8 +177,8 @@ function renderSparkline(container, packageId, history) {
       labels: weeks.map((_, i) => i),
       datasets: [{
         data: weeks,
-        borderColor: "#3ddc97",
-        backgroundColor: "rgba(61, 220, 151, 0.15)",
+        borderColor: BRAND_COLORS.blue,
+        backgroundColor: "rgba(47, 111, 228, 0.12)",
         fill: true,
         borderWidth: 1.5,
         pointRadius: 0,
