@@ -5,6 +5,75 @@
     <link>https://releases.jumoo.co.uk/</link>
     <description>Latest NuGet package releases from Jumoo</description>
     <item>
+      <title>uSync Complete 17.8.1</title>
+      <link>https://github.com/Jumoo/uSync.Complete.Issues/releases/tag/v17.8.1</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/uSync.Complete.Issues/releases/tag/v17.8.1</guid>
+      <pubDate>Sat, 12 Dec 2026 08:04:49 GMT</pubDate>
+      <description><![CDATA[# v17.8.1
+
+17.8.1 brings back the Publisher push and pull actions when the backoffice is opened over plain http, and updates to uSync 17.6.5.
+
+## Fixed
+
+- Publisher: "Push to server" and "Pull from server" now show in the content and media menus when the backoffice is opened over plain http on a host other than localhost ([#328](https://github.com/Jumoo/uSync.Complete.Issues/issues/328)).
+
+## Updated
+
+- uSync 17.6.5.
+]]></description>
+    </item>
+    <item>
+      <title>uSync 19.0.1</title>
+      <link>https://github.com/Jumoo/uSync/releases/tag/v19.0.1</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/uSync/releases/tag/v19.0.1</guid>
+      <pubDate>Sat, 12 Dec 2026 07:21:31 GMT</pubDate>
+      <description><![CDATA[## Summary
+- Zip upload (Import from file) now needs admin access, the same as zip download. Non-admin users no longer see the File import/export buttons, which would only return a 403.
+- Clearing uSync history is now a POST request rather than a GET.
+- Repository links in the package and README point at [Jumoo/uSync](https://github.com/Jumoo/uSync).
+- Dependency updates.
+
+## What's Changed
+* Point repository links at Jumoo/uSync by @KevinJump in https://github.com/Jumoo/uSync/pull/1325
+* Add version and downloads badges to the README by @KevinJump in https://github.com/Jumoo/uSync/pull/1326
+* Bump the npm-dependencies group across 1 directory with 2 updates by @dependabot[bot] in https://github.com/Jumoo/uSync/pull/1322
+* Bump the npm-dependencies group across 1 directory with 2 updates by @dependabot[bot] in https://github.com/Jumoo/uSync/pull/1321
+* Bump NUnit3TestAdapter from 6.3.1 to 6.4.0 by @dependabot[bot] in https://github.com/Jumoo/uSync/pull/1324
+* Bump NUnit from 3.14.0 to 5.0.0 by @dependabot[bot] in https://github.com/Jumoo/uSync/pull/1323
+* Make zip upload admin-only and ClearHistory a POST by @KevinJump in https://github.com/Jumoo/uSync/pull/1330
+* Bump minimatch from 11.0.9 to 11.0.10 in /uSync.Backoffice.Management.Client/usync-assets by @dependabot[bot] in https://github.com/Jumoo/uSync/pull/1329
+* Merge v17/main into v19/main (2026-12-12) by @KevinJump in https://github.com/Jumoo/uSync/pull/1333
+
+
+**Full Changelog**: https://github.com/Jumoo/uSync/compare/v19.0.0...v19.0.1
+]]></description>
+    </item>
+    <item>
+      <title>uSync 17.6.5</title>
+      <link>https://github.com/Jumoo/uSync/releases/tag/v17.6.5</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/uSync/releases/tag/v17.6.5</guid>
+      <pubDate>Sat, 12 Dec 2026 07:16:22 GMT</pubDate>
+      <description><![CDATA[## Summary
+- Clearing uSync history is now a POST request rather than a GET.
+- Repository links in the package and README point at [Jumoo/uSync](https://github.com/Jumoo/uSync).
+- Zip upload (Import from file) Non-admin users no longer see the File import/export buttons, which would only return a 403.
+- Dependency updates.
+
+## What's Changed
+* Point repository links at Jumoo/uSync by @KevinJump in https://github.com/Jumoo/uSync/pull/1325
+* Add version and downloads badges to the README by @KevinJump in https://github.com/Jumoo/uSync/pull/1326
+* Bump the npm-dependencies group across 1 directory with 2 updates by @dependabot[bot] in https://github.com/Jumoo/uSync/pull/1322
+* Bump the npm-dependencies group across 1 directory with 2 updates by @dependabot[bot] in https://github.com/Jumoo/uSync/pull/1321
+* Bump NUnit3TestAdapter from 6.3.1 to 6.4.0 by @dependabot[bot] in https://github.com/Jumoo/uSync/pull/1324
+* Bump NUnit from 3.14.0 to 5.0.0 by @dependabot[bot] in https://github.com/Jumoo/uSync/pull/1323
+* Make zip upload admin-only and ClearHistory a POST by @KevinJump in https://github.com/Jumoo/uSync/pull/1330
+* Bump minimatch from 11.0.9 to 11.0.10 in /uSync.Backoffice.Management.Client/usync-assets by @dependabot[bot] in https://github.com/Jumoo/uSync/pull/1329
+
+
+**Full Changelog**: https://github.com/Jumoo/uSync/compare/v17.6.4...v17.6.5
+]]></description>
+    </item>
+    <item>
       <title>uSync Portal 0.1.1-beta</title>
       <link>https://github.com/Jumoo/uSync.Portal/releases/tag/v0.1.1-beta</link>
       <guid isPermaLink="true">https://github.com/Jumoo/uSync.Portal/releases/tag/v0.1.1-beta</guid>
@@ -1104,72 +1173,6 @@ relations and API users along when they sync.
 
 
 **Full Changelog**: https://github.com/KevinJump/uSync/compare/v17.6.3...v17.6.4]]></description>
-    </item>
-    <item>
-      <title>Translation Manager 18.6.0</title>
-      <link>https://github.com/Jumoo/Jumoo.TranslationManager.Issues/releases/tag/v18.6.0</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.Issues/releases/tag/v18.6.0</guid>
-      <pubDate>Mon, 30 Nov 2026 10:59:38 GMT</pubDate>
-      <description><![CDATA[Brings the 17.12.0 features and fixes to the v18 line: a Content Status page that shows what is missing, out of date or in a job, auto translate that you turn on per set, and Translation Manager settings you can edit in the backoffice. On v18, Content Status also works for Library element sets. We recommend upgrading. This release moves to Jumoo.Processing 18.4, so if you also run uSync.Complete, update that to its latest v18 release at the same time.
-
-- Add: a **Content Status** tab in the Translation section. Pick a set and a language to see every page as missing, out of date (with how many versions behind), in a job, or up to date. Click a tile to filter the list. You can pick pages across the list and send them to translation together, or send one from its row. A page in a job links to the job, and a page with changes waiting in the pending queue links to those changes
-- Add: Content Status works for Library element sets. It lists the elements under the set's folder, and an element changed after it was translated shows as out of date
-- Add: **auto translate** per set. Turn it on in a set's settings, and pages queued when they're saved or published go to the set's default connector without anyone creating a job. If the separate AutoTranslate package is installed, it keeps doing the work instead, so content isn't sent twice ([#111](https://github.com/Jumoo/Jumoo.TranslationManager.Issues/issues/111))
-- Add: Translation Manager's settings and notification settings can be edited and saved in the backoffice. A value set in appsettings.json still wins, and is shown as "Set in appsettings.json". "Translate on save" is now called "Queue changes", which is what it does
-- Add: the starter set created on install has Quick translate on, and the first machine connector you set up becomes its default connector, so Quick translate works without editing the set
-- Add: the Connectors list in Settings groups connectors into AI, Machine translation, File based and Translation services
-- Add: the Translation view on a page flags languages that have changes waiting in the pending queue, and block values in the item view show as blocks instead of a list of raw values
-- Change: a tidy-up of every Translation Manager screen, with clearer labels, coloured status tags, and toggles for on/off settings
-- Fix: saving a connector's settings lost any setting not shown on its settings page. For example, DeepL's Map Glossaries setting was lost, and a disabled connector came back on the next time its settings were saved ([#110](https://github.com/Jumoo/Jumoo.TranslationManager.Issues/issues/110))
-- Fix: approving a job for a page that had no translated version yet failed when the job came from the pending queue
-- Fix: approving in the background reported every page as published, even when one failed. It now shows what was approved and what failed. With background approval turned on, the approve dialog's "Approve in background" option decides how each approval runs
-- Fix: Quick translate said the page was translated and published when the connector hadn't returned the translation yet. It now says the job was sent and is waiting
-- Fix: working out whether a translation is out of date is more accurate. Publishing a page no longer makes its translation look out of date straight away, and Translation Manager's own saves during approval no longer count as changes
-- Fix: archiving a job that was never approved no longer makes its pages show as translated, and bulk translation only sends the pages you picked
-- Fix: the Quick translate button only shows when the page's set can use it
-- Update: the bundled DeepL connector is now 18.2.2 and the Google connector 18.0.2. Jumoo.Processing is 18.4.2, which puts much less load on the database during long runs and adds columns to its own table when the site starts
-]]></description>
-    </item>
-    <item>
-      <title>Translation Manager 17.12.0</title>
-      <link>https://github.com/Jumoo/Jumoo.TranslationManager.Issues/releases/tag/v17.12.0</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.Issues/releases/tag/v17.12.0</guid>
-      <pubDate>Mon, 30 Nov 2026 10:59:36 GMT</pubDate>
-      <description><![CDATA[A feature release. It adds a Content Status page that shows what is missing, out of date or in a job, auto translate that you turn on per set, and Translation Manager settings you can edit in the backoffice. It also fixes connector settings that got lost on save. We recommend upgrading. This release moves to Jumoo.Processing 17.6, so if you also run uSync.Complete, update that to its latest v17 release at the same time.
-
-- Add: a **Content Status** tab in the Translation section. Pick a set and a language to see every page as missing, out of date (with how many versions behind), in a job, or up to date. Click a tile to filter the list. You can pick pages across the list and send them to translation together, or send one from its row. A page in a job links to the job, and a page with changes waiting in the pending queue links to those changes
-- Add: **auto translate** per set. Turn it on in a set's settings, and pages queued when they're saved or published go to the set's default connector without anyone creating a job. If the separate AutoTranslate package is installed, it keeps doing the work instead, so content isn't sent twice ([#111](https://github.com/Jumoo/Jumoo.TranslationManager.Issues/issues/111))
-- Add: Translation Manager's settings and notification settings can be edited and saved in the backoffice. A value set in appsettings.json still wins, and is shown as "Set in appsettings.json". "Translate on save" is now called "Queue changes", which is what it does
-- Add: the starter set created on install has Quick translate on, and the first machine connector you set up becomes its default connector, so Quick translate works without editing the set
-- Add: the Connectors list in Settings groups connectors into AI, Machine translation, File based and Translation services
-- Add: the Translation view on a page flags languages that have changes waiting in the pending queue, and block values in the item view show as blocks instead of a list of raw values
-- Change: a tidy-up of every Translation Manager screen, with clearer labels, coloured status tags, and toggles for on/off settings
-- Fix: saving a connector's settings lost any setting not shown on its settings page. For example, DeepL's Map Glossaries setting was lost, and a disabled connector came back on the next time its settings were saved ([#110](https://github.com/Jumoo/Jumoo.TranslationManager.Issues/issues/110))
-- Fix: approving a job for a page that had no translated version yet failed when the job came from the pending queue
-- Fix: approving in the background reported every page as published, even when one failed. It now shows what was approved and what failed. With background approval turned on, the approve dialog's "Approve in background" option decides how each approval runs
-- Fix: Quick translate said the page was translated and published when the connector hadn't returned the translation yet. It now says the job was sent and is waiting
-- Fix: working out whether a translation is out of date is more accurate. Publishing a page no longer makes its translation look out of date straight away, and Translation Manager's own saves during approval no longer count as changes
-- Fix: archiving a job that was never approved no longer makes its pages show as translated, and bulk translation only sends the pages you picked
-- Fix: the Quick translate button only shows when the page's set can use it
-- Update: the bundled DeepL connector is now 17.4.2 and the Google connector 17.1.2. Jumoo.Processing is 17.6.2, which puts much less load on the database during long runs and adds columns to its own table when the site starts
-]]></description>
-    </item>
-    <item>
-      <title>uSync CLI 17.3.0</title>
-      <link>https://github.com/Jumoo/uSync.CommandLine/releases/tag/v17.3.0</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/uSync.CommandLine/releases/tag/v17.3.0</guid>
-      <pubDate>Fri, 27 Nov 2026 13:20:13 GMT</pubDate>
-      <description><![CDATA[## What's Changed
-* Deploy commands: server-status, package-migrations, log-errors, cache-status, healthcheck-run-all by @KevinJump in https://github.com/Jumoo/uSync.CommandLine/pull/28
-* Diagnostic commands: server-troubleshoot, redirects-list, webhook-list, index health by @KevinJump in https://github.com/Jumoo/uSync.CommandLine/pull/29
-* Content checks: content-urls and recyclebin-list by @KevinJump in https://github.com/Jumoo/uSync.CommandLine/pull/30
-* Offline file commands: files-diff, files-find, files-clean by @KevinJump in https://github.com/Jumoo/uSync.CommandLine/pull/31
-* config-check and --json output for the list commands by @KevinJump in https://github.com/Jumoo/uSync.CommandLine/pull/32
-* --json for the new list commands by @KevinJump in https://github.com/Jumoo/uSync.CommandLine/pull/33
-* Rename uSync.Files to uSync.FolderChecks by @KevinJump in https://github.com/Jumoo/uSync.CommandLine/pull/34
-
-
-**Full Changelog**: https://github.com/Jumoo/uSync.CommandLine/compare/v17.2.1...v17.3.0]]></description>
     </item>
   </channel>
 </rss>

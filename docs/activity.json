@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T00:37:52.284Z",
+  "generatedAt": "2026-12-12T08:28:51.563Z",
   "packages": [
     {
       "package": "uSync",
@@ -7,11 +7,11 @@
       "category": "",
       "repo": "Jumoo/uSync",
       "ltsBranch": "v17/main",
-      "lastReleaseTag": "v17.6.4",
-      "lastReleaseDate": "2026-11-30T16:38:51Z",
-      "lastReleaseUrl": "https://github.com/Jumoo/uSync/releases/tag/v17.6.4",
-      "commitsSince": 23,
-      "lastCommitDate": "2026-12-07T11:41:51Z"
+      "lastReleaseTag": "v17.6.5",
+      "lastReleaseDate": "2026-12-12T07:16:22Z",
+      "lastReleaseUrl": "https://github.com/Jumoo/uSync/releases/tag/v17.6.5",
+      "commitsSince": 0,
+      "lastCommitDate": "2026-12-12T07:16:22Z"
     },
     {
       "package": "uSync.Complete",
@@ -19,11 +19,11 @@
       "category": "",
       "repo": "Jumoo/uSync.Complete.Issues",
       "ltsBranch": "v17/main",
-      "lastReleaseTag": "release/v17.8.0",
-      "lastReleaseDate": "2026-12-01T11:17:49Z",
-      "lastReleaseUrl": "https://github.com/Jumoo/uSync.Complete.Issues/releases/tag/v17.8.0",
-      "commitsSince": 44,
-      "lastCommitDate": "2026-12-11T18:48:53Z"
+      "lastReleaseTag": "release/v17.8.1",
+      "lastReleaseDate": "2026-12-12T08:04:47Z",
+      "lastReleaseUrl": "https://github.com/Jumoo/uSync.Complete.Issues/releases/tag/v17.8.1",
+      "commitsSince": 0,
+      "lastCommitDate": "2026-12-12T08:04:47Z"
     },
     {
       "package": "uSync.Forms",
@@ -346,8 +346,8 @@
       "lastReleaseTag": "release/v17.6.2",
       "lastReleaseDate": "2026-11-23T12:18:37Z",
       "lastReleaseUrl": "https://github.com/Jumoo/Jumoo.Processing/releases/tag/release/v17.6.2",
-      "commitsSince": 30,
-      "lastCommitDate": "2026-12-11T22:03:17Z"
+      "commitsSince": 36,
+      "lastCommitDate": "2026-12-12T08:26:36Z"
     },
     {
       "package": "Jumoo.Json",
