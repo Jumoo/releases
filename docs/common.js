@@ -63,12 +63,43 @@ function renderMarkdown(md) {
   return html.join("\n");
 }
 
+// `text` is already HTML-escaped, so a bare URL stops at an escaped quote. Code spans are left alone; everything else
+// gets emphasis and links. GitHub's generated notes use bare URLs, so those
+// are linked too, and pull request / issue URLs shortened to #123 as GitHub
+// shows them.
 function inlineMarkdown(text) {
   return text
-    .replace(/`([^`]+)`/g, "<code>$1</code>")
+    .split(/(`[^`]+`)/)
+    .map((part, i) => (i % 2 ? `<code>${part.slice(1, -1)}</code>` : inlineText(part)))
+    .join("");
+}
+
+const LINK_PATTERN = /\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)|(https?:\/\/(?:(?!&quot;|&#39;|&gt;)[^\s<])*[^\s<.,:;!?)\]&])|(^|[^\w/])@([A-Za-z0-9][A-Za-z0-9-]*(?:\[bot\])?)/g;
+
+function inlineText(text) {
+  const links = [];
+  const keep = (html) => `\u0000${links.push(html) - 1}\u0000`;
+  const anchor = (href, label) => keep(`<a href="${href}" target="_blank" rel="noopener">${label}</a>`);
+
+  // Links first, held aside, so emphasis can't break a URL's * or _.
+  const linked = text.replace(LINK_PATTERN, (match, label, href, bare, before, user) => {
+    if (href) return anchor(href, label);
+    if (bare) return anchor(bare, shortGithubLabel(bare));
+    const login = user.replace(/\[bot\]$/, "");
+    const profile = user.endsWith("[bot]") ? `https://github.com/apps/${login}` : `https://github.com/${login}`;
+    return before + anchor(profile, `@${user}`);
+  });
+
+  return linked
     .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
     .replace(/\*([^*]+)\*/g, "<em>$1</em>")
-    .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+    .replace(/\u0000(\d+)\u0000/g, (_, i) => links[i]);
+}
+
+// https://github.com/o/r/pull/12 -> #12, as GitHub renders it in release notes.
+function shortGithubLabel(url) {
+  const m = url.match(/^https:\/\/github\.com\/[^/]+\/[^/]+\/(?:pull|issues)\/(\d+)$/);
+  return m ? `#${m[1]}` : url;
 }
 
 function formatDate(iso) {
