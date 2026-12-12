@@ -71,7 +71,7 @@ async function loadVersions() {
       feedEl.appendChild(renderCategorySection(categoryGroup, eol));
     }
   } catch (err) {
-    statusEl.textContent = `Couldn't load versions: ${err.message}`;
+    statusEl.textContent = `Couldn't load packages: ${err.message}`;
     feedEl.innerHTML = "";
     feedEl.appendChild(statusEl);
   }

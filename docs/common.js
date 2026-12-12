@@ -83,18 +83,26 @@ function renderVersionChip(release, phase) {
   return el;
 }
 
-function renderRelease(r) {
-  const el = document.createElement("article");
+// A link to a package's own page, for tables that list packages.
+function packageLink(packageId, title) {
+  return `<a href="package.html?name=${encodeURIComponent(packageId)}">${escapeHtml(title || packageId)}</a>`;
+}
+
+// One release as a collapsible <details>: the title and date are always
+// shown, the links and notes open below. `open` expands it to start with.
+function renderRelease(r, open = false) {
+  const el = document.createElement("details");
   el.className = "release";
   el.id = releaseAnchorId(r.version);
+  el.open = open;
 
   const prereleaseBadge = r.prerelease ? '<span class="badge">pre-release</span>' : "";
 
   el.innerHTML = `
-    <div class="release-header">
+    <summary class="release-header">
       <span class="release-title">${escapeHtml(r.title || r.package)} v${escapeHtml(r.version)}${prereleaseBadge}</span>
       <span class="release-date">${formatDate(r.publishedAt)}</span>
-    </div>
+    </summary>
     <div class="release-links">
       <a href="${escapeHtml(r.githubUrl)}" target="_blank" rel="noopener">GitHub release</a>
       <a href="${escapeHtml(r.nugetUrl)}" target="_blank" rel="noopener">NuGet</a>
@@ -103,6 +111,42 @@ function renderRelease(r) {
     ${r.notes ? `<div class="release-notes">${renderMarkdown(r.notes)}</div>` : ""}
   `;
   return el;
+}
+
+async function fetchDownloads() {
+  try {
+    const res = await fetch("downloads.json", { cache: "no-store" });
+    if (!res.ok) return { packages: [] };
+    return res.json();
+  } catch {
+    return { packages: [] };
+  }
+}
+
+async function fetchDownloadsHistory() {
+  try {
+    const res = await fetch("downloads-history.json", { cache: "no-store" });
+    if (!res.ok) return [];
+    return res.json();
+  } catch {
+    return [];
+  }
+}
+
+async function fetchActivity() {
+  const res = await fetch("activity.json", { cache: "no-store" });
+  if (!res.ok) throw new Error(`${res.status} ${res.statusText}`);
+  return res.json();
+}
+
+async function fetchEngagement() {
+  try {
+    const res = await fetch("engagement.json", { cache: "no-store" });
+    if (!res.ok) return { packages: [] };
+    return res.json();
+  } catch {
+    return { packages: [] };
+  }
 }
 
 async function fetchReleases() {

@@ -4,26 +4,6 @@ const statusEl = document.getElementById("status");
 const CHART_COLORS = ["#5b9dff", "#e8a94b", "#3ddc97", "#e05b8f", "#9d7bff", "#7d8eb5"];
 const LEGACY_COLORS = { supported: "#3ddc97", eol: "#e05b8f" };
 
-async function fetchDownloads() {
-  try {
-    const res = await fetch("downloads.json", { cache: "no-store" });
-    if (!res.ok) return { packages: [] };
-    return res.json();
-  } catch {
-    return { packages: [] };
-  }
-}
-
-async function fetchDownloadsHistory() {
-  try {
-    const res = await fetch("downloads-history.json", { cache: "no-store" });
-    if (!res.ok) return [];
-    return res.json();
-  } catch {
-    return [];
-  }
-}
-
 // --- Trivia + big counter ---------------------------------------------
 
 function weekdayName(dayIndex) {
@@ -114,8 +94,8 @@ function renderReleaseCadence(releases) {
     options: {
       plugins: { legend: { display: false } },
       scales: {
-        x: { ticks: { color: "#7d8eb5", maxRotation: 90, minRotation: 90 }, grid: { color: "#1c2740" } },
-        y: { beginAtZero: true, ticks: { color: "#7d8eb5", precision: 0 }, grid: { color: "#1c2740" } },
+        x: { ticks: { maxRotation: 90, minRotation: 90 } },
+        y: { beginAtZero: true, ticks: { precision: 0 } },
       },
     },
   });
@@ -133,7 +113,7 @@ function renderReleaseCadence(releases) {
     }
     const averageGap = sorted.length > 1 ? Math.round(totalGap / (sorted.length - 1)) : 0;
 
-    return { title: g.title, totalReleases: sorted.length, daysSince, averageGap };
+    return { package: g.package, title: g.title, totalReleases: sorted.length, daysSince, averageGap };
   });
   rows.sort((a, b) => a.daysSince - b.daysSince);
 
@@ -151,7 +131,7 @@ function renderReleaseCadence(releases) {
       </tr>
     </thead>
     <tbody>
-      ${rows.map((r) => `<tr><td>${escapeHtml(r.title)}</td><td>${r.totalReleases}</td><td>${r.daysSince}</td><td>${r.averageGap}</td></tr>`).join("")}
+      ${rows.map((r) => `<tr><td>${packageLink(r.package, r.title)}</td><td>${r.totalReleases}</td><td>${r.daysSince}</td><td>${r.averageGap}</td></tr>`).join("")}
     </tbody>
   `;
   el.appendChild(table);
@@ -237,7 +217,7 @@ function renderDownloadsTable(downloads, history) {
     const tr = document.createElement("tr");
     const trendTd = document.createElement("td");
     trendTd.className = "sparkline-cell";
-    tr.innerHTML = `<td>${escapeHtml(pkg.title)}</td><td>${pkg.totalDownloads.toLocaleString()}</td>`;
+    tr.innerHTML = `<td>${packageLink(pkg.package, pkg.title)}</td><td>${pkg.totalDownloads.toLocaleString()}</td>`;
     tr.appendChild(trendTd);
     tbody.appendChild(tr);
     renderSparkline(trendTd, pkg.package, history);
@@ -374,12 +354,12 @@ function renderLegacyDebt(downloads, majorByPackageVersion, releases, eol) {
       responsive: true,
       maintainAspectRatio: false,
       plugins: {
-        legend: { position: "bottom", labels: { color: "#7d8eb5", boxWidth: 12 } },
+        legend: { position: "bottom", labels: { boxWidth: 12 } },
         tooltip: { callbacks: { label: (ctx) => `${ctx.dataset.label}: ${ctx.raw}%` } },
       },
       scales: {
-        x: { stacked: true, beginAtZero: true, max: 100, ticks: { color: "#7d8eb5", callback: (v) => `${v}%` }, grid: { color: "#1c2740" } },
-        y: { stacked: true, ticks: { color: "#7d8eb5" }, grid: { display: false } },
+        x: { stacked: true, beginAtZero: true, max: 100, ticks: { callback: (v) => `${v}%` } },
+        y: { stacked: true, grid: { display: false } },
       },
     },
   });
@@ -408,7 +388,7 @@ function renderVersionDownloads(downloads, majorByPackageVersion) {
     wrap.className = "adoption-package";
     const heading = document.createElement("h3");
     heading.className = "adoption-package-title";
-    heading.textContent = pkg.title;
+    heading.innerHTML = packageLink(pkg.package, pkg.title);
     wrap.appendChild(heading);
 
     const chartWrap = document.createElement("div");
@@ -438,8 +418,8 @@ function renderVersionDownloads(downloads, majorByPackageVersion) {
           tooltip: { callbacks: { label: (ctx) => `${ctx.raw}% of downloads` } },
         },
         scales: {
-          x: { beginAtZero: true, max: 100, ticks: { color: "#7d8eb5", callback: (v) => `${v}%` }, grid: { color: "#1c2740" } },
-          y: { ticks: { color: "#7d8eb5" }, grid: { display: false } },
+          x: { beginAtZero: true, max: 100, ticks: { callback: (v) => `${v}%` } },
+          y: { grid: { display: false } },
         },
       },
     });

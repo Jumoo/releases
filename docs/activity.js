@@ -3,22 +3,6 @@ const statusEl = document.getElementById("status");
 
 const ENGAGEMENT_COLORS = { issuesOpened: "#5b9dff", issuesClosed: "#e8a94b", prsMerged: "#3ddc97", commits: "#9d7bff" };
 
-async function fetchActivity() {
-  const res = await fetch("activity.json", { cache: "no-store" });
-  if (!res.ok) throw new Error(`${res.status} ${res.statusText}`);
-  return res.json();
-}
-
-async function fetchEngagement() {
-  try {
-    const res = await fetch("engagement.json", { cache: "no-store" });
-    if (!res.ok) return { packages: [] };
-    return res.json();
-  } catch {
-    return { packages: [] };
-  }
-}
-
 function monthKey(date) {
   const d = new Date(date);
   return `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, "0")}`;
@@ -113,10 +97,10 @@ function renderEngagementChart(engagementPackages) {
       ],
     },
     options: {
-      plugins: { legend: { position: "bottom", labels: { color: "#7d8eb5", boxWidth: 12 } } },
+      plugins: { legend: { position: "bottom", labels: { boxWidth: 12 } } },
       scales: {
-        x: { ticks: { color: "#7d8eb5", maxRotation: 90, minRotation: 90 }, grid: { color: "#1c2740" } },
-        y: { beginAtZero: true, ticks: { color: "#7d8eb5", precision: 0 }, grid: { color: "#1c2740" } },
+        x: { ticks: { maxRotation: 90, minRotation: 90 } },
+        y: { beginAtZero: true, ticks: { precision: 0 } },
       },
     },
   });
