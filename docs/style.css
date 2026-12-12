@@ -64,8 +64,9 @@
   --shadow: 0 1px 2px rgba(16, 26, 40, 0.06), 0 8px 24px -12px rgba(16, 26, 40, 0.18);
 }
 
-/* Light for everyone by default, whatever the OS prefers, as on
-   jumoo.co.uk. Dark applies only when picked with the footer switch. */
+/* Dark when theme.js sets data-theme: from the footer switch if it has been
+   used, otherwise from the system setting. (jumoo.co.uk is light unless
+   picked; this site follows the system instead.) */
 :root[data-theme="dark"] {
   color-scheme: dark;
   --page: #0c1118;

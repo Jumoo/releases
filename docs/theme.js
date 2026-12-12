@@ -1,6 +1,7 @@
-// Light / dark theme, as on jumoo.co.uk: light for everyone by default,
-// whatever the OS prefers, and dark only when picked with the footer switch.
-// Loaded in <head> so the page paints in the right theme straight away.
+// Light / dark theme. Follows the system setting until the footer switch is
+// used, then keeps that choice. (jumoo.co.uk is light unless picked; this
+// site follows the system instead.) Loaded in <head> so the page paints in
+// the right theme straight away.
 
 (function () {
   const KEY = "jumoo-theme";
@@ -13,7 +14,18 @@
     localStorage.removeItem("theme");
   }
 
-  if (localStorage.getItem(KEY) === "dark") root.dataset.theme = "dark";
+  const systemDark = matchMedia("(prefers-color-scheme: dark)");
+  const chosen = () => {
+    const saved = localStorage.getItem(KEY);
+    return saved === "dark" || saved === "light" ? saved : null;
+  };
+
+  function setDark(dark) {
+    if (dark) root.dataset.theme = "dark";
+    else delete root.dataset.theme;
+  }
+
+  setDark((chosen() ?? (systemDark.matches ? "dark" : "light")) === "dark");
 
   const isDark = () => root.dataset.theme === "dark";
   const cssVar = (name) => getComputedStyle(root).getPropertyValue(name).trim();
@@ -46,6 +58,15 @@
 
   applyChartTheme();
 
+  // Follow the system changing (e.g. at sunset) unless a choice was made.
+  systemDark.addEventListener("change", () => {
+    if (chosen()) return;
+    setDark(systemDark.matches);
+    applyChartTheme();
+    const button = document.getElementById("theme-toggle");
+    if (button) label(button);
+  });
+
   document.addEventListener("DOMContentLoaded", () => {
     applyChartTheme();
     document.querySelectorAll("[data-year]").forEach((el) => (el.textContent = new Date().getFullYear()));
@@ -54,8 +75,7 @@
     if (!button) return;
     label(button);
     button.addEventListener("click", () => {
-      if (isDark()) delete root.dataset.theme;
-      else root.dataset.theme = "dark";
+      setDark(!isDark());
       localStorage.setItem(KEY, isDark() ? "dark" : "light");
       label(button);
       applyChartTheme();
