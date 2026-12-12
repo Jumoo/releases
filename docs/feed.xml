@@ -5,6 +5,21 @@
     <link>https://releases.jumoo.co.uk/</link>
     <description>Latest NuGet package releases from Jumoo</description>
     <item>
+      <title>uSync Portal 0.1.1-beta</title>
+      <link>https://github.com/Jumoo/uSync.Portal/releases/tag/v0.1.1-beta</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/uSync.Portal/releases/tag/v0.1.1-beta</guid>
+      <pubDate>Fri, 11 Dec 2026 15:08:35 GMT</pubDate>
+      <description><![CDATA[## What's Changed
+* Say the portal is in beta, and install the 0.1.0-beta template by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/32
+* Document running the portal as a container on App Service by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/33
+* Add a ready-made Docker image and compose file by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/34
+* Show the sign-in settings as environment variables by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/35
+* Say the portal needs no database, and what it does keep by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/36
+
+
+**Full Changelog**: https://github.com/Jumoo/uSync.Portal/compare/v0.1.0-beta...v0.1.1-beta]]></description>
+    </item>
+    <item>
       <title>uSync Portal 0.1.0-beta</title>
       <link>https://github.com/Jumoo/uSync.Portal/releases/tag/v0.1.0-beta</link>
       <guid isPermaLink="true">https://github.com/Jumoo/uSync.Portal/releases/tag/v0.1.0-beta</guid>
@@ -1155,21 +1170,6 @@ relations and API users along when they sync.
 
 
 **Full Changelog**: https://github.com/Jumoo/uSync.CommandLine/compare/v17.2.1...v17.3.0]]></description>
-    </item>
-    <item>
-      <title>uSync CLI 17.2.1</title>
-      <link>https://github.com/Jumoo/uSync.CommandLine/releases/tag/v17.2.1</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/uSync.CommandLine/releases/tag/v17.2.1</guid>
-      <pubDate>Tue, 24 Nov 2026 15:10:14 GMT</pubDate>
-      <description><![CDATA[## New
-* **uSync.Command.Notify**, a new package for the site. It adds a "uSync Site Started" webhook event that fires once per new build, with a GitHub `repository_dispatch` shaped payload. A deploy pipeline can stop after the deploy and run the import when the site says it's up, instead of a runner waiting for the restart.
-* The webhook can name a token (`uSync-Notify-Token` header) and the package adds it as the `Authorization` header when it sends, from `uSync:Notify:Secrets` on the site. The token stays out of the database, the uSync files and the webhook log, and is only sent to hosts in `uSync:Notify:AllowedHosts` (default `api.github.com`).
-* `files-webhook --repo owner/name` writes the webhook into your uSync folder, so it ships with the rest of your settings.
-
-The workflows that use it are in [usync-actions: docs/getting-started-deploy-callback.md](https://github.com/Jumoo/usync-actions/blob/main/docs/getting-started-deploy-callback.md).
-
-**Full Changelog**: https://github.com/Jumoo/uSync.CommandLine/compare/v17.2.0...v17.2.1
-]]></description>
     </item>
   </channel>
 </rss>
