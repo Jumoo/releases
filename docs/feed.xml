@@ -5,6 +5,36 @@
     <link>https://releases.jumoo.co.uk/</link>
     <description>Latest NuGet package releases from Jumoo</description>
     <item>
+      <title>Translation Manager 18.7.0</title>
+      <link>https://github.com/Jumoo/Jumoo.TranslationManager.Issues/releases/tag/v18.7.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.Issues/releases/tag/v18.7.0</guid>
+      <pubDate>Mon, 14 Dec 2026 11:37:51 GMT</pubDate>
+      <description><![CDATA[Brings the 17.13.0 changes to the v18 line: connector settings such as API keys are now stored encrypted, what users can see in Translation Manager follows their section access and translation permissions, and the update check sends less. We recommend upgrading.
+
+- Add: connector settings such as API keys and passwords are stored encrypted, using ASP.NET Data Protection (the same approach as Umbraco.AI). Settings you already have are encrypted the next time you save the connector's settings. If you copy a database to another site without its Data Protection keys, those settings read as not set, and the connector's settings page names the ones to enter again
+- Add: a `Translation:EncryptSensitiveSettings` setting. Set it to `false` in appsettings.json to keep connector settings unencrypted, as before
+- Change: what users can see in Translation Manager follows their section access and translation permissions. Jobs and pages in the Translation section need access to that section, and setup and licence screens need the Settings section. Sending to translation needs the Translation or Settings section, or a translation permission. Users with the Manage permission but no Translation section can still use the content app
+- Fix: a local site with no licence showed as unlicensed until it was restarted
+- Change: the update check sends only the installed version, and `Translation:AddOnPing` turns it off
+
+]]></description>
+    </item>
+    <item>
+      <title>Translation Manager 17.13.0</title>
+      <link>https://github.com/Jumoo/Jumoo.TranslationManager.Issues/releases/tag/v17.13.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.Issues/releases/tag/v17.13.0</guid>
+      <pubDate>Mon, 14 Dec 2026 11:37:50 GMT</pubDate>
+      <description><![CDATA[A minor release. Connector settings such as API keys are now stored encrypted, what users can see in Translation Manager follows their section access and translation permissions, and the update check sends less. We recommend upgrading.
+
+- Add: connector settings such as API keys and passwords are stored encrypted, using ASP.NET Data Protection (the same approach as Umbraco.AI). Settings you already have are encrypted the next time you save the connector's settings. If you copy a database to another site without its Data Protection keys, those settings read as not set, and the connector's settings page names the ones to enter again
+- Add: a `Translation:EncryptSensitiveSettings` setting. Set it to `false` in appsettings.json to keep connector settings unencrypted, as before
+- Change: what users can see in Translation Manager follows their section access and translation permissions. Jobs and pages in the Translation section need access to that section, and setup and licence screens need the Settings section. Sending to translation needs the Translation or Settings section, or a translation permission. Users with the Manage permission but no Translation section can still use the content app
+- Fix: a local site with no licence showed as unlicensed until it was restarted
+- Change: the update check sends only the installed version, and `Translation:AddOnPing` turns it off
+
+]]></description>
+    </item>
+    <item>
       <title>uSync Complete 17.8.1</title>
       <link>https://github.com/Jumoo/uSync.Complete.Issues/releases/tag/v17.8.1</link>
       <guid isPermaLink="true">https://github.com/Jumoo/uSync.Complete.Issues/releases/tag/v17.8.1</guid>
@@ -1127,52 +1157,6 @@ relations and API users along when they sync.
   as deleted (#7).
 
 ]]></description>
-    </item>
-    <item>
-      <title>uSync 18.3.4</title>
-      <link>https://github.com/Jumoo/uSync/releases/tag/v18.3.4</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/uSync/releases/tag/v18.3.4</guid>
-      <pubDate>Mon, 30 Nov 2026 16:38:53 GMT</pubDate>
-      <description><![CDATA[## What's Changed
-* Add uSync.Files and use it for the folder integrity health check by @KevinJump in https://github.com/KevinJump/uSync/pull/1294
-* Add the missing 18.3.2 changelog entry by @KevinJump in https://github.com/KevinJump/uSync/pull/1299
-* Keep property changes when an import also moves the item by @KevinJump in https://github.com/KevinJump/uSync/pull/1301
-* Merge v17/main into v18/main (2026-11-26) by @KevinJump in https://github.com/KevinJump/uSync/pull/1302
-* Send recycle bin items as deletes, and delete content and media to the bin by @KevinJump in https://github.com/KevinJump/uSync/pull/1304
-* Rename uSync.Files to uSync.FolderChecks by @KevinJump in https://github.com/KevinJump/uSync/pull/1305
-* Show folder check details in the backoffice health check by @KevinJump in https://github.com/KevinJump/uSync/pull/1306
-* Merge v17/main into v18/main (2026-11-27) by @KevinJump in https://github.com/KevinJump/uSync/pull/1307
-* Show why a sync action failed in the dashboard by @KevinJump in https://github.com/KevinJump/uSync/pull/1309
-* Merge v17/main into v18/main (2026-11-27) by @KevinJump in https://github.com/KevinJump/uSync/pull/1310
-* Add segment mappers to translate content segment aliases by @KevinJump in https://github.com/KevinJump/uSync/pull/1312
-* Sort segment values by segment as well as culture by @KevinJump in https://github.com/KevinJump/uSync/pull/1313
-* Validate the action up front and log only the parsed value by @KevinJump in https://github.com/KevinJump/uSync/pull/1314
-* Report a delete of an item already in the recycle bin as no change by @KevinJump in https://github.com/KevinJump/uSync/pull/1315
-* Merge v17/main into v18/main (2026-11-30) by @KevinJump in https://github.com/KevinJump/uSync/pull/1316
-* Update changelog for v18.3.4 release by @KevinJump in https://github.com/KevinJump/uSync/pull/1318
-
-
-**Full Changelog**: https://github.com/KevinJump/uSync/compare/v18.3.3...v18.3.4]]></description>
-    </item>
-    <item>
-      <title>uSync 17.6.4</title>
-      <link>https://github.com/Jumoo/uSync/releases/tag/v17.6.4</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/uSync/releases/tag/v17.6.4</guid>
-      <pubDate>Mon, 30 Nov 2026 16:38:51 GMT</pubDate>
-      <description><![CDATA[## What's Changed
-* Add uSync.Files and use it for the folder integrity health check by @KevinJump in https://github.com/KevinJump/uSync/pull/1294
-* Keep property changes when an import also moves the item by @KevinJump in https://github.com/KevinJump/uSync/pull/1301
-* Send recycle bin items as deletes, and delete content and media to the bin by @KevinJump in https://github.com/KevinJump/uSync/pull/1304
-* Rename uSync.Files to uSync.FolderChecks by @KevinJump in https://github.com/KevinJump/uSync/pull/1305
-* Show folder check details in the backoffice health check by @KevinJump in https://github.com/KevinJump/uSync/pull/1306
-* Show why a sync action failed in the dashboard by @KevinJump in https://github.com/KevinJump/uSync/pull/1309
-* Add segment mappers to translate content segment aliases by @KevinJump in https://github.com/KevinJump/uSync/pull/1312
-* Sort segment values by segment as well as culture by @KevinJump in https://github.com/KevinJump/uSync/pull/1313
-* Validate the action up front and log only the parsed value by @KevinJump in https://github.com/KevinJump/uSync/pull/1314
-* Report a delete of an item already in the recycle bin as no change by @KevinJump in https://github.com/KevinJump/uSync/pull/1315
-
-
-**Full Changelog**: https://github.com/KevinJump/uSync/compare/v17.6.3...v17.6.4]]></description>
     </item>
   </channel>
 </rss>

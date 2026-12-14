@@ -1,5 +1,31 @@
 [
   {
+    "package": "Jumoo.TranslationManager",
+    "title": "Translation Manager",
+    "category": "",
+    "repo": "Jumoo/Jumoo.TranslationManager.Issues",
+    "version": "18.7.0",
+    "publishedAt": "2026-12-14T11:37:51Z",
+    "nugetUrl": "https://www.nuget.org/packages/Jumoo.TranslationManager/18.7.0",
+    "githubUrl": "https://github.com/Jumoo/Jumoo.TranslationManager.Issues/releases/tag/v18.7.0",
+    "notes": "Brings the 17.13.0 changes to the v18 line: connector settings such as API keys are now stored encrypted, what users can see in Translation Manager follows their section access and translation permissions, and the update check sends less. We recommend upgrading.\n\n- Add: connector settings such as API keys and passwords are stored encrypted, using ASP.NET Data Protection (the same approach as Umbraco.AI). Settings you already have are encrypted the next time you save the connector's settings. If you copy a database to another site without its Data Protection keys, those settings read as not set, and the connector's settings page names the ones to enter again\n- Add: a `Translation:EncryptSensitiveSettings` setting. Set it to `false` in appsettings.json to keep connector settings unencrypted, as before\n- Change: what users can see in Translation Manager follows their section access and translation permissions. Jobs and pages in the Translation section need access to that section, and setup and licence screens need the Settings section. Sending to translation needs the Translation or Settings section, or a translation permission. Users with the Manage permission but no Translation section can still use the content app\n- Fix: a local site with no licence showed as unlicensed until it was restarted\n- Change: the update check sends only the installed version, and `Translation:AddOnPing` turns it off\n\n",
+    "prerelease": false,
+    "umbracoMajor": 18
+  },
+  {
+    "package": "Jumoo.TranslationManager",
+    "title": "Translation Manager",
+    "category": "",
+    "repo": "Jumoo/Jumoo.TranslationManager.Issues",
+    "version": "17.13.0",
+    "publishedAt": "2026-12-14T11:37:50Z",
+    "nugetUrl": "https://www.nuget.org/packages/Jumoo.TranslationManager/17.13.0",
+    "githubUrl": "https://github.com/Jumoo/Jumoo.TranslationManager.Issues/releases/tag/v17.13.0",
+    "notes": "A minor release. Connector settings such as API keys are now stored encrypted, what users can see in Translation Manager follows their section access and translation permissions, and the update check sends less. We recommend upgrading.\n\n- Add: connector settings such as API keys and passwords are stored encrypted, using ASP.NET Data Protection (the same approach as Umbraco.AI). Settings you already have are encrypted the next time you save the connector's settings. If you copy a database to another site without its Data Protection keys, those settings read as not set, and the connector's settings page names the ones to enter again\n- Add: a `Translation:EncryptSensitiveSettings` setting. Set it to `false` in appsettings.json to keep connector settings unencrypted, as before\n- Change: what users can see in Translation Manager follows their section access and translation permissions. Jobs and pages in the Translation section need access to that section, and setup and licence screens need the Settings section. Sending to translation needs the Translation or Settings section, or a translation permission. Users with the Manage permission but no Translation section can still use the content app\n- Fix: a local site with no licence showed as unlicensed until it was restarted\n- Change: the update check sends only the installed version, and `Translation:AddOnPing` turns it off\n\n",
+    "prerelease": false,
+    "umbracoMajor": 17
+  },
+  {
     "package": "uSync.Complete",
     "title": "uSync Complete",
     "category": "",
