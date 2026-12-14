@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T11:53:37.035Z",
+  "generatedAt": "2026-12-14T11:59:00.317Z",
   "packages": [
     {
       "package": "uSync",
@@ -163,11 +163,11 @@
       "category": "Translation Connectors",
       "repo": "Jumoo/Jumoo.TranslationManager.SmartCat",
       "ltsBranch": "v17/main",
-      "lastReleaseTag": "v17.0.1",
-      "lastReleaseDate": "2026-11-09T10:38:54Z",
-      "lastReleaseUrl": "https://github.com/Jumoo/Jumoo.TranslationManager.SmartCat/releases/tag/v17.0.1",
-      "commitsSince": 28,
-      "lastCommitDate": "2026-12-11T18:49:30Z"
+      "lastReleaseTag": "v17.1.0",
+      "lastReleaseDate": "2026-12-14T11:54:03Z",
+      "lastReleaseUrl": "https://github.com/Jumoo/Jumoo.TranslationManager.SmartCat/releases/tag/v17.1.0",
+      "commitsSince": 0,
+      "lastCommitDate": "2026-12-14T11:54:03Z"
     },
     {
       "package": "Jumoo.TranslationManager.Publicis",
