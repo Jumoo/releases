@@ -5,6 +5,22 @@
     <link>https://releases.jumoo.co.uk/</link>
     <description>Latest NuGet package releases from Jumoo</description>
     <item>
+      <title>DeepL Connector 17.5.0</title>
+      <link>https://github.com/Jumoo/Jumoo.TranslationManager.Connector.DeepL/releases/tag/v17.5.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.Connector.DeepL/releases/tag/v17.5.0</guid>
+      <pubDate>Mon, 14 Dec 2026 11:47:38 GMT</pubDate>
+      <description><![CDATA[### Added
+
+- DeepL style profiles. When the DeepL account has style profiles, the connector settings show a picker for the default profile, and the submit screen lets it be changed for one job. The profile used is shown on the submitted job. The picker is hidden when the account has no profiles or its plan doesn't include them.
+  A style profile brings its own glossaries, style rules and translation memories, so when one is used, mapped and pushed glossaries are not sent (DeepL rejects a request with both).
+
+### Changed
+
+- DeepL.net updated from 1.21.0 to 1.23.0, the first version with style profiles.
+- `IDeepLTranslationService` has a new member, `GetStyleProfilesAsync()`, and `Translate` and `UploadDocumentAsync` take an optional `styleProfileId` parameter. A class that implements the interface must add `GetStyleProfilesAsync()`, and code that calls either method must be recompiled against 17.5.0 (an added optional parameter changes the compiled signature). Sites that only use the connector through Translation Manager are not affected.
+]]></description>
+    </item>
+    <item>
       <title>Translation Manager 18.7.0</title>
       <link>https://github.com/Jumoo/Jumoo.TranslationManager.Issues/releases/tag/v18.7.0</link>
       <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.Issues/releases/tag/v18.7.0</guid>
@@ -32,6 +48,18 @@
 - Fix: a local site with no licence showed as unlicensed until it was restarted
 - Change: the update check sends only the installed version, and `Translation:AddOnPing` turns it off
 
+]]></description>
+    </item>
+    <item>
+      <title>CSV Connector 17.0.2</title>
+      <link>https://github.com/Jumoo/Jumoo.TranslationManager.CSV/releases/tag/v17.0.2</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.CSV/releases/tag/v17.0.2</guid>
+      <pubDate>Mon, 14 Dec 2026 11:37:22 GMT</pubDate>
+      <description><![CDATA[### Fixed
+
+- Removing a translation job now deletes its CSV files. Before, removing a job failed in the
+  connector and left the generated and uploaded CSV files in the translations folder. If a file
+  can't be deleted, the job is still removed and a warning is written to the log.
 ]]></description>
     </item>
     <item>
@@ -1108,54 +1136,6 @@ relations and API users along when they sync.
 
 - uSync 17.6.4.
 - Jumoo.Processing 17.6.2.
-]]></description>
-    </item>
-    <item>
-      <title>uSync Engage 17.1.1</title>
-      <link>https://github.com/Jumoo/uSync.Engage/releases/tag/v17.1.1</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/uSync.Engage/releases/tag/v17.1.1</guid>
-      <pubDate>Tue, 01 Dec 2026 09:25:15 GMT</pubDate>
-      <description><![CDATA[### Fixed
-
-- Pushing an A/B test project with uSync.Complete didn't send its tests' goals, so a test whose
-  goal wasn't on the other site yet arrived without one. The goal now goes with the test (#9).
-
-]]></description>
-    </item>
-    <item>
-      <title>uSync Engage 17.1.0</title>
-      <link>https://github.com/Jumoo/uSync.Engage/releases/tag/v17.1.0</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/uSync.Engage/releases/tag/v17.1.0</guid>
-      <pubDate>Mon, 30 Nov 2026 22:07:28 GMT</pubDate>
-      <description><![CDATA[Now needs uSync 17.6.4 or later.
-
-### Added
-
-- A/B test projects and tests are synced (#6). Only their set up is synced: variants, pages,
-  document types, goal and schedule. Results stay on each site.
-- Each variant's content moves between sites with it. Engage names a variant's content
-  segment after its numeric id, which is different on every site, so uSync files use the
-  variant's key and an import maps it back (#6).
-- Push and Pull for A/B test projects with uSync.Complete, from the project list in Engage.
-  The project's tests go with it while "Include children" is on (#8).
-
-### Fixed
-
-- A variant added in Engage was missing from the export until the site restarted, and its
-  content was written with the site's numeric segment (#7).
-- Deleting an A/B test in Engage didn't write a delete marker, so the next import brought it
-  back (#7).
-- The content of an A/B test's pages wasn't exported again when Engage added or removed a
-  variant's values (#7).
-- A/B test variants were written in a different order on each site, so a report kept
-  showing a change (#7).
-- The uSync progress view showed `aBProjects` and `aBTests` instead of the A/B handler names (#7).
-
-### Changed
-
-- `IEngageSyncHandler.EngageItemsChangedAsync` now returns the items it exported or marked
-  as deleted (#7).
-
 ]]></description>
     </item>
   </channel>

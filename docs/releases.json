@@ -1,5 +1,18 @@
 [
   {
+    "package": "Jumoo.TranslationManager.DeepL",
+    "title": "DeepL Connector",
+    "category": "Translation Connectors",
+    "repo": "Jumoo/Jumoo.TranslationManager.Connector.DeepL",
+    "version": "17.5.0",
+    "publishedAt": "2026-12-14T11:47:38Z",
+    "nugetUrl": "https://www.nuget.org/packages/Jumoo.TranslationManager.DeepL/17.5.0",
+    "githubUrl": "https://github.com/Jumoo/Jumoo.TranslationManager.Connector.DeepL/releases/tag/v17.5.0",
+    "notes": "### Added\n\n- DeepL style profiles. When the DeepL account has style profiles, the connector settings show a picker for the default profile, and the submit screen lets it be changed for one job. The profile used is shown on the submitted job. The picker is hidden when the account has no profiles or its plan doesn't include them.\n  A style profile brings its own glossaries, style rules and translation memories, so when one is used, mapped and pushed glossaries are not sent (DeepL rejects a request with both).\n\n### Changed\n\n- DeepL.net updated from 1.21.0 to 1.23.0, the first version with style profiles.\n- `IDeepLTranslationService` has a new member, `GetStyleProfilesAsync()`, and `Translate` and `UploadDocumentAsync` take an optional `styleProfileId` parameter. A class that implements the interface must add `GetStyleProfilesAsync()`, and code that calls either method must be recompiled against 17.5.0 (an added optional parameter changes the compiled signature). Sites that only use the connector through Translation Manager are not affected.\n",
+    "prerelease": false,
+    "umbracoMajor": 17
+  },
+  {
     "package": "Jumoo.TranslationManager",
     "title": "Translation Manager",
     "category": "",
@@ -22,6 +35,19 @@
     "nugetUrl": "https://www.nuget.org/packages/Jumoo.TranslationManager/17.13.0",
     "githubUrl": "https://github.com/Jumoo/Jumoo.TranslationManager.Issues/releases/tag/v17.13.0",
     "notes": "A minor release. Connector settings such as API keys are now stored encrypted, what users can see in Translation Manager follows their section access and translation permissions, and the update check sends less. We recommend upgrading.\n\n- Add: connector settings such as API keys and passwords are stored encrypted, using ASP.NET Data Protection (the same approach as Umbraco.AI). Settings you already have are encrypted the next time you save the connector's settings. If you copy a database to another site without its Data Protection keys, those settings read as not set, and the connector's settings page names the ones to enter again\n- Add: a `Translation:EncryptSensitiveSettings` setting. Set it to `false` in appsettings.json to keep connector settings unencrypted, as before\n- Change: what users can see in Translation Manager follows their section access and translation permissions. Jobs and pages in the Translation section need access to that section, and setup and licence screens need the Settings section. Sending to translation needs the Translation or Settings section, or a translation permission. Users with the Manage permission but no Translation section can still use the content app\n- Fix: a local site with no licence showed as unlicensed until it was restarted\n- Change: the update check sends only the installed version, and `Translation:AddOnPing` turns it off\n\n",
+    "prerelease": false,
+    "umbracoMajor": 17
+  },
+  {
+    "package": "Jumoo.TranslationManager.CSV",
+    "title": "CSV Connector",
+    "category": "Translation Connectors",
+    "repo": "Jumoo/Jumoo.TranslationManager.CSV",
+    "version": "17.0.2",
+    "publishedAt": "2026-12-14T11:37:22Z",
+    "nugetUrl": "https://www.nuget.org/packages/Jumoo.TranslationManager.CSV/17.0.2",
+    "githubUrl": "https://github.com/Jumoo/Jumoo.TranslationManager.CSV/releases/tag/v17.0.2",
+    "notes": "### Fixed\n\n- Removing a translation job now deletes its CSV files. Before, removing a job failed in the\n  connector and left the generated and uploaded CSV files in the translations folder. If a file\n  can't be deleted, the job is still removed and a warning is written to the log.\n",
     "prerelease": false,
     "umbracoMajor": 17
   },
