@@ -5,6 +5,37 @@
     <link>https://releases.jumoo.co.uk/</link>
     <description>Latest NuGet package releases from Jumoo</description>
     <item>
+      <title>SmartCat Connector 17.1.0</title>
+      <link>https://github.com/Jumoo/Jumoo.TranslationManager.SmartCat/releases/tag/v17.1.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.SmartCat/releases/tag/v17.1.0</guid>
+      <pubDate>Mon, 14 Dec 2026 11:54:03 GMT</pubDate>
+      <description><![CDATA[## What's changed
+
+- **The SmartCat app key is only shown to users with the Settings section** (Jumoo/jumoo-context#222). Before this release, any backoffice user could read the app key through Translation Manager's provider settings. The connector now hides the key from users without Settings access, and its own settings endpoint needs the Settings section too.
+- **Save files is off by default.** It keeps a copy of the XLIFF sent to and received from SmartCat, and those copies hold page content. Sites that turned it on keep it on. Copies already saved are deleted when their job is removed.
+- **Needs Translation Manager 17.9.0 or later** (was 17.5.3). Upgrade Translation Manager first.
+- Client build tooling: vite 8.4.0, plus development-only updates to the Umbraco backoffice's dependencies (tiptap, prosemirror-view, dompurify, monaco-editor, ws). None of these ship in the package.
+
+**Full Changelog**: https://github.com/Jumoo/Jumoo.TranslationManager.SmartCat/compare/v17.0.1...v17.1.0
+]]></description>
+    </item>
+    <item>
+      <title>DeepL Connector 19.1.0</title>
+      <link>https://github.com/Jumoo/Jumoo.TranslationManager.Connector.DeepL/releases/tag/v19.1.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.Connector.DeepL/releases/tag/v19.1.0</guid>
+      <pubDate>Mon, 14 Dec 2026 11:53:21 GMT</pubDate>
+      <description><![CDATA[### Added
+
+- DeepL style profiles. When the DeepL account has style profiles, the connector settings show a picker for the default profile, and the submit screen lets it be changed for one job. The profile used is shown on the submitted job. The picker is hidden when the account has no profiles or its plan doesn't include them.
+  A style profile brings its own glossaries, style rules and translation memories, so when one is used, mapped and pushed glossaries are not sent (DeepL rejects a request with both).
+
+### Changed
+
+- DeepL.net updated from 1.21.0 to 1.23.0, the first version with style profiles.
+- `IDeepLTranslationService` has a new member, `GetStyleProfilesAsync()`, and `Translate` and `UploadDocumentAsync` take an optional `styleProfileId` parameter. A class that implements the interface must add `GetStyleProfilesAsync()`, and code that calls either method must be recompiled against 19.1.0 (an added optional parameter changes the compiled signature). Sites that only use the connector through Translation Manager are not affected.
+]]></description>
+    </item>
+    <item>
       <title>DeepL Connector 17.5.0</title>
       <link>https://github.com/Jumoo/Jumoo.TranslationManager.Connector.DeepL/releases/tag/v17.5.0</link>
       <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.Connector.DeepL/releases/tag/v17.5.0</guid>
@@ -1006,136 +1037,6 @@ in 18.5.0.
 
 
 **Full Changelog**: https://github.com/Jumoo/Jumoo.TranslationManager.GlobalLink/compare/v17.1.3...v17.1.4
-]]></description>
-    </item>
-    <item>
-      <title>uSync Complete 18.5.0</title>
-      <link>https://github.com/Jumoo/uSync.Complete.Issues/releases/tag/v18.5.0</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/uSync.Complete.Issues/releases/tag/v18.5.0</guid>
-      <pubDate>Tue, 01 Dec 2026 11:23:07 GMT</pubDate>
-      <description><![CDATA[# v18.5.0
-
-18.5.0 brings the 17.7.2 and 17.8.0 changes to Umbraco 18. It adds trusted servers to Publisher, shows each item's sync status and
-dependencies on its Info tab, and adds a Sync Check to a server's Sync view.
-It also lets you push deletes from the recycle bin, and brings custom
-relations and API users along when they sync.
-
-## Added
-
-- Publisher: trusted servers. A server can accept pushes and pulls from a
-  list of named servers, each with its own key. Set them up from the new
-  Trusted tab in the Publisher section. Adding a server creates its key and
-  shows the config to put on the sending server. Sites with no trusted
-  servers set work as before.
-- Publisher: the Info tab for content and media has a Publisher box showing
-  how the item compares with each server you can push to (up to date,
-  different, not on the server), and a dependencies box listing what would
-  go with it, with links to each item.
-  ([#325](https://github.com/Jumoo/uSync.Complete.Issues/issues/325))
-- Publisher: a Check button on a server's Sync view compares this site's
-  settings (document types, data types and so on) with the server's,
-  without changing anything.
-  ([#323](https://github.com/Jumoo/uSync.Complete.Issues/issues/323))
-- Publisher: pushing a page or media item from the recycle bin now removes
-  it on the target. Media goes to the target's recycle bin.
-- Publisher: a content push that includes config brings the page's
-  relations from custom relation types with it.
-- User sync keeps an API user's kind and key. The new
-  `IncludeClientCredentials` setting, off by default, also syncs their
-  client credentials. Set it on the user handler, or for every set as
-  `uSync:People:IncludeClientCredentials`.
-  ([KevinJump/uSync#1221](https://github.com/KevinJump/uSync/issues/1221))
-- JSON schema files for the Publisher and Exporter settings, so
-  appsettings.json gets completion and descriptions.
-  ([#215](https://github.com/Jumoo/uSync.Complete.Issues/issues/215))
-
-## Changed
-
-- Push, pull and export runs write less to the database at each step, so
-  long runs finish sooner and their history takes up less space.
-- Publisher reports say when the receiving site's views are compiled into
-  its build, and leave view files out, as copying them has no effect there.
-  ([#315](https://github.com/Jumoo/uSync.Complete.Issues/issues/315))
-- Pushing to a server without a Publisher licence now shows a clear message.
-- For developers: `UserSerializer`'s constructor takes two more parameters
-  (`IServiceScopeFactory`, `IConfiguration`).
-
-## Fixed
-
-- Publisher: Push and Pull now show for namespaced entity types, such as
-  Umbraco Commerce's countries and store settings.
-- The compare tab now shows for media opened by key.
-- Publisher: dependency lists stay current after items are moved, relations
-  change, or data types change.
-
-## Updated
-
-- uSync 18.3.4.
-- Jumoo.Processing 18.4.2.
-]]></description>
-    </item>
-    <item>
-      <title>uSync Complete 17.8.0</title>
-      <link>https://github.com/Jumoo/uSync.Complete.Issues/releases/tag/v17.8.0</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/uSync.Complete.Issues/releases/tag/v17.8.0</guid>
-      <pubDate>Tue, 01 Dec 2026 11:23:06 GMT</pubDate>
-      <description><![CDATA[# v17.8.0
-
-17.8.0 adds trusted servers to Publisher, shows each item's sync status and
-dependencies on its Info tab, and adds a Sync Check to a server's Sync view.
-It also lets you push deletes from the recycle bin, and brings custom
-relations and API users along when they sync.
-
-## Added
-
-- Publisher: trusted servers. A server can accept pushes and pulls from a
-  list of named servers, each with its own key. Set them up from the new
-  Trusted tab in the Publisher section. Adding a server creates its key and
-  shows the config to put on the sending server. Sites with no trusted
-  servers set work as before.
-- Publisher: the Info tab for content and media has a Publisher box showing
-  how the item compares with each server you can push to (up to date,
-  different, not on the server), and a dependencies box listing what would
-  go with it, with links to each item.
-  ([#325](https://github.com/Jumoo/uSync.Complete.Issues/issues/325))
-- Publisher: a Check button on a server's Sync view compares this site's
-  settings (document types, data types and so on) with the server's,
-  without changing anything.
-  ([#323](https://github.com/Jumoo/uSync.Complete.Issues/issues/323))
-- Publisher: pushing a page or media item from the recycle bin now removes
-  it on the target. Media goes to the target's recycle bin.
-- Publisher: a content push that includes config brings the page's
-  relations from custom relation types with it.
-- User sync keeps an API user's kind and key. The new
-  `IncludeClientCredentials` setting, off by default, also syncs their
-  client credentials. Set it on the user handler, or for every set as
-  `uSync:People:IncludeClientCredentials`.
-  ([KevinJump/uSync#1221](https://github.com/KevinJump/uSync/issues/1221))
-- JSON schema files for the Publisher and Exporter settings, so
-  appsettings.json gets completion and descriptions.
-  ([#215](https://github.com/Jumoo/uSync.Complete.Issues/issues/215))
-
-## Changed
-
-- Publisher reports say when the receiving site's views are compiled into
-  its build, and leave view files out, as copying them has no effect there.
-  ([#315](https://github.com/Jumoo/uSync.Complete.Issues/issues/315))
-- Pushing to a server without a Publisher licence now shows a clear message.
-- For developers: `UserSerializer`'s constructor takes two more parameters
-  (`IServiceScopeFactory`, `IConfiguration`).
-
-## Fixed
-
-- Publisher: Push and Pull now show for namespaced entity types, such as
-  Umbraco Commerce's countries and store settings.
-- The compare tab now shows for media opened by key.
-- Publisher: dependency lists stay current after items are moved, relations
-  change, or data types change.
-
-## Updated
-
-- uSync 17.6.4.
-- Jumoo.Processing 17.6.2.
 ]]></description>
     </item>
   </channel>

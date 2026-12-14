@@ -1,5 +1,31 @@
 [
   {
+    "package": "Jumoo.TranslationManager.SmartCat",
+    "title": "SmartCat Connector",
+    "category": "Translation Connectors",
+    "repo": "Jumoo/Jumoo.TranslationManager.SmartCat",
+    "version": "17.1.0",
+    "publishedAt": "2026-12-14T11:54:03Z",
+    "nugetUrl": "https://www.nuget.org/packages/Jumoo.TranslationManager.SmartCat/17.1.0",
+    "githubUrl": "https://github.com/Jumoo/Jumoo.TranslationManager.SmartCat/releases/tag/v17.1.0",
+    "notes": "## What's changed\n\n- **The SmartCat app key is only shown to users with the Settings section** (Jumoo/jumoo-context#222). Before this release, any backoffice user could read the app key through Translation Manager's provider settings. The connector now hides the key from users without Settings access, and its own settings endpoint needs the Settings section too.\n- **Save files is off by default.** It keeps a copy of the XLIFF sent to and received from SmartCat, and those copies hold page content. Sites that turned it on keep it on. Copies already saved are deleted when their job is removed.\n- **Needs Translation Manager 17.9.0 or later** (was 17.5.3). Upgrade Translation Manager first.\n- Client build tooling: vite 8.4.0, plus development-only updates to the Umbraco backoffice's dependencies (tiptap, prosemirror-view, dompurify, monaco-editor, ws). None of these ship in the package.\n\n**Full Changelog**: https://github.com/Jumoo/Jumoo.TranslationManager.SmartCat/compare/v17.0.1...v17.1.0\n",
+    "prerelease": false,
+    "umbracoMajor": 17
+  },
+  {
+    "package": "Jumoo.TranslationManager.DeepL",
+    "title": "DeepL Connector",
+    "category": "Translation Connectors",
+    "repo": "Jumoo/Jumoo.TranslationManager.Connector.DeepL",
+    "version": "19.1.0",
+    "publishedAt": "2026-12-14T11:53:21Z",
+    "nugetUrl": "https://www.nuget.org/packages/Jumoo.TranslationManager.DeepL/19.1.0",
+    "githubUrl": "https://github.com/Jumoo/Jumoo.TranslationManager.Connector.DeepL/releases/tag/v19.1.0",
+    "notes": "### Added\n\n- DeepL style profiles. When the DeepL account has style profiles, the connector settings show a picker for the default profile, and the submit screen lets it be changed for one job. The profile used is shown on the submitted job. The picker is hidden when the account has no profiles or its plan doesn't include them.\n  A style profile brings its own glossaries, style rules and translation memories, so when one is used, mapped and pushed glossaries are not sent (DeepL rejects a request with both).\n\n### Changed\n\n- DeepL.net updated from 1.21.0 to 1.23.0, the first version with style profiles.\n- `IDeepLTranslationService` has a new member, `GetStyleProfilesAsync()`, and `Translate` and `UploadDocumentAsync` take an optional `styleProfileId` parameter. A class that implements the interface must add `GetStyleProfilesAsync()`, and code that calls either method must be recompiled against 19.1.0 (an added optional parameter changes the compiled signature). Sites that only use the connector through Translation Manager are not affected.\n",
+    "prerelease": false,
+    "umbracoMajor": 19
+  },
+  {
     "package": "Jumoo.TranslationManager.DeepL",
     "title": "DeepL Connector",
     "category": "Translation Connectors",
