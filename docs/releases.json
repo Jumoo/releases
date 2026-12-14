@@ -1,5 +1,18 @@
 [
   {
+    "package": "Jumoo.TranslationManager.GlobalLink",
+    "title": "GlobalLink Connector",
+    "category": "Translation Connectors",
+    "repo": "Jumoo/Jumoo.TranslationManager.GlobalLink",
+    "version": "17.2.0",
+    "publishedAt": "2026-12-14T12:15:10Z",
+    "nugetUrl": "https://www.nuget.org/packages/Jumoo.TranslationManager.GlobalLink/17.2.0",
+    "githubUrl": "https://github.com/Jumoo/Jumoo.TranslationManager.GlobalLink/releases/tag/v17.2.0",
+    "notes": "This release changes how the connector handles credentials and saved files. Check the first\nthree items under Changed before upgrading.\n\n### Changed\n\n- The GlobalLink credentials endpoints (`GetAuth` and `UpdateAuth`) now need access to the\n  Settings section. Backoffice users with the Translation section but not Settings get a 403\n  and can no longer see or change the username, password or service URL. Give the Settings\n  section to anyone who manages the GlobalLink credentials.\n- `saveOutgoingFiles` now defaults to `false`, so the connector no longer keeps a copy of every\n  file it sends to GlobalLink. To keep saving them, set `Translation:globalLink:saveOutgoingFiles`\n  to `true` in appsettings.\n- Files the connector writes to Umbraco's local temp folder (`GlobalLink` and `GlobalLink/out`)\n  are deleted once they are more than seven days old. The cleanup runs when the connector\n  loads, when translation settings are saved, and after each file it writes. Copy out any saved\n  files you want to keep before upgrading.\n- The `GlobalLinkSettings` initializer defaults now match the values used when nothing is\n  saved: the production GlobalLink Connect URL, no connector id, and the `XLIFF` file type.\n  Saved settings are not affected; this only matters to code that creates `GlobalLinkSettings`\n  itself.\n\n### Fixed\n\n- If the connector can't save its copy of an outgoing file, it logs a warning and still sends\n  the job to GlobalLink, instead of failing the submission.\n- Temporary upload file names use a 24-hour timestamp, so files saved twelve hours apart no\n  longer get the same name.\n\n\n**Full Changelog**: https://github.com/Jumoo/Jumoo.TranslationManager.GlobalLink/compare/v17.1.4...v17.2.0\n",
+    "prerelease": false,
+    "umbracoMajor": 17
+  },
+  {
     "package": "Jumoo.TranslationManager.SmartCat",
     "title": "SmartCat Connector",
     "category": "Translation Connectors",

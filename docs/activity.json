@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T12:24:32.657Z",
+  "generatedAt": "2026-12-14T14:24:06.015Z",
   "packages": [
     {
       "package": "uSync",
@@ -70,8 +70,8 @@
       "lastReleaseTag": "v17.0.4",
       "lastReleaseDate": "2026-11-16T10:36:38Z",
       "lastReleaseUrl": "https://github.com/Jumoo/uSyncMigrations/releases/tag/v17.0.4",
-      "commitsSince": 10,
-      "lastCommitDate": "2026-12-14T10:57:12Z"
+      "commitsSince": 12,
+      "lastCommitDate": "2026-12-14T12:42:00Z"
     },
     {
       "package": "uSync.Hangfire",
@@ -144,18 +144,6 @@
       "lastReleaseUrl": "https://github.com/Jumoo/Jumoo.TranslationManager.CSV/releases/tag/v18.0.3",
       "commitsSince": 30,
       "lastCommitDate": "2026-12-05T09:52:56Z"
-    },
-    {
-      "package": "Jumoo.TranslationManager.UmbracoAI",
-      "title": "UmbracoAI Connector",
-      "category": "Translation Connectors",
-      "repo": "Jumoo/Jumoo.TranslationManager.UmbracoAI",
-      "ltsBranch": "v17/main",
-      "lastReleaseTag": "v17.3.0",
-      "lastReleaseDate": "2026-11-11T10:29:47Z",
-      "lastReleaseUrl": "https://github.com/Jumoo/Jumoo.TranslationManager.UmbracoAI/releases/tag/v17.3.0",
-      "commitsSince": 22,
-      "lastCommitDate": "2026-12-11T18:49:36Z"
     },
     {
       "package": "Jumoo.TranslationManager.SmartCat",
@@ -298,8 +286,8 @@
       "lastReleaseTag": "v17.3.2",
       "lastReleaseDate": "2026-11-23T11:53:40Z",
       "lastReleaseUrl": "https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/releases/tag/v17.3.2",
-      "commitsSince": 22,
-      "lastCommitDate": "2026-12-14T12:09:37Z"
+      "commitsSince": 24,
+      "lastCommitDate": "2026-12-14T14:14:19Z"
     },
     {
       "package": "uSync.Automate",
@@ -334,8 +322,8 @@
       "lastReleaseTag": "v17.5.0",
       "lastReleaseDate": "2026-11-13T14:32:55Z",
       "lastReleaseUrl": "https://github.com/Jumoo/umbraco.community.powertoys/releases/tag/v17.5.0",
-      "commitsSince": 20,
-      "lastCommitDate": "2026-12-14T09:16:06Z"
+      "commitsSince": 22,
+      "lastCommitDate": "2026-12-14T14:14:23Z"
     },
     {
       "package": "Jumoo.Processing",
@@ -371,7 +359,7 @@
       "lastReleaseDate": null,
       "lastReleaseUrl": null,
       "commitsSince": null,
-      "lastCommitDate": "2026-12-14T09:21:45Z"
+      "lastCommitDate": "2026-12-14T12:28:41Z"
     }
   ]
 }
