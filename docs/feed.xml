@@ -5,6 +5,67 @@
     <link>https://releases.jumoo.co.uk/</link>
     <description>Latest NuGet package releases from Jumoo</description>
     <item>
+      <title>uSync Portal 0.2.0-beta</title>
+      <link>https://github.com/Jumoo/uSync.Portal/releases/tag/v0.2.0-beta</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/uSync.Portal/releases/tag/v0.2.0-beta</guid>
+      <pubDate>Mon, 14 Dec 2026 16:35:36 GMT</pubDate>
+      <description><![CDATA[## What's Changed
+* After 0.1.1-beta: pin it in the install steps, and version nightlies 0.1.2 by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/37
+* Ignore the local .claude folder by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/38
+* Only one deploy at a time per site by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/40
+* Put log and cache controls in the box header, line up uSync buttons by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/39
+* Cancel deploy runs, and say why a queued one hasn't started by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/41
+* Activity page: who did what, from the audit log by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/42
+* Sites overview as a table, with columns components can add by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/43
+* Warn before https certificates expire by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/44
+* Alerts: background checks sent to a webhook and by email by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/45
+* Security audit (Dec 2026): webhook url out of logs, no storage folders in wwwroot by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/46
+* Keep the dashboard's site status current by polling by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/47
+
+
+**Full Changelog**: https://github.com/Jumoo/uSync.Portal/compare/v0.1.1-beta...v0.2.0-beta]]></description>
+    </item>
+    <item>
+      <title>GlobalLink Connector 18.1.0</title>
+      <link>https://github.com/Jumoo/Jumoo.TranslationManager.GlobalLink/releases/tag/v18.1.0</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.GlobalLink/releases/tag/v18.1.0</guid>
+      <pubDate>Mon, 14 Dec 2026 14:13:12 GMT</pubDate>
+      <description><![CDATA[This release changes how the connector handles credentials and saved files. Check the first
+three items under Changed before upgrading.
+
+### Changed
+
+- The GlobalLink credentials endpoints (`GetAuth` and `UpdateAuth`) now need access to the
+  Settings section. Backoffice users with the Translation section but not Settings get a 403
+  and can no longer see or change the username, password or service URL. Give the Settings
+  section to anyone who manages the GlobalLink credentials.
+- `saveOutgoingFiles` now defaults to `false`, so the connector no longer keeps a copy of every
+  file it sends to GlobalLink. To keep saving them, set `Translation:globalLink:saveOutgoingFiles`
+  to `true` in appsettings.
+- Files the connector writes to Umbraco's local temp folder (`GlobalLink` and `GlobalLink/out`)
+  are deleted once they are more than seven days old. The cleanup runs when the connector
+  loads, when translation settings are saved, and after each file it writes. Copy out any saved
+  files you want to keep before upgrading.
+  The cleanup when settings are saved needs Translation Manager 18.6.0 or later, because
+  earlier 18.x versions don't raise the settings-saved event. On those versions the cleanup
+  still runs when the connector loads and after each file it writes.
+- The `GlobalLinkSettings` initializer defaults now match the values used when nothing is
+  saved: the production GlobalLink Connect URL, no connector id, and the `XLIFF` file type.
+  Saved settings are not affected; this only matters to code that creates `GlobalLinkSettings`
+  itself.
+
+### Fixed
+
+- If the connector can't save its copy of an outgoing file, it logs a warning and still sends
+  the job to GlobalLink, instead of failing the submission.
+- Temporary upload file names use a 24-hour timestamp, so files saved twelve hours apart no
+  longer get the same name.
+
+
+**Full Changelog**: https://github.com/Jumoo/Jumoo.TranslationManager.GlobalLink/compare/v18.0.3...v18.1.0
+]]></description>
+    </item>
+    <item>
       <title>GlobalLink Connector 17.2.0</title>
       <link>https://github.com/Jumoo/Jumoo.TranslationManager.GlobalLink/releases/tag/v17.2.0</link>
       <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.GlobalLink/releases/tag/v17.2.0</guid>
@@ -1022,44 +1083,6 @@ in 18.5.0.
 
 
 **Full Changelog**: https://github.com/Jumoo/uSync.Umbraco.Commerce/compare/v17.1.2...v17.2.0]]></description>
-    </item>
-    <item>
-      <title>GlobalLink Connector 18.0.3</title>
-      <link>https://github.com/Jumoo/Jumoo.TranslationManager.GlobalLink/releases/tag/v18.0.3</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.GlobalLink/releases/tag/v18.0.3</guid>
-      <pubDate>Tue, 01 Dec 2026 12:06:19 GMT</pubDate>
-      <description><![CDATA[### Fixed
-
-- The Copy source, Split HTML, Remove blanks and Inline codes settings are now returned with
-  the connector's options, so the settings screen shows the saved values instead of the
-  defaults. The XLIFF format option is returned as `xliffFormat`, the key the screen reads.
-
-
-**Full Changelog**: https://github.com/Jumoo/Jumoo.TranslationManager.GlobalLink/compare/v18.0.2...v18.0.3
-]]></description>
-    </item>
-    <item>
-      <title>CSV Connector 18.0.3</title>
-      <link>https://github.com/Jumoo/Jumoo.TranslationManager.CSV/releases/tag/v18.0.3</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.CSV/releases/tag/v18.0.3</guid>
-      <pubDate>Tue, 01 Dec 2026 12:05:18 GMT</pubDate>
-      <description><![CDATA[### Fixed
-
-- The date format set on the settings screen is now used in file names. The connector read
-  `dateTemplate` while the screen saves `fileDate`; it now reads `fileDate`, and still reads
-  `dateTemplate` for config set under the old key.
-- Uploaded files are saved under the configured folder. The upload path read its folder setting
-  from the wrong connector alias.
-- The default Include header line option reads `includeHeaderLine`, the key the screen and the
-  connector use.
-
-### Changed
-
-- The package no longer ships the backoffice client's build files (`package.json` and friends)
-  as content.
-- Dependency updates for the backoffice client (the npm-dependencies group).
-
-]]></description>
     </item>
   </channel>
 </rss>

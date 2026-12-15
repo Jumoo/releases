@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T14:24:06.015Z",
+  "generatedAt": "2026-12-15T00:39:02.222Z",
   "packages": [
     {
       "package": "uSync",
@@ -70,8 +70,8 @@
       "lastReleaseTag": "v17.0.4",
       "lastReleaseDate": "2026-11-16T10:36:38Z",
       "lastReleaseUrl": "https://github.com/Jumoo/uSyncMigrations/releases/tag/v17.0.4",
-      "commitsSince": 12,
-      "lastCommitDate": "2026-12-14T12:42:00Z"
+      "commitsSince": 19,
+      "lastCommitDate": "2026-12-14T16:25:10Z"
     },
     {
       "package": "uSync.Hangfire",
@@ -144,6 +144,18 @@
       "lastReleaseUrl": "https://github.com/Jumoo/Jumoo.TranslationManager.CSV/releases/tag/v18.0.3",
       "commitsSince": 30,
       "lastCommitDate": "2026-12-05T09:52:56Z"
+    },
+    {
+      "package": "Jumoo.TranslationManager.UmbracoAI",
+      "title": "UmbracoAI Connector",
+      "category": "Translation Connectors",
+      "repo": "Jumoo/Jumoo.TranslationManager.UmbracoAI",
+      "ltsBranch": "v17/main",
+      "lastReleaseTag": "v17.3.0",
+      "lastReleaseDate": "2026-11-11T10:29:47Z",
+      "lastReleaseUrl": "https://github.com/Jumoo/Jumoo.TranslationManager.UmbracoAI/releases/tag/v17.3.0",
+      "commitsSince": 22,
+      "lastCommitDate": "2026-12-11T18:49:36Z"
     },
     {
       "package": "Jumoo.TranslationManager.SmartCat",
@@ -359,7 +371,7 @@
       "lastReleaseDate": null,
       "lastReleaseUrl": null,
       "commitsSince": null,
-      "lastCommitDate": "2026-12-14T12:28:41Z"
+      "lastCommitDate": "2026-12-14T16:40:01Z"
     }
   ]
 }

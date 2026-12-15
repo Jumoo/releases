@@ -1,5 +1,32 @@
 [
   {
+    "package": "uSync.Portal",
+    "title": "uSync Portal",
+    "category": "Other",
+    "repo": "Jumoo/uSync.Portal",
+    "version": "0.2.0-beta",
+    "publishedAt": "2026-12-14T16:35:36Z",
+    "nugetUrl": "https://www.nuget.org/packages/uSync.Portal/0.2.0-beta",
+    "githubUrl": "https://github.com/Jumoo/uSync.Portal/releases/tag/v0.2.0-beta",
+    "notes": "## What's Changed\n* After 0.1.1-beta: pin it in the install steps, and version nightlies 0.1.2 by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/37\n* Ignore the local .claude folder by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/38\n* Only one deploy at a time per site by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/40\n* Put log and cache controls in the box header, line up uSync buttons by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/39\n* Cancel deploy runs, and say why a queued one hasn't started by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/41\n* Activity page: who did what, from the audit log by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/42\n* Sites overview as a table, with columns components can add by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/43\n* Warn before https certificates expire by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/44\n* Alerts: background checks sent to a webhook and by email by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/45\n* Security audit (Dec 2026): webhook url out of logs, no storage folders in wwwroot by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/46\n* Keep the dashboard's site status current by polling by @KevinJump in https://github.com/Jumoo/uSync.Portal/pull/47\n\n\n**Full Changelog**: https://github.com/Jumoo/uSync.Portal/compare/v0.1.1-beta...v0.2.0-beta",
+    "prerelease": true,
+    "umbracoMajor": 0,
+    "standalone": true
+  },
+  {
+    "package": "Jumoo.TranslationManager.GlobalLink",
+    "title": "GlobalLink Connector",
+    "category": "Translation Connectors",
+    "repo": "Jumoo/Jumoo.TranslationManager.GlobalLink",
+    "version": "18.1.0",
+    "publishedAt": "2026-12-14T14:13:12Z",
+    "nugetUrl": "https://www.nuget.org/packages/Jumoo.TranslationManager.GlobalLink/18.1.0",
+    "githubUrl": "https://github.com/Jumoo/Jumoo.TranslationManager.GlobalLink/releases/tag/v18.1.0",
+    "notes": "This release changes how the connector handles credentials and saved files. Check the first\nthree items under Changed before upgrading.\n\n### Changed\n\n- The GlobalLink credentials endpoints (`GetAuth` and `UpdateAuth`) now need access to the\n  Settings section. Backoffice users with the Translation section but not Settings get a 403\n  and can no longer see or change the username, password or service URL. Give the Settings\n  section to anyone who manages the GlobalLink credentials.\n- `saveOutgoingFiles` now defaults to `false`, so the connector no longer keeps a copy of every\n  file it sends to GlobalLink. To keep saving them, set `Translation:globalLink:saveOutgoingFiles`\n  to `true` in appsettings.\n- Files the connector writes to Umbraco's local temp folder (`GlobalLink` and `GlobalLink/out`)\n  are deleted once they are more than seven days old. The cleanup runs when the connector\n  loads, when translation settings are saved, and after each file it writes. Copy out any saved\n  files you want to keep before upgrading.\n  The cleanup when settings are saved needs Translation Manager 18.6.0 or later, because\n  earlier 18.x versions don't raise the settings-saved event. On those versions the cleanup\n  still runs when the connector loads and after each file it writes.\n- The `GlobalLinkSettings` initializer defaults now match the values used when nothing is\n  saved: the production GlobalLink Connect URL, no connector id, and the `XLIFF` file type.\n  Saved settings are not affected; this only matters to code that creates `GlobalLinkSettings`\n  itself.\n\n### Fixed\n\n- If the connector can't save its copy of an outgoing file, it logs a warning and still sends\n  the job to GlobalLink, instead of failing the submission.\n- Temporary upload file names use a 24-hour timestamp, so files saved twelve hours apart no\n  longer get the same name.\n\n\n**Full Changelog**: https://github.com/Jumoo/Jumoo.TranslationManager.GlobalLink/compare/v18.0.3...v18.1.0\n",
+    "prerelease": false,
+    "umbracoMajor": 18
+  },
+  {
     "package": "Jumoo.TranslationManager.GlobalLink",
     "title": "GlobalLink Connector",
     "category": "Translation Connectors",
