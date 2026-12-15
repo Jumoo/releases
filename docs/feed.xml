@@ -5,6 +5,67 @@
     <link>https://releases.jumoo.co.uk/</link>
     <description>Latest NuGet package releases from Jumoo</description>
     <item>
+      <title>Maintenance Mode 19.0.1</title>
+      <link>https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/releases/tag/v19.0.1</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/releases/tag/v19.0.1</guid>
+      <pubDate>Tue, 15 Dec 2026 09:53:25 GMT</pubDate>
+      <description><![CDATA[## What's Changed
+* Validate the backoffice antiforgery token on the legacy dashboard API by @henryjump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/168
+* Register English localization under the en culture by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/169
+* Tighten dashboard API access and settings handling by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/170
+* Merge v17/main into v19/main (2026-12-15) by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/172
+* Add 19.0.1 changelog entry by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/175
+
+
+**Full Changelog**: https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/compare/v19.0.0...v19.0.1]]></description>
+    </item>
+    <item>
+      <title>Maintenance Mode 18.2.5</title>
+      <link>https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/releases/tag/v18.2.5</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/releases/tag/v18.2.5</guid>
+      <pubDate>Tue, 15 Dec 2026 09:53:08 GMT</pubDate>
+      <description><![CDATA[## What's Changed
+* Add 17.3.2 changelog entry by @henryjump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/154
+* Merge v17/main into v18/main (2026-12-01) by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/155
+* Update security policy by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/158
+* Generate SBOMs in the release workflow by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/159
+* Ignore .NET major bumps in dependabot by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/161
+* Call the shared build workflow from Jumoo/workflows by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/162
+* Call the shared release workflow by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/163
+* Bump vite from 8.3.8 to 8.4.0 in /Our.Umbraco.MaintenanceMode.Client/maintenance-client in the npm-dependencies group across 1 directory by @dependabot[bot] in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/157
+* Bump dompurify and monaco-editor in /Our.Umbraco.MaintenanceMode.Client/maintenance-client by @dependabot[bot] in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/160
+* Add a prerelease workflow for the nightly feed by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/165
+* Merge v17 into v18 (2026-12-07) by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/166
+* Require content section access on the dashboard API by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/171
+* Add 18.2.5 changelog entry by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/174
+
+
+**Full Changelog**: https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/compare/v18.2.4...v18.2.5]]></description>
+    </item>
+    <item>
+      <title>Maintenance Mode 17.3.3</title>
+      <link>https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/releases/tag/v17.3.3</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/releases/tag/v17.3.3</guid>
+      <pubDate>Tue, 15 Dec 2026 09:53:05 GMT</pubDate>
+      <description><![CDATA[## What's Changed
+* Add 17.3.2 changelog entry by @henryjump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/154
+* Update security policy by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/158
+* Generate SBOMs in the release workflow by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/159
+* Ignore .NET major bumps in dependabot by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/161
+* Call the shared build workflow from Jumoo/workflows by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/162
+* Call the shared release workflow by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/163
+* Bump vite from 8.3.8 to 8.4.0 in /Our.Umbraco.MaintenanceMode.Client/maintenance-client in the npm-dependencies group across 1 directory by @dependabot[bot] in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/157
+* Bump dompurify and monaco-editor in /Our.Umbraco.MaintenanceMode.Client/maintenance-client by @dependabot[bot] in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/160
+* Add a prerelease workflow for the nightly feed by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/165
+* Validate the backoffice antiforgery token on the legacy dashboard API by @henryjump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/168
+* Register English localization under the en culture by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/169
+* Tighten dashboard API access and settings handling by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/170
+* Add 17.3.3 changelog entry by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/173
+
+
+**Full Changelog**: https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/compare/v17.3.2...v17.3.3]]></description>
+    </item>
+    <item>
       <title>uSync Portal 0.2.0-beta</title>
       <link>https://github.com/Jumoo/uSync.Portal/releases/tag/v0.2.0-beta</link>
       <guid isPermaLink="true">https://github.com/Jumoo/uSync.Portal/releases/tag/v0.2.0-beta</guid>
@@ -1030,59 +1091,6 @@ in 18.5.0.
 
 
 **Full Changelog**: https://github.com/KevinJump/uSync/compare/v19.0.0-rc2...v19.0.0-rc3]]></description>
-    </item>
-    <item>
-      <title>uSync Commerce 18.1.0</title>
-      <link>https://github.com/Jumoo/uSync.Umbraco.Commerce/releases/tag/v18.1.0</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/uSync.Umbraco.Commerce/releases/tag/v18.1.0</guid>
-      <pubDate>Tue, 01 Dec 2026 12:11:04 GMT</pubDate>
-      <description><![CDATA[## What's Changed
-* Changelog for 17.1.2 by @henryjump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/29
-* Merge v17/main into v18/main (2026-11-16) by @henryjump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/32
-* Add uSync.Umbraco.Commerce.Complete push/pull package by @henryjump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/34
-* Fix gaps in Commerce export on save and template sort order import by @henryjump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/35
-* Build on demand, scan CodeQL weekly, update Dependabot monthly by @KevinJump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/36
-* Merge v17/main into v18/main (CI on demand) by @KevinJump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/37
-* Fix the Complete package's NuGet lock file on v18 by @KevinJump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/39
-* Install the pinned SDK before GitVersion by @KevinJump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/41
-* Merge v17 into v18 and point the Complete client at v18 by @KevinJump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/42
-* Changelog for 18.1.0 by @KevinJump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/44
-
-
-**Full Changelog**: https://github.com/Jumoo/uSync.Umbraco.Commerce/compare/v18.0.2...v18.1.0]]></description>
-    </item>
-    <item>
-      <title>LanguageWire Connector 18.0.4</title>
-      <link>https://github.com/Jumoo/LanguageWire.Connector/releases/tag/v18.0.4</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/LanguageWire.Connector/releases/tag/v18.0.4</guid>
-      <pubDate>Tue, 01 Dec 2026 12:09:55 GMT</pubDate>
-      <description><![CDATA[### Fixed
-
-- The connector's options now return the whitespace and inline-code settings under the keys
-  they are read from (`prependWhitespace`, `appendWhitespace`, `inlineCodes`), so saving the
-  settings keeps them and the Inline Codes field shows the saved value. Settings saved under
-  the old `prependSpaceBeforeTag` / `appendSpaceAfterTag` keys are still read (also in 17.1.5).
-
-### Changed
-
-- `vite` is updated to 8.3.8 and `vite-plugin-checker` to 1.0 (build only).
-
-]]></description>
-    </item>
-    <item>
-      <title>uSync Commerce 17.2.0</title>
-      <link>https://github.com/Jumoo/uSync.Umbraco.Commerce/releases/tag/v17.2.0</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/uSync.Umbraco.Commerce/releases/tag/v17.2.0</guid>
-      <pubDate>Tue, 01 Dec 2026 12:09:23 GMT</pubDate>
-      <description><![CDATA[## What's Changed
-* Add uSync.Umbraco.Commerce.Complete push/pull package by @henryjump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/34
-* Fix gaps in Commerce export on save and template sort order import by @henryjump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/35
-* Build on demand, scan CodeQL weekly, update Dependabot monthly by @KevinJump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/36
-* Install the pinned SDK before GitVersion by @KevinJump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/41
-* Changelog for 17.2.0 by @KevinJump in https://github.com/Jumoo/uSync.Umbraco.Commerce/pull/43
-
-
-**Full Changelog**: https://github.com/Jumoo/uSync.Umbraco.Commerce/compare/v17.1.2...v17.2.0]]></description>
     </item>
   </channel>
 </rss>

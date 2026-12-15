@@ -1,5 +1,44 @@
 [
   {
+    "package": "Our.Umbraco.MaintenanceMode",
+    "title": "Maintenance Mode",
+    "category": "Other",
+    "repo": "Jumoo/Our.Umbraco.MaintenanceMode",
+    "version": "19.0.1",
+    "publishedAt": "2026-12-15T09:53:25Z",
+    "nugetUrl": "https://www.nuget.org/packages/Our.Umbraco.MaintenanceMode/19.0.1",
+    "githubUrl": "https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/releases/tag/v19.0.1",
+    "notes": "## What's Changed\n* Validate the backoffice antiforgery token on the legacy dashboard API by @henryjump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/168\n* Register English localization under the en culture by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/169\n* Tighten dashboard API access and settings handling by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/170\n* Merge v17/main into v19/main (2026-12-15) by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/172\n* Add 19.0.1 changelog entry by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/175\n\n\n**Full Changelog**: https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/compare/v19.0.0...v19.0.1",
+    "prerelease": false,
+    "umbracoMajor": 19
+  },
+  {
+    "package": "Our.Umbraco.MaintenanceMode",
+    "title": "Maintenance Mode",
+    "category": "Other",
+    "repo": "Jumoo/Our.Umbraco.MaintenanceMode",
+    "version": "18.2.5",
+    "publishedAt": "2026-12-15T09:53:08Z",
+    "nugetUrl": "https://www.nuget.org/packages/Our.Umbraco.MaintenanceMode/18.2.5",
+    "githubUrl": "https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/releases/tag/v18.2.5",
+    "notes": "## What's Changed\n* Add 17.3.2 changelog entry by @henryjump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/154\n* Merge v17/main into v18/main (2026-12-01) by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/155\n* Update security policy by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/158\n* Generate SBOMs in the release workflow by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/159\n* Ignore .NET major bumps in dependabot by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/161\n* Call the shared build workflow from Jumoo/workflows by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/162\n* Call the shared release workflow by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/163\n* Bump vite from 8.3.8 to 8.4.0 in /Our.Umbraco.MaintenanceMode.Client/maintenance-client in the npm-dependencies group across 1 directory by @dependabot[bot] in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/157\n* Bump dompurify and monaco-editor in /Our.Umbraco.MaintenanceMode.Client/maintenance-client by @dependabot[bot] in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/160\n* Add a prerelease workflow for the nightly feed by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/165\n* Merge v17 into v18 (2026-12-07) by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/166\n* Require content section access on the dashboard API by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/171\n* Add 18.2.5 changelog entry by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/174\n\n\n**Full Changelog**: https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/compare/v18.2.4...v18.2.5",
+    "prerelease": false,
+    "umbracoMajor": 18
+  },
+  {
+    "package": "Our.Umbraco.MaintenanceMode",
+    "title": "Maintenance Mode",
+    "category": "Other",
+    "repo": "Jumoo/Our.Umbraco.MaintenanceMode",
+    "version": "17.3.3",
+    "publishedAt": "2026-12-15T09:53:05Z",
+    "nugetUrl": "https://www.nuget.org/packages/Our.Umbraco.MaintenanceMode/17.3.3",
+    "githubUrl": "https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/releases/tag/v17.3.3",
+    "notes": "## What's Changed\n* Add 17.3.2 changelog entry by @henryjump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/154\n* Update security policy by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/158\n* Generate SBOMs in the release workflow by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/159\n* Ignore .NET major bumps in dependabot by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/161\n* Call the shared build workflow from Jumoo/workflows by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/162\n* Call the shared release workflow by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/163\n* Bump vite from 8.3.8 to 8.4.0 in /Our.Umbraco.MaintenanceMode.Client/maintenance-client in the npm-dependencies group across 1 directory by @dependabot[bot] in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/157\n* Bump dompurify and monaco-editor in /Our.Umbraco.MaintenanceMode.Client/maintenance-client by @dependabot[bot] in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/160\n* Add a prerelease workflow for the nightly feed by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/165\n* Validate the backoffice antiforgery token on the legacy dashboard API by @henryjump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/168\n* Register English localization under the en culture by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/169\n* Tighten dashboard API access and settings handling by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/170\n* Add 17.3.3 changelog entry by @KevinJump in https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/pull/173\n\n\n**Full Changelog**: https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/compare/v17.3.2...v17.3.3",
+    "prerelease": false,
+    "umbracoMajor": 17
+  },
+  {
     "package": "uSync.Portal",
     "title": "uSync Portal",
     "category": "Other",
