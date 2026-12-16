@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T12:23:24.058Z",
+  "generatedAt": "2026-12-16T00:33:11.738Z",
   "packages": [
     {
       "package": "uSync",
@@ -22,8 +22,8 @@
       "lastReleaseTag": "release/v17.8.1",
       "lastReleaseDate": "2026-12-12T08:04:47Z",
       "lastReleaseUrl": "https://github.com/Jumoo/uSync.Complete.Issues/releases/tag/v17.8.1",
-      "commitsSince": 10,
-      "lastCommitDate": "2026-12-14T11:52:40Z"
+      "commitsSince": 14,
+      "lastCommitDate": "2026-12-15T15:38:52Z"
     },
     {
       "package": "uSync.Forms",
@@ -118,8 +118,8 @@
       "lastReleaseTag": "v17.13.0",
       "lastReleaseDate": "2026-12-14T10:13:33Z",
       "lastReleaseUrl": "https://github.com/Jumoo/Jumoo.TranslationManager.Issues/releases/tag/v17.13.0",
-      "commitsSince": 5,
-      "lastCommitDate": "2026-12-15T07:44:33Z"
+      "commitsSince": 7,
+      "lastCommitDate": "2026-12-15T21:38:53Z"
     },
     {
       "package": "Jumoo.TranslationManager.AI",
@@ -130,8 +130,8 @@
       "lastReleaseTag": "v17.8.0",
       "lastReleaseDate": "2026-11-11T21:24:19Z",
       "lastReleaseUrl": "https://github.com/Jumoo/Jumoo.TranslationManager.AI/releases/tag/v17.8.0",
-      "commitsSince": 43,
-      "lastCommitDate": "2026-12-11T18:49:02Z"
+      "commitsSince": 45,
+      "lastCommitDate": "2026-12-15T15:53:48Z"
     },
     {
       "package": "Jumoo.TranslationManager.CSV",
@@ -202,8 +202,8 @@
       "lastReleaseTag": "v17.1.3",
       "lastReleaseDate": "2026-12-03T14:49:23Z",
       "lastReleaseUrl": "https://github.com/Jumoo/Google.Connector/releases/tag/v17.1.3",
-      "commitsSince": 8,
-      "lastCommitDate": "2026-12-11T18:49:41Z"
+      "commitsSince": 10,
+      "lastCommitDate": "2026-12-15T15:53:56Z"
     },
     {
       "package": "Jumoo.TranslationManager.Xliff",
@@ -346,8 +346,8 @@
       "lastReleaseTag": "release/v17.6.2",
       "lastReleaseDate": "2026-11-23T12:18:37Z",
       "lastReleaseUrl": "https://github.com/Jumoo/Jumoo.Processing/releases/tag/release/v17.6.2",
-      "commitsSince": 39,
-      "lastCommitDate": "2026-12-15T08:18:16Z"
+      "commitsSince": 48,
+      "lastCommitDate": "2026-12-15T14:59:26Z"
     },
     {
       "package": "Jumoo.Json",
@@ -358,8 +358,8 @@
       "lastReleaseTag": "v17.0.3",
       "lastReleaseDate": "2026-11-22T12:03:12Z",
       "lastReleaseUrl": "https://github.com/Jumoo/Jumoo.Json/releases/tag/v17.0.3",
-      "commitsSince": 12,
-      "lastCommitDate": "2026-12-07T10:12:14Z"
+      "commitsSince": 14,
+      "lastCommitDate": "2026-12-15T14:26:13Z"
     },
     {
       "package": "uSync.Portal",
