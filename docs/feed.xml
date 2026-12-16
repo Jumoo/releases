@@ -5,6 +5,28 @@
     <link>https://releases.jumoo.co.uk/</link>
     <description>Latest NuGet package releases from Jumoo</description>
     <item>
+      <title>Jumoo.Json 19.0.1</title>
+      <link>https://github.com/Jumoo/Jumoo.Json/releases/tag/v19.0.1</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.Json/releases/tag/v19.0.1</guid>
+      <pubDate>Wed, 16 Dec 2026 16:26:59 GMT</pubDate>
+      <description><![CDATA[## What's Changed
+* Read XElement values with explicit reader settings by @KevinJump in https://github.com/Jumoo/Jumoo.Json/pull/56
+
+**Full Changelog**: https://github.com/Jumoo/Jumoo.Json/compare/v19.0.0...v19.0.1
+]]></description>
+    </item>
+    <item>
+      <title>Jumoo.Json 17.0.4</title>
+      <link>https://github.com/Jumoo/Jumoo.Json/releases/tag/v17.0.4</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.Json/releases/tag/v17.0.4</guid>
+      <pubDate>Wed, 16 Dec 2026 16:26:25 GMT</pubDate>
+      <description><![CDATA[## What's Changed
+* Read XElement values with explicit reader settings by @KevinJump in https://github.com/Jumoo/Jumoo.Json/pull/56
+
+**Full Changelog**: https://github.com/Jumoo/Jumoo.Json/compare/v17.0.3...v17.0.4
+]]></description>
+    </item>
+    <item>
       <title>uSync 18.3.5</title>
       <link>https://github.com/Jumoo/uSync/releases/tag/v18.3.5</link>
       <guid isPermaLink="true">https://github.com/Jumoo/uSync/releases/tag/v18.3.5</guid>
@@ -902,8 +924,8 @@ after upgrading and run a fresh export, so the files come from uSync 19.
     </item>
     <item>
       <title>Jumoo.Processing 19.0.0</title>
-      <link>https://github.com/Jumoo/Jumoo.Processing/releases/tag/release/v19.0.0</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.Processing/releases/tag/release/v19.0.0</guid>
+      <link>https://github.com/Jumoo/Jumoo.Processing.Issues/releases</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.Processing.Issues/releases</guid>
       <pubDate>Thu, 10 Dec 2026 09:04:48 GMT</pubDate>
       <description><![CDATA[First stable release for Umbraco 19. Includes everything in 18.4.2.
 
@@ -1039,41 +1061,6 @@ after upgrading and run a fresh export, so the files come from uSync 19.
       <description><![CDATA[### Changed
 
 - Allows Translation Manager 19 as well as 18. 18.5.0 required Translation Manager below 19, so installing it with Translation Manager 19.0.0 (which bundles it) gave three NuGet NU1608 warnings, and failed the restore on sites that treat warnings as errors.
-]]></description>
-    </item>
-    <item>
-      <title>Google Connector 17.1.3</title>
-      <link>https://github.com/Jumoo/Google.Connector/releases/tag/v17.1.3</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/Google.Connector/releases/tag/v17.1.3</guid>
-      <pubDate>Thu, 03 Dec 2026 14:49:23 GMT</pubDate>
-      <description><![CDATA[### Changed
-
-- Each release now has CycloneDX software bills of materials (SBOMs) for the NuGet package
-  and the backoffice client attached to its GitHub release.
-- The backoffice client's build tools are updated (Vite 8.3.8, Prettier 3.10.1). The
-  connector's code and dependencies are unchanged.
-
-]]></description>
-    </item>
-    <item>
-      <title>AI Connector 19.0.0-rc1</title>
-      <link>https://github.com/Jumoo/Jumoo.TranslationManager.AI/releases/tag/v19.0.0-rc1</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/Jumoo.TranslationManager.AI/releases/tag/v19.0.0-rc1</guid>
-      <pubDate>Tue, 01 Dec 2026 23:00:52 GMT</pubDate>
-      <description><![CDATA[
-First release of the 19 line, for Umbraco 19 and Translation Manager 19. Includes everything
-in 18.5.0.
-
-### Changed
-
-- Targets `net11.0` (.NET 11 SDK) and Umbraco 19.
-- Depends on `Jumoo.TranslationManager.Core`, `.Serializers` and `.Connectors` 19.0.0-rc1
-  (range `[19.0.0-rc1,20.0.0)`) and `Umbraco.Cms.Api.Management` 19.0.0-rc2.
-- Backoffice client built against `@umbraco-cms/backoffice` 19.0.0-rc2 and
-  `@jumoo/translate` 19.0.0-rc1.
-- The client now resolves `@umbraco-cms` packages from npmjs instead of the Umbraco MyGet
-  prerelease feed.
-
 ]]></description>
     </item>
   </channel>
