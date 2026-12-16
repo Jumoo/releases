@@ -5,6 +5,26 @@
     <link>https://releases.jumoo.co.uk/</link>
     <description>Latest NuGet package releases from Jumoo</description>
     <item>
+      <title>uSync 18.3.5</title>
+      <link>https://github.com/Jumoo/uSync/releases/tag/v18.3.5</link>
+      <guid isPermaLink="true">https://github.com/Jumoo/uSync/releases/tag/v18.3.5</guid>
+      <pubDate>Wed, 16 Dec 2026 08:21:20 GMT</pubDate>
+      <description><![CDATA[## Summary
+- Importing from a zip file now needs a user in the Administrators group, the same as downloading one. Other users no longer see the File import and export buttons, and can still run reports, imports and exports.
+- Zip uploads are checked more strictly: an upload is refused if any file would land outside the import folder, or if it holds more than 500,000 files or expands past 4 GB.
+- Repository links in the packages point at [Jumoo/uSync](https://github.com/Jumoo/uSync).
+
+## What's Changed
+* Point repository URLs at Jumoo/uSync (v18) by @KevinJump in https://github.com/Jumoo/uSync/pull/1332
+* Make zip upload admin-only (v18) by @KevinJump in https://github.com/Jumoo/uSync/pull/1339
+* Harden zip upload extraction (v18) by @KevinJump in https://github.com/Jumoo/uSync/pull/1341
+* Update changelog for v18.3.5 release by @KevinJump in https://github.com/Jumoo/uSync/pull/1342
+
+
+**Full Changelog**: https://github.com/Jumoo/uSync/compare/v18.3.4...v18.3.5
+]]></description>
+    </item>
+    <item>
       <title>Maintenance Mode 19.0.1</title>
       <link>https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/releases/tag/v19.0.1</link>
       <guid isPermaLink="true">https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/releases/tag/v19.0.1</guid>
@@ -1055,42 +1075,6 @@ in 18.5.0.
   prerelease feed.
 
 ]]></description>
-    </item>
-    <item>
-      <title>uSync 19.0.0-rc3</title>
-      <link>https://github.com/Jumoo/uSync/releases/tag/v19.0.0-rc3</link>
-      <guid isPermaLink="true">https://github.com/Jumoo/uSync/releases/tag/v19.0.0-rc3</guid>
-      <pubDate>Tue, 01 Dec 2026 12:39:23 GMT</pubDate>
-      <description><![CDATA[## What's Changed
-* Update uSync.Extend lock file for the Jumoo.Json bump (v18) by @KevinJump in https://github.com/KevinJump/uSync/pull/1292
-* Add uSync.Files and use it for the folder integrity health check by @KevinJump in https://github.com/KevinJump/uSync/pull/1294
-* Skip the management API services when the back office is off by @KevinJump in https://github.com/KevinJump/uSync/pull/1296
-* Merge v18/main into v19/main (2026-11-24) by @KevinJump in https://github.com/KevinJump/uSync/pull/1297
-* Update changelog for v18.3.3 release by @KevinJump in https://github.com/KevinJump/uSync/pull/1298
-* Add the missing 18.3.2 changelog entry by @KevinJump in https://github.com/KevinJump/uSync/pull/1299
-* Keep property changes when an import also moves the item by @KevinJump in https://github.com/KevinJump/uSync/pull/1301
-* Merge v17/main into v18/main (2026-11-26) by @KevinJump in https://github.com/KevinJump/uSync/pull/1302
-* Merge v18/main into v19/main (2026-11-26) by @KevinJump in https://github.com/KevinJump/uSync/pull/1303
-* Send recycle bin items as deletes, and delete content and media to the bin by @KevinJump in https://github.com/KevinJump/uSync/pull/1304
-* Rename uSync.Files to uSync.FolderChecks by @KevinJump in https://github.com/KevinJump/uSync/pull/1305
-* Show folder check details in the backoffice health check by @KevinJump in https://github.com/KevinJump/uSync/pull/1306
-* Merge v17/main into v18/main (2026-11-27) by @KevinJump in https://github.com/KevinJump/uSync/pull/1307
-* Merge v18/main into v19/main (2026-11-27) by @KevinJump in https://github.com/KevinJump/uSync/pull/1308
-* Show why a sync action failed in the dashboard by @KevinJump in https://github.com/KevinJump/uSync/pull/1309
-* Merge v17/main into v18/main (2026-11-27) by @KevinJump in https://github.com/KevinJump/uSync/pull/1310
-* Merge v18/main into v19/main (2026-11-27) by @KevinJump in https://github.com/KevinJump/uSync/pull/1311
-* Add segment mappers to translate content segment aliases by @KevinJump in https://github.com/KevinJump/uSync/pull/1312
-* Sort segment values by segment as well as culture by @KevinJump in https://github.com/KevinJump/uSync/pull/1313
-* Validate the action up front and log only the parsed value by @KevinJump in https://github.com/KevinJump/uSync/pull/1314
-* Report a delete of an item already in the recycle bin as no change by @KevinJump in https://github.com/KevinJump/uSync/pull/1315
-* Merge v17/main into v18/main (2026-11-30) by @KevinJump in https://github.com/KevinJump/uSync/pull/1316
-* Merge v18/main into v19/main (2026-11-30) by @KevinJump in https://github.com/KevinJump/uSync/pull/1317
-* Update changelog for v18.3.4 release by @KevinJump in https://github.com/KevinJump/uSync/pull/1318
-* Merge v18/main into v19/main (2026-12-01) by @KevinJump in https://github.com/KevinJump/uSync/pull/1319
-* Update changelog for v19.0.0-rc3 release by @KevinJump in https://github.com/KevinJump/uSync/pull/1320
-
-
-**Full Changelog**: https://github.com/KevinJump/uSync/compare/v19.0.0-rc2...v19.0.0-rc3]]></description>
     </item>
   </channel>
 </rss>

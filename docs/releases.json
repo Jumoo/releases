@@ -1,5 +1,18 @@
 [
   {
+    "package": "uSync",
+    "title": "uSync",
+    "category": "",
+    "repo": "Jumoo/uSync",
+    "version": "18.3.5",
+    "publishedAt": "2026-12-16T08:21:20Z",
+    "nugetUrl": "https://www.nuget.org/packages/uSync/18.3.5",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v18.3.5",
+    "notes": "## Summary\n- Importing from a zip file now needs a user in the Administrators group, the same as downloading one. Other users no longer see the File import and export buttons, and can still run reports, imports and exports.\n- Zip uploads are checked more strictly: an upload is refused if any file would land outside the import folder, or if it holds more than 500,000 files or expands past 4 GB.\n- Repository links in the packages point at [Jumoo/uSync](https://github.com/Jumoo/uSync).\n\n## What's Changed\n* Point repository URLs at Jumoo/uSync (v18) by @KevinJump in https://github.com/Jumoo/uSync/pull/1332\n* Make zip upload admin-only (v18) by @KevinJump in https://github.com/Jumoo/uSync/pull/1339\n* Harden zip upload extraction (v18) by @KevinJump in https://github.com/Jumoo/uSync/pull/1341\n* Update changelog for v18.3.5 release by @KevinJump in https://github.com/Jumoo/uSync/pull/1342\n\n\n**Full Changelog**: https://github.com/Jumoo/uSync/compare/v18.3.4...v18.3.5\n",
+    "prerelease": false,
+    "umbracoMajor": 18
+  },
+  {
     "package": "Our.Umbraco.MaintenanceMode",
     "title": "Maintenance Mode",
     "category": "Other",
@@ -14750,10 +14763,10 @@
     "category": "",
     "repo": "Jumoo/uSync",
     "version": "10.6.2",
-    "publishedAt": "2023-08-10T07:07:28Z",
+    "publishedAt": "2023-08-10T07:07:04.28+00:00",
     "nugetUrl": "https://www.nuget.org/packages/uSync/10.6.2",
-    "githubUrl": "https://github.com/Jumoo/uSync/releases/tag/v10.6.2",
-    "notes": "This is a patch release for uSync v10.x for Umbraco v10.x - it contains fixes for reported issues.\r\n\r\n# Fixes\r\n* #508 Update the logic for repeatable strings. by @KevinJump in https://github.com/KevinJump/uSync/pull/508\r\n* #512 - Include the language name when syncing languages.\r\n* #523 Capture renames of containers so - doctype,datatype,etc update when their folder is renamed\r\n* #511 - prevent content loss from deleted and renamed datatypes by moving datatype deletes to the end.\r\n\r\n**Full Changelog**: https://github.com/KevinJump/uSync/compare/v10.6.1...v10.6.2",
+    "githubUrl": "https://github.com/Jumoo/uSync/releases",
+    "notes": null,
     "prerelease": false,
     "umbracoMajor": 10
   },
