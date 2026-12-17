@@ -106,7 +106,7 @@ async function fetchNugetDownloadsForId(nugetId) {
 }
 
 async function fetchNugetDownloadsFromHost(host, nugetId) {
-  const url = `https://${host}/query?q=packageid:${encodeURIComponent(nugetId)}&prerelease=true`;
+  const url = `https://${host}/query?q=packageid:${encodeURIComponent(nugetId)}&prerelease=true&semVerLevel=2.0.0`;
   try {
     const result = await fetchJson(url);
     const entry = result.data?.find((d) => d.id.toLowerCase() === nugetId.toLowerCase()) ?? result.data?.[0];
