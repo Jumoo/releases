@@ -52,6 +52,22 @@ Categories listed there are shown in that order, before any unlisted categories 
 
 Packages on a different LTS branch from the rest get an "on `<branch>`" note. Packages with no matching release are called out as "no tagged releases".
 
+## Security advisories
+
+`security.html` lists every published GitHub security advisory that affects a tracked package, newest first, with its severity, affected and fixed versions, and description. A package with advisories also gets a "Security advisories" section on its own page, and on that page:
+
+- releases inside a vulnerable range are badged **vulnerable**, and the release that fixes one **security fix**;
+- a version chip is outlined in red when the newest release on that major is still affected (no fix on that major yet).
+
+`scripts/fetch-advisories.mjs` (`npm run fetch:advisories`, run by the workflow) writes `docs/advisories.json` from two sources, merged on GHSA ID:
+
+1. Repository advisories on each package's `githubRepo` and `issuesRepo`. GitHub only publishes advisories from public repos, so for a private code repo, publish them on its public `*.Issues` repo.
+2. The GitHub Advisory Database, by NuGet ID (`nugetId` and `aliasNugetIds`), which also picks up advisories filed by someone else.
+
+An advisory is linked to the package whose repo it was published on, and to any tracked package its affected-package list names. When it names the package itself, only those ranges mark that package's releases; when it names only sub-packages (e.g. `uSync.BackOffice` on the uSync repo), they're taken to share the package's version numbers. Withdrawn advisories are dropped. If a source fails, the advisories it found last time are kept. The file is only rewritten when the advisories change.
+
+The token needs no extra access for public repos. For a fine-grained token, add `Repository security advisories: read` if any advisories live in repos it can't otherwise see.
+
 ## README badges
 
 `scripts/build-badges.mjs` (`npm run badges`, run by the workflow after the fetch) writes three badges for every package:

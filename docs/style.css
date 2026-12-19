@@ -1020,3 +1020,80 @@ details.release {
   color: var(--accent);
   text-decoration: underline;
 }
+
+/* --- Security advisories ------------------------------------------------ */
+
+:root {
+  --sev-critical: #b42318;
+  --sev-high: var(--orange-ink);
+  --sev-medium: #9a6700;
+  --sev-low: var(--ink-3);
+}
+
+:root[data-theme="dark"] {
+  --sev-critical: #ff6b6b;
+  --sev-high: var(--orange);
+  --sev-medium: #e3b341;
+}
+
+.severity {
+  display: inline-block;
+  font-size: 0.7em;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--sev-low);
+  border: 1px solid currentColor;
+  border-radius: var(--radius);
+  padding: 0.05rem 0.4rem;
+  vertical-align: middle;
+}
+
+.severity-critical { color: var(--sev-critical); }
+.severity-high { color: var(--sev-high); }
+.severity-medium { color: var(--sev-medium); }
+
+details.release > summary .release-title .severity {
+  margin-right: 0.35rem;
+}
+
+.trivia-label .severity {
+  font-size: 0.85em;
+}
+
+.advisory-packages,
+.advisory-facts {
+  margin: 0.5rem 0 0;
+  font-size: 0.9em;
+  color: var(--ink-2);
+}
+
+.advisory-versions {
+  /* Inset like the rest of the card's body, so 100% would overflow it. */
+  width: calc(100% - 2.5rem);
+  margin-top: 0.75rem;
+}
+
+.advisories-empty {
+  color: var(--ink-2);
+}
+
+a.badge {
+  text-decoration: none;
+}
+
+.badge-vulnerable {
+  color: var(--sev-critical);
+  border-color: var(--sev-critical);
+}
+
+.badge-fix {
+  color: var(--supported);
+  border-color: var(--supported);
+}
+
+.version-chip-vulnerable {
+  color: var(--sev-critical);
+  border-color: var(--sev-critical);
+  border-style: dashed;
+}

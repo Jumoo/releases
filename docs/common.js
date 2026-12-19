@@ -134,13 +134,18 @@ function packageLink(packageId, title) {
 
 // One release as a collapsible <details>: the title and date are always
 // shown, the links and notes open below. `open` expands it to start with.
-function renderRelease(r, open = false) {
+// `security` ({ affectedBy, fixes } from releaseSecurity) adds badges for
+// advisories that cover this version or that it fixes.
+function renderRelease(r, open = false, security = null) {
   const el = document.createElement("details");
   el.className = "release";
   el.id = releaseAnchorId(r.version);
   el.open = open;
 
-  const prereleaseBadge = r.prerelease ? '<span class="badge">pre-release</span>' : "";
+  const advisoryList = (list) => list.map((a) => a.ghsaId).join(", ");
+  const prereleaseBadge = (r.prerelease ? '<span class="badge">pre-release</span>' : "")
+    + (security?.fixes.length ? `<a class="badge badge-fix" href="#${escapeHtml(security.fixes[0].ghsaId)}" title="Fixes ${escapeHtml(advisoryList(security.fixes))}">security fix</a>` : "")
+    + (security?.affectedBy.length ? `<a class="badge badge-vulnerable" href="#${escapeHtml(security.affectedBy[0].ghsaId)}" title="Affected by ${escapeHtml(advisoryList(security.affectedBy))}">vulnerable</a>` : "");
 
   el.innerHTML = `
     <summary class="release-header">
@@ -440,4 +445,119 @@ function weeklyDownloads(rows, trendWeeks = 12) {
     weeks.unshift(Math.round(daily.slice(end - 7, end).reduce((a, b) => a + b, 0)));
   }
   return weeks;
+}
+
+// --- Security advisories ----------------------------------------------------
+// docs/advisories.json is written by scripts/fetch-advisories.mjs: published
+// GitHub advisories for the tracked packages, newest first.
+
+async function fetchAdvisories() {
+  try {
+    const res = await fetch("advisories.json", { cache: "no-store" });
+    if (!res.ok) return { advisories: [] };
+    return res.json();
+  } catch {
+    return { advisories: [] };
+  }
+}
+
+const SEVERITY_ORDER = ["critical", "high", "medium", "moderate", "low"];
+
+function severityPill(severity) {
+  const s = (severity || "unknown").toLowerCase();
+  const label = s === "moderate" ? "medium" : s;
+  return `<span class="severity severity-${escapeHtml(label)}">${escapeHtml(label)}</span>`;
+}
+
+// Does `version` fall in a GitHub vulnerable_version_range for NuGet, e.g.
+// "< 13.2.5" or ">= 10.0.0, < 10.3.1"? Every clause must hold.
+function versionInRange(version, range) {
+  if (!range) return false;
+  return range.split(",").every((clause) => {
+    const m = clause.trim().match(/^(<=|>=|<|>|=)?\s*v?(\S+)$/);
+    if (!m) return false;
+    const diff = compareVersions(version, m[2]);
+    switch (m[1] || "=") {
+      case "<": return diff < 0;
+      case "<=": return diff <= 0;
+      case ">": return diff > 0;
+      case ">=": return diff >= 0;
+      default: return diff === 0;
+    }
+  });
+}
+
+// "13.2.5, 12.5.1" -> ["13.2.5", "12.5.1"].
+function patchedVersionList(patched) {
+  return (patched || "").split(",").map((v) => v.trim().replace(/^v/, "")).filter(Boolean);
+}
+
+// The version ranges in an advisory that apply to `packageId`'s releases. An
+// advisory can name several NuGet packages; when one is the package itself
+// only its ranges count. Otherwise it names sub-packages that ship alongside
+// it (uSync.BackOffice for uSync) with the same version numbers, so all do.
+function vulnerabilitiesFor(advisory, packageId) {
+  const own = advisory.vulnerabilities.filter((v) => v.package?.toLowerCase() === packageId.toLowerCase());
+  return own.length ? own : advisory.vulnerabilities;
+}
+
+// For one package's advisories, how a release relates to them: the advisories
+// whose vulnerable range covers it, and those it's the first fix for.
+function releaseSecurity(packageId, version, advisories) {
+  const affectedBy = [];
+  const fixes = [];
+  for (const a of advisories) {
+    const vulns = vulnerabilitiesFor(a, packageId);
+    if (vulns.some((v) => versionInRange(version, v.vulnerableVersionRange))) affectedBy.push(a);
+    if (vulns.some((v) => patchedVersionList(v.patchedVersions).includes(version))) fixes.push(a);
+  }
+  return { affectedBy, fixes };
+}
+
+// One advisory as a collapsible <details>, like a release. `titles` maps a
+// package ID to its display name; `showPackages` lists the packages it
+// affects (the security page), which the package page leaves out.
+function renderAdvisory(a, { open = false, titles = new Map(), showPackages = true } = {}) {
+  const el = document.createElement("details");
+  el.className = "release advisory";
+  el.id = a.ghsaId;
+  el.open = open;
+
+  const ids = [
+    `<a href="${escapeHtml(a.url)}" target="_blank" rel="noopener">${escapeHtml(a.ghsaId)}</a>`,
+    a.cveId ? `<a href="https://www.cve.org/CVERecord?id=${encodeURIComponent(a.cveId)}" target="_blank" rel="noopener">${escapeHtml(a.cveId)}</a>` : "",
+  ].filter(Boolean).join("");
+
+  const packages = showPackages && a.packages.length
+    ? `<p class="advisory-packages">Affects ${a.packages.map((id) => packageLink(id, titles.get(id))).join(", ")}</p>`
+    : "";
+
+  const rows = a.vulnerabilities.map((v) => `
+    <tr>
+      <td>${escapeHtml(v.package || "")}</td>
+      <td><code>${escapeHtml(v.vulnerableVersionRange || "unknown")}</code></td>
+      <td>${patchedVersionList(v.patchedVersions).map((p) => `<code>${escapeHtml(p)}</code>`).join(" ") || "none yet"}</td>
+    </tr>`).join("");
+  const table = rows
+    ? `<table class="stats-table advisory-versions"><thead><tr><th>Package</th><th>Affected</th><th>Fixed in</th></tr></thead><tbody>${rows}</tbody></table>`
+    : "";
+
+  const facts = [
+    a.cvssScore != null ? `CVSS ${Number(a.cvssScore).toFixed(1)}` : "",
+    ...a.cwes.map((c) => `<span title="${escapeHtml(c.name || "")}">${escapeHtml(c.id)}</span>`),
+    a.updatedAt && a.updatedAt !== a.publishedAt ? `updated ${formatDate(a.updatedAt)}` : "",
+  ].filter(Boolean).join(" &middot; ");
+
+  el.innerHTML = `
+    <summary class="release-header">
+      <span class="release-title">${severityPill(a.severity)} ${escapeHtml(a.summary)}</span>
+      <span class="release-date">${formatDate(a.publishedAt)}</span>
+    </summary>
+    <div class="release-links">${ids}</div>
+    ${packages}
+    ${facts ? `<p class="advisory-facts">${facts}</p>` : ""}
+    ${table}
+    ${a.description ? `<div class="release-notes">${renderMarkdown(a.description)}</div>` : ""}
+  `;
+  return el;
 }

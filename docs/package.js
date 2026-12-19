@@ -208,19 +208,35 @@ function renderActivity(engagement) {
 // --- Releases -----------------------------------------------------------
 
 // Newest release open, the rest collapsed; a #v1.2.3 link opens that one.
-function renderReleases(packageReleases) {
+function renderReleases(packageReleases, advisories) {
   const { details, body: wrap } = section(`Releases (${packageReleases.length})`, null, true);
 
   const targetId = location.hash.slice(1);
   packageReleases.forEach((r, i) => {
     const open = targetId ? releaseAnchorId(r.version) === targetId : i === 0;
-    wrap.appendChild(renderRelease(r, open));
+    wrap.appendChild(renderRelease(r, open, advisories.length ? releaseSecurity(packageId, r.version, advisories) : null));
   });
   return details;
 }
 
-// Opens the release a #v1.2.3 link names and scrolls its header into view.
-// Also runs when only the hash changes, e.g. a version chip on this page.
+// --- Security advisories ------------------------------------------------
+
+// Only shown when the package has advisories. Each one is open, as there
+// will rarely be more than a couple and they matter more than old releases.
+function renderAdvisories(advisories) {
+  const { details, body } = section(
+    `Security advisories (${advisories.length})`,
+    "Published GitHub security advisories for this package. Upgrade to a fixed version.",
+    true
+  );
+  details.classList.add("advisories-section");
+  for (const a of advisories) body.appendChild(renderAdvisory(a, { open: true, showPackages: false }));
+  return details;
+}
+
+// Opens the release (or advisory) a #v1.2.3 / #GHSA-… link names and
+// scrolls its header into view. Also runs when only the hash changes, e.g. a
+// version chip or a "vulnerable" badge on this page.
 function openReleaseFromHash() {
   const id = decodeURIComponent(location.hash.slice(1));
   const el = id && document.getElementById(id);
@@ -241,13 +257,14 @@ async function loadPackage() {
   }
 
   try {
-    const [releases, eol, downloads, history, activity, engagement] = await Promise.all([
+    const [releases, eol, downloads, history, activity, engagement, advisoryData] = await Promise.all([
       fetchReleases(),
       fetchEol(),
       fetchDownloads(),
       fetchDownloadsHistory(),
       fetchActivity().catch(() => ({ packages: [] })),
       fetchEngagement(),
+      fetchAdvisories(),
     ]);
     const packageReleases = releases.filter((r) => r.package === packageId);
 
@@ -263,10 +280,20 @@ async function loadPackage() {
     subtitleEl.innerHTML = `<a href="https://github.com/${escapeHtml(repo)}" target="_blank" rel="noopener">${escapeHtml(repo)}</a> on GitHub &middot; <a href="https://www.nuget.org/packages/${escapeHtml(packageId)}" target="_blank" rel="noopener">${escapeHtml(packageId)}</a> on NuGet`;
     document.title = `${displayTitle} — Jumoo Releases`;
 
+    const advisories = advisoryData.advisories.filter((a) => a.packages.includes(packageId));
+
     versionsEl.innerHTML = "";
     const phaseOf = majorPhase(packageReleases, eol);
     for (const r of highestPerMajor(packageReleases)) {
-      versionsEl.appendChild(renderVersionChip(r, phaseOf(effectiveMajor(r))));
+      const chip = renderVersionChip(r, phaseOf(effectiveMajor(r)));
+      // The newest release on a major still being affected means there's no
+      // fix on that major yet: worth flagging on the chip itself.
+      const { affectedBy } = releaseSecurity(packageId, r.version, advisories);
+      if (affectedBy.length) {
+        chip.classList.add("version-chip-vulnerable");
+        chip.title += ` — affected by ${affectedBy.map((a) => a.ghsaId).join(", ")}`;
+      }
+      versionsEl.appendChild(chip);
     }
 
     const dl = downloads.packages.find((p) => p.package === packageId);
@@ -276,11 +303,12 @@ async function loadPackage() {
 
     summaryEl.innerHTML = "";
     summaryEl.appendChild(renderGlance(packageReleases, dl, weeks, act));
+    if (advisories.length) summaryEl.appendChild(renderAdvisories(advisories));
     summaryEl.appendChild(renderDownloads(dl, weeks, packageReleases, eol));
     summaryEl.appendChild(renderActivity(eng));
 
     feedEl.innerHTML = "";
-    feedEl.appendChild(renderReleases(packageReleases));
+    feedEl.appendChild(renderReleases(packageReleases, advisories));
 
     // Charts above the releases size themselves a frame after they're added,
     // so wait for that before scrolling, or the release ends up off screen.
