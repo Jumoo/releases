@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-19T00:29:33.586Z",
+  "generatedAt": "2026-12-19T12:17:56.578Z",
   "packages": [
     {
       "package": "uSync",
-      "syncedThrough": "2026-12-19T00:28:58.467Z",
+      "syncedThrough": "2026-12-19T12:15:33.213Z",
       "months": [
         {
           "month": "2019-01",
@@ -777,7 +777,7 @@
     },
     {
       "package": "uSync.Complete",
-      "syncedThrough": "2026-12-19T00:29:03.551Z",
+      "syncedThrough": "2026-12-19T12:15:41.617Z",
       "months": [
         {
           "month": "2019-08",
@@ -1495,7 +1495,7 @@
     },
     {
       "package": "uSync.Forms",
-      "syncedThrough": "2026-12-19T00:29:04.532Z",
+      "syncedThrough": "2026-12-19T12:15:46.003Z",
       "months": [
         {
           "month": "2021-07",
@@ -2029,7 +2029,7 @@
     },
     {
       "package": "uSync.Umbraco.Commerce",
-      "syncedThrough": "2026-12-19T00:29:05.435Z",
+      "syncedThrough": "2026-12-19T12:15:50.262Z",
       "months": [
         {
           "month": "2023-07",
@@ -2371,7 +2371,7 @@
     },
     {
       "package": "uSync.Cli",
-      "syncedThrough": "2026-12-19T00:29:06.266Z",
+      "syncedThrough": "2026-12-19T12:15:54.579Z",
       "months": [
         {
           "month": "2023-01",
@@ -2761,7 +2761,7 @@
     },
     {
       "package": "uSync.Migrations",
-      "syncedThrough": "2026-12-19T00:29:07.318Z",
+      "syncedThrough": "2026-12-19T12:15:58.964Z",
       "months": [
         {
           "month": "2022-10",
@@ -3175,7 +3175,7 @@
     },
     {
       "package": "uSync.Hangfire",
-      "syncedThrough": "2026-12-19T00:29:08.098Z",
+      "syncedThrough": "2026-12-19T12:16:03.110Z",
       "months": [
         {
           "month": "2025-05",
@@ -3341,7 +3341,7 @@
     },
     {
       "package": "Jumoo.TranslationManager",
-      "syncedThrough": "2026-12-19T00:29:12.279Z",
+      "syncedThrough": "2026-12-19T12:16:17.200Z",
       "months": [
         {
           "month": "2021-03",
@@ -3907,7 +3907,7 @@
     },
     {
       "package": "Jumoo.TranslationManager.AI",
-      "syncedThrough": "2026-12-19T00:29:13.883Z",
+      "syncedThrough": "2026-12-19T12:16:22.505Z",
       "months": [
         {
           "month": "2025-08",
@@ -4049,7 +4049,7 @@
     },
     {
       "package": "Jumoo.TranslationManager.CSV",
-      "syncedThrough": "2026-12-19T00:29:14.896Z",
+      "syncedThrough": "2026-12-19T12:16:26.822Z",
       "months": [
         {
           "month": "2025-08",
@@ -4191,7 +4191,7 @@
     },
     {
       "package": "Jumoo.TranslationManager.UmbracoAI",
-      "syncedThrough": "2026-12-19T00:29:15.716Z",
+      "syncedThrough": "2026-12-19T12:16:31.145Z",
       "months": [
         {
           "month": "2025-08",
@@ -4333,7 +4333,7 @@
     },
     {
       "package": "Jumoo.TranslationManager.SmartCat",
-      "syncedThrough": "2026-12-19T00:29:16.468Z",
+      "syncedThrough": "2026-12-19T12:16:35.459Z",
       "months": [
         {
           "month": "2025-08",
@@ -4475,7 +4475,7 @@
     },
     {
       "package": "Jumoo.TranslationManager.Publicis",
-      "syncedThrough": "2026-12-19T00:29:17.347Z",
+      "syncedThrough": "2026-12-19T12:16:39.726Z",
       "months": [
         {
           "month": "2025-08",
@@ -4617,7 +4617,7 @@
     },
     {
       "package": "Jumoo.TranslationManager.DeepL",
-      "syncedThrough": "2026-12-19T00:29:18.533Z",
+      "syncedThrough": "2026-12-19T12:16:44.041Z",
       "months": [
         {
           "month": "2024-06",
@@ -4871,7 +4871,7 @@
     },
     {
       "package": "Jumoo.TranslationManager.Google",
-      "syncedThrough": "2026-12-19T00:29:19.426Z",
+      "syncedThrough": "2026-12-19T12:16:48.301Z",
       "months": [
         {
           "month": "2025-08",
@@ -5013,7 +5013,7 @@
     },
     {
       "package": "Jumoo.TranslationManager.Xliff",
-      "syncedThrough": "2026-12-19T00:29:20.418Z",
+      "syncedThrough": "2026-12-19T12:16:52.534Z",
       "months": [
         {
           "month": "2025-08",
@@ -5155,7 +5155,7 @@
     },
     {
       "package": "Jumoo.TranslationManager.Microsoft",
-      "syncedThrough": "2026-12-19T00:29:21.381Z",
+      "syncedThrough": "2026-12-19T12:16:56.896Z",
       "months": [
         {
           "month": "2025-08",
@@ -5297,7 +5297,7 @@
     },
     {
       "package": "Jumoo.TranslationManager.Passthrough",
-      "syncedThrough": "2026-12-19T00:29:22.260Z",
+      "syncedThrough": "2026-12-19T12:17:01.131Z",
       "months": [
         {
           "month": "2025-08",
@@ -5439,7 +5439,7 @@
     },
     {
       "package": "Jumoo.TranslationManager.CrowdIn",
-      "syncedThrough": "2026-12-19T00:29:23.130Z",
+      "syncedThrough": "2026-12-19T12:17:05.421Z",
       "months": [
         {
           "month": "2025-08",
@@ -5581,7 +5581,7 @@
     },
     {
       "package": "Jumoo.TranslationManager.LanguageWire",
-      "syncedThrough": "2026-12-19T00:29:24.130Z",
+      "syncedThrough": "2026-12-19T12:17:09.798Z",
       "months": [
         {
           "month": "2025-08",
@@ -5723,7 +5723,7 @@
     },
     {
       "package": "Jumoo.TranslationManager.GlobalLink",
-      "syncedThrough": "2026-12-19T00:29:25.033Z",
+      "syncedThrough": "2026-12-19T12:17:17.548Z",
       "months": [
         {
           "month": "2025-08",
@@ -5865,7 +5865,7 @@
     },
     {
       "package": "Umbraco.Community.LinkedPages",
-      "syncedThrough": "2026-12-19T00:29:25.880Z",
+      "syncedThrough": "2026-12-19T12:17:21.865Z",
       "months": [
         {
           "month": "2018-09",
@@ -6671,7 +6671,7 @@
     },
     {
       "package": "Our.Umbraco.MaintenanceMode",
-      "syncedThrough": "2026-12-19T00:29:27.384Z",
+      "syncedThrough": "2026-12-19T12:17:26.916Z",
       "months": [
         {
           "month": "2017-11",
@@ -7557,7 +7557,7 @@
     },
     {
       "package": "uSync.Automate",
-      "syncedThrough": "2026-12-19T00:29:28.214Z",
+      "syncedThrough": "2026-12-19T12:17:31.152Z",
       "months": [
         {
           "month": "2025-08",
@@ -7699,7 +7699,7 @@
     },
     {
       "package": "Jumoo.TranslationManager.Automate",
-      "syncedThrough": "2026-12-19T00:29:29.091Z",
+      "syncedThrough": "2026-12-19T12:17:35.295Z",
       "months": [
         {
           "month": "2025-08",
@@ -7841,7 +7841,7 @@
     },
     {
       "package": "Umbraco.Community.PowerToys",
-      "syncedThrough": "2026-12-19T00:29:30.093Z",
+      "syncedThrough": "2026-12-19T12:17:43.086Z",
       "months": [
         {
           "month": "2025-08",
@@ -7983,7 +7983,7 @@
     },
     {
       "package": "Jumoo.Processing",
-      "syncedThrough": "2026-12-19T00:29:31.960Z",
+      "syncedThrough": "2026-12-19T12:17:47.973Z",
       "months": [
         {
           "month": "2025-08",
@@ -8125,7 +8125,7 @@
     },
     {
       "package": "Jumoo.Json",
-      "syncedThrough": "2026-12-19T00:29:32.834Z",
+      "syncedThrough": "2026-12-19T12:17:52.253Z",
       "months": [
         {
           "month": "2025-08",
@@ -8267,7 +8267,7 @@
     },
     {
       "package": "uSync.AI",
-      "syncedThrough": "2026-12-19T00:29:08.916Z",
+      "syncedThrough": "2026-12-19T12:16:07.323Z",
       "months": [
         {
           "month": "2025-10",
@@ -8393,7 +8393,7 @@
     },
     {
       "package": "uSync.Engage",
-      "syncedThrough": "2026-12-19T00:29:09.864Z",
+      "syncedThrough": "2026-12-19T12:16:11.591Z",
       "months": [
         {
           "month": "2025-10",
@@ -8519,7 +8519,7 @@
     },
     {
       "package": "uSync.Portal",
-      "syncedThrough": "2026-12-19T00:29:33.586Z",
+      "syncedThrough": "2026-12-19T12:17:56.577Z",
       "months": [
         {
           "month": "2025-12",

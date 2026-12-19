@@ -1,54 +1,54 @@
 {
-  "generatedAt": "2026-12-19T00:28:18.114Z",
+  "generatedAt": "2026-12-19T12:14:52.254Z",
   "packages": [
     {
       "package": "uSync",
       "title": "uSync",
-      "totalDownloads": 7585163,
+      "totalDownloads": 7589913,
       "versions": [
         {
           "version": "1.5.2",
-          "downloads": 4489
+          "downloads": 4491
         },
         {
           "version": "1.5.8",
-          "downloads": 3438
+          "downloads": 3440
         },
         {
           "version": "1.5.8.2",
-          "downloads": 3235
+          "downloads": 3237
         },
         {
           "version": "2.2.4",
-          "downloads": 3566
+          "downloads": 3568
         },
         {
           "version": "2.2.5",
-          "downloads": 2608
+          "downloads": 2610
         },
         {
           "version": "2.2.6",
-          "downloads": 4134
+          "downloads": 4139
         },
         {
           "version": "2.3.0",
-          "downloads": 3100
+          "downloads": 3102
         },
         {
           "version": "2.4.0",
-          "downloads": 3594
+          "downloads": 3595
         },
         {
           "version": "2.4.1",
-          "downloads": 3792
+          "downloads": 3794
         },
         {
           "version": "2.4.3",
-          "downloads": 2656
+          "downloads": 2657
         },
         {
           "version": "2.4.4",
-          "downloads": 3388
+          "downloads": 3389
         },
         {
           "version": "2.4.5",
@@ -60,31 +60,31 @@
         },
         {
           "version": "2.4.9",
-          "downloads": 3333
+          "downloads": 3334
         },
         {
           "version": "2.4.10",
-          "downloads": 12497
+          "downloads": 12498
         },
         {
           "version": "2.4.14",
-          "downloads": 2753
+          "downloads": 2756
         },
         {
           "version": "2.5.0",
-          "downloads": 9269
+          "downloads": 9271
         },
         {
           "version": "3.0.0",
-          "downloads": 2988
+          "downloads": 2990
         },
         {
           "version": "3.0.1",
-          "downloads": 2543
+          "downloads": 2545
         },
         {
           "version": "3.0.2",
-          "downloads": 10479
+          "downloads": 10483
         },
         {
           "version": "3.0.3",
@@ -92,35 +92,35 @@
         },
         {
           "version": "3.0.4",
-          "downloads": 2845
+          "downloads": 2846
         },
         {
           "version": "3.0.4.1",
-          "downloads": 8376
+          "downloads": 8377
         },
         {
           "version": "3.1.0.740",
-          "downloads": 3274
+          "downloads": 3276
         },
         {
           "version": "3.1.1.740",
-          "downloads": 11386
+          "downloads": 11389
         },
         {
           "version": "3.1.2.740",
-          "downloads": 3437
+          "downloads": 3439
         },
         {
           "version": "3.1.3.740",
-          "downloads": 6970
+          "downloads": 6973
         },
         {
           "version": "3.1.4.740",
-          "downloads": 30475
+          "downloads": 30477
         },
         {
           "version": "3.1.5.740",
-          "downloads": 24870
+          "downloads": 24871
         },
         {
           "version": "3.2.0.740",
@@ -132,7 +132,7 @@
         },
         {
           "version": "3.2.2.740",
-          "downloads": 40545
+          "downloads": 40546
         },
         {
           "version": "3.3.0.740",
@@ -140,7 +140,7 @@
         },
         {
           "version": "3.3.1.740",
-          "downloads": 5867
+          "downloads": 5869
         },
         {
           "version": "3.3.2.740",
@@ -148,39 +148,39 @@
         },
         {
           "version": "3.3.3.740",
-          "downloads": 45719
+          "downloads": 45720
         },
         {
           "version": "3.3.4.740",
-          "downloads": 64122
+          "downloads": 64124
         },
         {
           "version": "4.0.0.760",
-          "downloads": 16800
+          "downloads": 16801
         },
         {
           "version": "4.0.1",
-          "downloads": 7612
+          "downloads": 7613
         },
         {
           "version": "4.0.2",
-          "downloads": 111730
+          "downloads": 111734
         },
         {
           "version": "4.0.4",
-          "downloads": 35785
+          "downloads": 35786
         },
         {
           "version": "4.0.5",
-          "downloads": 193191
+          "downloads": 193199
         },
         {
           "version": "4.0.8",
-          "downloads": 21412
+          "downloads": 21413
         },
         {
           "version": "4.0.9",
-          "downloads": 73242
+          "downloads": 73243
         },
         {
           "version": "4.0.10",
@@ -188,19 +188,19 @@
         },
         {
           "version": "4.0.13",
-          "downloads": 4834
+          "downloads": 4835
         },
         {
           "version": "4.0.14",
-          "downloads": 253879
+          "downloads": 253895
         },
         {
           "version": "4.0.15",
-          "downloads": 123786
+          "downloads": 123792
         },
         {
           "version": "4.0.16",
-          "downloads": 89537
+          "downloads": 89541
         },
         {
           "version": "8.0.0-rc1",
@@ -212,19 +212,19 @@
         },
         {
           "version": "8.0.1",
-          "downloads": 8509
+          "downloads": 8519
         },
         {
           "version": "8.1.0",
-          "downloads": 9594
+          "downloads": 9595
         },
         {
           "version": "8.1.1",
-          "downloads": 28305
+          "downloads": 28306
         },
         {
           "version": "8.2.0",
-          "downloads": 5312
+          "downloads": 5313
         },
         {
           "version": "8.2.1",
@@ -232,23 +232,23 @@
         },
         {
           "version": "8.2.2",
-          "downloads": 16686
+          "downloads": 16691
         },
         {
           "version": "8.2.3",
-          "downloads": 16852
+          "downloads": 16853
         },
         {
           "version": "8.2.4",
-          "downloads": 23437
+          "downloads": 23438
         },
         {
           "version": "8.3.0",
-          "downloads": 20401
+          "downloads": 20406
         },
         {
           "version": "8.3.1",
-          "downloads": 20629
+          "downloads": 20631
         },
         {
           "version": "8.4.0",
@@ -260,27 +260,27 @@
         },
         {
           "version": "8.4.3",
-          "downloads": 17365
+          "downloads": 17368
         },
         {
           "version": "8.5.0",
-          "downloads": 53511
+          "downloads": 53512
         },
         {
           "version": "8.5.1",
-          "downloads": 42582
+          "downloads": 42583
         },
         {
           "version": "8.6.0",
-          "downloads": 16119
+          "downloads": 16120
         },
         {
           "version": "8.6.1",
-          "downloads": 30994
+          "downloads": 30995
         },
         {
           "version": "8.6.2",
-          "downloads": 24514
+          "downloads": 24515
         },
         {
           "version": "8.6.3",
@@ -292,11 +292,11 @@
         },
         {
           "version": "8.6.5",
-          "downloads": 37227
+          "downloads": 37228
         },
         {
           "version": "8.7.0",
-          "downloads": 7176
+          "downloads": 7178
         },
         {
           "version": "8.7.0.1",
@@ -304,27 +304,27 @@
         },
         {
           "version": "8.7.1",
-          "downloads": 20401
+          "downloads": 20402
         },
         {
           "version": "8.7.2",
-          "downloads": 82368
+          "downloads": 82372
         },
         {
           "version": "8.8.1",
-          "downloads": 30033
+          "downloads": 30035
         },
         {
           "version": "8.8.3",
-          "downloads": 73271
+          "downloads": 73272
         },
         {
           "version": "8.8.4",
-          "downloads": 20205
+          "downloads": 20206
         },
         {
           "version": "8.8.5",
-          "downloads": 34293
+          "downloads": 34294
         },
         {
           "version": "8.9.0",
@@ -332,27 +332,27 @@
         },
         {
           "version": "8.9.1",
-          "downloads": 60538
+          "downloads": 60539
         },
         {
           "version": "8.9.2",
-          "downloads": 3148
+          "downloads": 3149
         },
         {
           "version": "8.9.3",
-          "downloads": 35400
+          "downloads": 35402
         },
         {
           "version": "8.9.4",
-          "downloads": 4524
+          "downloads": 4525
         },
         {
           "version": "8.9.5",
-          "downloads": 45110
+          "downloads": 45114
         },
         {
           "version": "8.9.6",
-          "downloads": 1559
+          "downloads": 1560
         },
         {
           "version": "8.9.7",
@@ -364,35 +364,35 @@
         },
         {
           "version": "8.10.1",
-          "downloads": 15446
+          "downloads": 15447
         },
         {
           "version": "8.10.2",
-          "downloads": 20022
+          "downloads": 20026
         },
         {
           "version": "8.10.4",
-          "downloads": 38644
+          "downloads": 38645
         },
         {
           "version": "8.10.5",
-          "downloads": 24197
+          "downloads": 24199
         },
         {
           "version": "8.10.6",
-          "downloads": 17283
+          "downloads": 17284
         },
         {
           "version": "8.10.7",
-          "downloads": 285313
+          "downloads": 285325
         },
         {
           "version": "8.11.0",
-          "downloads": 110243
+          "downloads": 110263
         },
         {
           "version": "8.11.1",
-          "downloads": 27349
+          "downloads": 27350
         },
         {
           "version": "8.11.2",
@@ -400,11 +400,11 @@
         },
         {
           "version": "8.11.3",
-          "downloads": 40758
+          "downloads": 40764
         },
         {
           "version": "8.11.4",
-          "downloads": 17978
+          "downloads": 17979
         },
         {
           "version": "8.11.5",
@@ -412,19 +412,19 @@
         },
         {
           "version": "8.11.6",
-          "downloads": 38414
+          "downloads": 38419
         },
         {
           "version": "8.11.7",
-          "downloads": 49691
+          "downloads": 49699
         },
         {
           "version": "8.11.8",
-          "downloads": 36024
+          "downloads": 36039
         },
         {
           "version": "9.0.0",
-          "downloads": 4682
+          "downloads": 4683
         },
         {
           "version": "9.0.0.1",
@@ -432,7 +432,7 @@
         },
         {
           "version": "9.0.1",
-          "downloads": 3894
+          "downloads": 3895
         },
         {
           "version": "9.0.2",
@@ -440,11 +440,11 @@
         },
         {
           "version": "9.0.4",
-          "downloads": 20654
+          "downloads": 20655
         },
         {
           "version": "9.0.6",
-          "downloads": 20010
+          "downloads": 20012
         },
         {
           "version": "9.1.0",
@@ -452,7 +452,7 @@
         },
         {
           "version": "9.2.0",
-          "downloads": 52903
+          "downloads": 52904
         },
         {
           "version": "9.3.2",
@@ -460,7 +460,7 @@
         },
         {
           "version": "9.4.0",
-          "downloads": 92653
+          "downloads": 92658
         },
         {
           "version": "10.0.0-beta1",
@@ -472,23 +472,23 @@
         },
         {
           "version": "10.0.0",
-          "downloads": 74457
+          "downloads": 74458
         },
         {
           "version": "10.1.0",
-          "downloads": 84730
+          "downloads": 84744
         },
         {
           "version": "10.2.0",
-          "downloads": 24979
+          "downloads": 24980
         },
         {
           "version": "10.2.1",
-          "downloads": 49842
+          "downloads": 49844
         },
         {
           "version": "10.3.0",
-          "downloads": 120540
+          "downloads": 120546
         },
         {
           "version": "10.3.1-beta001",
@@ -496,7 +496,7 @@
         },
         {
           "version": "10.3.2",
-          "downloads": 58253
+          "downloads": 58256
         },
         {
           "version": "10.3.3",
@@ -504,27 +504,27 @@
         },
         {
           "version": "10.3.4",
-          "downloads": 24465
+          "downloads": 24467
         },
         {
           "version": "10.5.0",
-          "downloads": 41839
+          "downloads": 41840
         },
         {
           "version": "10.6.0",
-          "downloads": 15035
+          "downloads": 15036
         },
         {
           "version": "10.6.1",
-          "downloads": 135090
+          "downloads": 135145
         },
         {
           "version": "10.6.2",
-          "downloads": 37124
+          "downloads": 37125
         },
         {
           "version": "10.7.0",
-          "downloads": 7564
+          "downloads": 7565
         },
         {
           "version": "10.7.1",
@@ -532,11 +532,11 @@
         },
         {
           "version": "10.7.2",
-          "downloads": 9577
+          "downloads": 9580
         },
         {
           "version": "10.7.3",
-          "downloads": 65759
+          "downloads": 65780
         },
         {
           "version": "11.0.0-rc3",
@@ -544,11 +544,11 @@
         },
         {
           "version": "11.0.0",
-          "downloads": 21084
+          "downloads": 21085
         },
         {
           "version": "11.0.1",
-          "downloads": 33828
+          "downloads": 33829
         },
         {
           "version": "11.0.2",
@@ -556,19 +556,19 @@
         },
         {
           "version": "11.0.3",
-          "downloads": 16193
+          "downloads": 16194
         },
         {
           "version": "11.1.0",
-          "downloads": 43934
+          "downloads": 43935
         },
         {
           "version": "11.2.0",
-          "downloads": 22929
+          "downloads": 22930
         },
         {
           "version": "11.2.1",
-          "downloads": 61657
+          "downloads": 61659
         },
         {
           "version": "12.0.0-rc1",
@@ -576,11 +576,11 @@
         },
         {
           "version": "12.0.2",
-          "downloads": 45462
+          "downloads": 45463
         },
         {
           "version": "12.1.0",
-          "downloads": 63117
+          "downloads": 63118
         },
         {
           "version": "12.2.0-rc1",
@@ -588,23 +588,23 @@
         },
         {
           "version": "12.2.0",
-          "downloads": 14000
+          "downloads": 14002
         },
         {
           "version": "12.2.1",
-          "downloads": 18324
+          "downloads": 18336
         },
         {
           "version": "12.2.2",
-          "downloads": 99594
+          "downloads": 99595
         },
         {
           "version": "12.2.3",
-          "downloads": 23813
+          "downloads": 23814
         },
         {
           "version": "12.2.4",
-          "downloads": 13656
+          "downloads": 13659
         },
         {
           "version": "13.0.0-rc1",
@@ -616,11 +616,11 @@
         },
         {
           "version": "13.0.0",
-          "downloads": 70054
+          "downloads": 70073
         },
         {
           "version": "13.0.1",
-          "downloads": 78483
+          "downloads": 78490
         },
         {
           "version": "13.1.0-beta01",
@@ -628,11 +628,11 @@
         },
         {
           "version": "13.1.0",
-          "downloads": 45246
+          "downloads": 45248
         },
         {
           "version": "13.1.1",
-          "downloads": 16917
+          "downloads": 16921
         },
         {
           "version": "13.1.2",
@@ -640,59 +640,59 @@
         },
         {
           "version": "13.1.3",
-          "downloads": 85459
+          "downloads": 85468
         },
         {
           "version": "13.2.0",
-          "downloads": 21249
+          "downloads": 21266
         },
         {
           "version": "13.2.1",
-          "downloads": 49649
+          "downloads": 49650
         },
         {
           "version": "13.2.2",
-          "downloads": 46657
+          "downloads": 46665
         },
         {
           "version": "13.2.3",
-          "downloads": 90346
+          "downloads": 90361
         },
         {
           "version": "13.2.4",
-          "downloads": 99371
+          "downloads": 99391
         },
         {
           "version": "13.2.5",
-          "downloads": 274945
+          "downloads": 274981
         },
         {
           "version": "13.2.6",
-          "downloads": 187082
+          "downloads": 187137
         },
         {
           "version": "13.2.7",
-          "downloads": 186784
+          "downloads": 186857
         },
         {
           "version": "13.3.0",
-          "downloads": 4460
+          "downloads": 4464
         },
         {
           "version": "13.3.1",
-          "downloads": 74300
+          "downloads": 74315
         },
         {
           "version": "13.3.2",
-          "downloads": 218966
+          "downloads": 219112
         },
         {
           "version": "13.4.0-final",
-          "downloads": 1010
+          "downloads": 1011
         },
         {
           "version": "13.4.0",
-          "downloads": 554
+          "downloads": 609
         },
         {
           "version": "14.0.0-rc1",
@@ -720,7 +720,7 @@
         },
         {
           "version": "14.2.1",
-          "downloads": 3102
+          "downloads": 3103
         },
         {
           "version": "14.2.2",
@@ -728,51 +728,51 @@
         },
         {
           "version": "14.2.3",
-          "downloads": 29937
+          "downloads": 29940
         },
         {
           "version": "15.0.0",
-          "downloads": 3887
+          "downloads": 3890
         },
         {
           "version": "15.0.1",
-          "downloads": 6792
+          "downloads": 6795
         },
         {
           "version": "15.0.2",
-          "downloads": 4427
+          "downloads": 4429
         },
         {
           "version": "15.1.0",
-          "downloads": 10486
+          "downloads": 10489
         },
         {
           "version": "15.1.1",
-          "downloads": 12553
+          "downloads": 12555
         },
         {
           "version": "15.1.2",
-          "downloads": 6629
+          "downloads": 6632
         },
         {
           "version": "15.1.3",
-          "downloads": 5877
+          "downloads": 5879
         },
         {
           "version": "15.1.5",
-          "downloads": 13498
+          "downloads": 13525
         },
         {
           "version": "15.1.6",
-          "downloads": 23593
+          "downloads": 23600
         },
         {
           "version": "15.1.8",
-          "downloads": 20396
+          "downloads": 20398
         },
         {
           "version": "15.1.9",
-          "downloads": 14575
+          "downloads": 14580
         },
         {
           "version": "16.0.0-beta01",
@@ -792,35 +792,35 @@
         },
         {
           "version": "16.0.0",
-          "downloads": 26276
+          "downloads": 26279
         },
         {
           "version": "16.0.1",
-          "downloads": 3326
+          "downloads": 3328
         },
         {
           "version": "16.0.2",
-          "downloads": 29761
+          "downloads": 29764
         },
         {
           "version": "16.0.3",
-          "downloads": 2281
+          "downloads": 2283
         },
         {
           "version": "16.0.4",
-          "downloads": 19095
+          "downloads": 19097
         },
         {
           "version": "16.0.5",
-          "downloads": 9091
+          "downloads": 9094
         },
         {
           "version": "16.0.8",
-          "downloads": 5815
+          "downloads": 5817
         },
         {
           "version": "16.1.0",
-          "downloads": 78356
+          "downloads": 78387
         },
         {
           "version": "17.0.0-beta",
@@ -844,19 +844,19 @@
         },
         {
           "version": "17.0.0",
-          "downloads": 20383
+          "downloads": 20453
         },
         {
           "version": "17.0.1",
-          "downloads": 34743
+          "downloads": 34775
         },
         {
           "version": "17.0.2",
-          "downloads": 44377
+          "downloads": 44403
         },
         {
           "version": "17.0.4",
-          "downloads": 75366
+          "downloads": 75464
         },
         {
           "version": "17.1.0-rc1",
@@ -864,15 +864,15 @@
         },
         {
           "version": "17.3.0",
-          "downloads": 29515
+          "downloads": 29550
         },
         {
           "version": "17.3.1",
-          "downloads": 33279
+          "downloads": 33308
         },
         {
           "version": "17.3.2",
-          "downloads": 45427
+          "downloads": 45470
         },
         {
           "version": "17.3.3-rc",
@@ -880,75 +880,75 @@
         },
         {
           "version": "17.3.3",
-          "downloads": 3964
+          "downloads": 3979
         },
         {
           "version": "17.3.4",
-          "downloads": 3906
+          "downloads": 3909
         },
         {
           "version": "17.3.5",
-          "downloads": 87496
+          "downloads": 87633
         },
         {
           "version": "17.3.6",
-          "downloads": 57051
+          "downloads": 57160
         },
         {
           "version": "17.3.7",
-          "downloads": 21314
+          "downloads": 21345
         },
         {
           "version": "17.3.8",
-          "downloads": 21222
+          "downloads": 21280
         },
         {
           "version": "17.4.0",
-          "downloads": 3940
+          "downloads": 3944
         },
         {
           "version": "17.4.1",
-          "downloads": 1951
+          "downloads": 1958
         },
         {
           "version": "17.4.2",
-          "downloads": 18490
+          "downloads": 18529
         },
         {
           "version": "17.4.3",
-          "downloads": 42356
+          "downloads": 42464
         },
         {
           "version": "17.5.0",
-          "downloads": 16860
+          "downloads": 16934
         },
         {
           "version": "17.5.1",
-          "downloads": 8512
+          "downloads": 8531
         },
         {
           "version": "17.5.2",
-          "downloads": 6288
+          "downloads": 6315
         },
         {
           "version": "17.6.1",
-          "downloads": 15610
+          "downloads": 15749
         },
         {
           "version": "17.6.2",
-          "downloads": 27543
+          "downloads": 27805
         },
         {
           "version": "17.6.3",
-          "downloads": 11470
+          "downloads": 11628
         },
         {
           "version": "17.6.4",
-          "downloads": 17381
+          "downloads": 17820
         },
         {
           "version": "17.6.5",
-          "downloads": 3590
+          "downloads": 4093
         },
         {
           "version": "18.0.0-rc1",
@@ -956,71 +956,71 @@
         },
         {
           "version": "18.0.0",
-          "downloads": 5433
+          "downloads": 5437
         },
         {
           "version": "18.0.1",
-          "downloads": 2632
+          "downloads": 2634
         },
         {
           "version": "18.0.3",
-          "downloads": 8651
+          "downloads": 8663
         },
         {
           "version": "18.1.0",
-          "downloads": 31696
+          "downloads": 32283
         },
         {
           "version": "18.1.1",
-          "downloads": 3947
+          "downloads": 3950
         },
         {
           "version": "18.1.2",
-          "downloads": 11632
+          "downloads": 11647
         },
         {
           "version": "18.1.3",
-          "downloads": 1424
+          "downloads": 1430
         },
         {
           "version": "18.1.4",
-          "downloads": 6248
+          "downloads": 6267
         },
         {
           "version": "18.1.5",
-          "downloads": 13297
+          "downloads": 13322
         },
         {
           "version": "18.2.0",
-          "downloads": 4669
+          "downloads": 4685
         },
         {
           "version": "18.2.1",
-          "downloads": 1220
+          "downloads": 1223
         },
         {
           "version": "18.3.0",
-          "downloads": 2181
+          "downloads": 2186
         },
         {
           "version": "18.3.1",
-          "downloads": 8613
+          "downloads": 8690
         },
         {
           "version": "18.3.2",
-          "downloads": 1150
+          "downloads": 1162
         },
         {
           "version": "18.3.3",
-          "downloads": 3464
+          "downloads": 3505
         },
         {
           "version": "18.3.4",
-          "downloads": 4893
+          "downloads": 5040
         },
         {
           "version": "18.3.5",
-          "downloads": 141
+          "downloads": 178
         },
         {
           "version": "19.0.0-beta01",
@@ -1040,18 +1040,18 @@
         },
         {
           "version": "19.0.0",
-          "downloads": 1236
+          "downloads": 1274
         },
         {
           "version": "19.0.1",
-          "downloads": 1610
+          "downloads": 1820
         }
       ]
     },
     {
       "package": "uSync.Complete",
       "title": "uSync Complete",
-      "totalDownloads": 1662506,
+      "totalDownloads": 1663409,
       "versions": [
         {
           "version": "8.2.0-beta1",
@@ -1063,11 +1063,11 @@
         },
         {
           "version": "8.2.0",
-          "downloads": 1849
+          "downloads": 1851
         },
         {
           "version": "8.2.2",
-          "downloads": 1652
+          "downloads": 1653
         },
         {
           "version": "8.2.3",
@@ -1075,55 +1075,55 @@
         },
         {
           "version": "8.2.4",
-          "downloads": 7283
+          "downloads": 7285
         },
         {
           "version": "8.4.0",
-          "downloads": 1607
+          "downloads": 1608
         },
         {
           "version": "8.4.1",
-          "downloads": 1673
+          "downloads": 1674
         },
         {
           "version": "8.4.2",
-          "downloads": 1687
+          "downloads": 1688
         },
         {
           "version": "8.4.3",
-          "downloads": 2120
+          "downloads": 2121
         },
         {
           "version": "8.5.0",
-          "downloads": 4074
+          "downloads": 4075
         },
         {
           "version": "8.5.0.1",
-          "downloads": 2401
+          "downloads": 2402
         },
         {
           "version": "8.5.1",
-          "downloads": 3227
+          "downloads": 3228
         },
         {
           "version": "8.6.0",
-          "downloads": 3488
+          "downloads": 3489
         },
         {
           "version": "8.6.1",
-          "downloads": 1612
+          "downloads": 1613
         },
         {
           "version": "8.6.1.1",
-          "downloads": 4340
+          "downloads": 4341
         },
         {
           "version": "8.6.2",
-          "downloads": 6896
+          "downloads": 6897
         },
         {
           "version": "8.6.3",
-          "downloads": 4253
+          "downloads": 4254
         },
         {
           "version": "8.7.0-rc",
@@ -1135,19 +1135,19 @@
         },
         {
           "version": "8.7.0.1",
-          "downloads": 7411
+          "downloads": 7413
         },
         {
           "version": "8.8.0",
-          "downloads": 12710
+          "downloads": 12711
         },
         {
           "version": "8.8.1",
-          "downloads": 3067
+          "downloads": 3068
         },
         {
           "version": "8.8.3",
-          "downloads": 3795
+          "downloads": 3796
         },
         {
           "version": "8.9.0-rc",
@@ -1155,27 +1155,27 @@
         },
         {
           "version": "8.9.0",
-          "downloads": 9380
+          "downloads": 9381
         },
         {
           "version": "8.9.1",
-          "downloads": 5163
+          "downloads": 5164
         },
         {
           "version": "8.9.2",
-          "downloads": 1629
+          "downloads": 1630
         },
         {
           "version": "8.9.3",
-          "downloads": 6798
+          "downloads": 6799
         },
         {
           "version": "8.9.4",
-          "downloads": 2089
+          "downloads": 2090
         },
         {
           "version": "8.9.5",
-          "downloads": 10250
+          "downloads": 10251
         },
         {
           "version": "8.9.6",
@@ -1183,39 +1183,39 @@
         },
         {
           "version": "8.10.0",
-          "downloads": 3184
+          "downloads": 3185
         },
         {
           "version": "8.10.1",
-          "downloads": 5197
+          "downloads": 5198
         },
         {
           "version": "8.10.2",
-          "downloads": 9368
+          "downloads": 9369
         },
         {
           "version": "8.10.3",
-          "downloads": 31025
+          "downloads": 31026
         },
         {
           "version": "8.11.0",
-          "downloads": 1865
+          "downloads": 1866
         },
         {
           "version": "8.11.1",
-          "downloads": 2081
+          "downloads": 2082
         },
         {
           "version": "8.11.2",
-          "downloads": 6785
+          "downloads": 6788
         },
         {
           "version": "8.11.3",
-          "downloads": 4391
+          "downloads": 4392
         },
         {
           "version": "8.11.4",
-          "downloads": 9281
+          "downloads": 9282
         },
         {
           "version": "8.11.5-rc1",
@@ -1223,39 +1223,39 @@
         },
         {
           "version": "8.11.5",
-          "downloads": 5721
+          "downloads": 5722
         },
         {
           "version": "8.11.6",
-          "downloads": 5345
+          "downloads": 5346
         },
         {
           "version": "8.11.7",
-          "downloads": 272163
+          "downloads": 272175
         },
         {
           "version": "8.11.8",
-          "downloads": 25490
+          "downloads": 25492
         },
         {
           "version": "8.11.9",
-          "downloads": 3492
+          "downloads": 3493
         },
         {
           "version": "8.11.10",
-          "downloads": 14460
+          "downloads": 14466
         },
         {
           "version": "8.11.11",
-          "downloads": 17835
+          "downloads": 17836
         },
         {
           "version": "8.11.12",
-          "downloads": 8610
+          "downloads": 8611
         },
         {
           "version": "8.11.13",
-          "downloads": 10036
+          "downloads": 10040
         },
         {
           "version": "8.11.14",
@@ -1263,35 +1263,35 @@
         },
         {
           "version": "9.0.0",
-          "downloads": 4327
+          "downloads": 4330
         },
         {
           "version": "9.0.1",
-          "downloads": 1964
+          "downloads": 1965
         },
         {
           "version": "9.0.4",
-          "downloads": 2160
+          "downloads": 2161
         },
         {
           "version": "9.0.6",
-          "downloads": 3639
+          "downloads": 3640
         },
         {
           "version": "9.1.0",
-          "downloads": 2365
+          "downloads": 2367
         },
         {
           "version": "9.2.0",
-          "downloads": 24856
+          "downloads": 24857
         },
         {
           "version": "9.3.1",
-          "downloads": 23528
+          "downloads": 23529
         },
         {
           "version": "9.4.0",
-          "downloads": 46084
+          "downloads": 46086
         },
         {
           "version": "10.0.0-beta1",
@@ -1299,59 +1299,59 @@
         },
         {
           "version": "10.0.0",
-          "downloads": 25178
+          "downloads": 25179
         },
         {
           "version": "10.1.0",
-          "downloads": 30658
+          "downloads": 30659
         },
         {
           "version": "10.2.0",
-          "downloads": 17752
+          "downloads": 17753
         },
         {
           "version": "10.3.0",
-          "downloads": 30574
+          "downloads": 30576
         },
         {
           "version": "10.4.0",
-          "downloads": 9776
-        },
-        {
-          "version": "10.4.1",
-          "downloads": 11534
-        },
-        {
-          "version": "10.5.0",
-          "downloads": 9073
-        },
-        {
-          "version": "10.6.0",
-          "downloads": 14850
-        },
-        {
-          "version": "10.6.2",
-          "downloads": 13011
-        },
-        {
-          "version": "10.7.1",
-          "downloads": 9227
-        },
-        {
-          "version": "10.7.2",
-          "downloads": 3246
-        },
-        {
-          "version": "10.7.2.1",
-          "downloads": 2561
-        },
-        {
-          "version": "10.7.3",
           "downloads": 9777
         },
         {
+          "version": "10.4.1",
+          "downloads": 11535
+        },
+        {
+          "version": "10.5.0",
+          "downloads": 9074
+        },
+        {
+          "version": "10.6.0",
+          "downloads": 14851
+        },
+        {
+          "version": "10.6.2",
+          "downloads": 13013
+        },
+        {
+          "version": "10.7.1",
+          "downloads": 9228
+        },
+        {
+          "version": "10.7.2",
+          "downloads": 3247
+        },
+        {
+          "version": "10.7.2.1",
+          "downloads": 2562
+        },
+        {
+          "version": "10.7.3",
+          "downloads": 9781
+        },
+        {
           "version": "10.7.4",
-          "downloads": 10656
+          "downloads": 10664
         },
         {
           "version": "11.0.0",
@@ -1359,15 +1359,15 @@
         },
         {
           "version": "11.0.1",
-          "downloads": 7973
+          "downloads": 7974
         },
         {
           "version": "11.0.2",
-          "downloads": 11680
+          "downloads": 11681
         },
         {
           "version": "11.1.0",
-          "downloads": 17475
+          "downloads": 17476
         },
         {
           "version": "11.2.0",
@@ -1375,11 +1375,11 @@
         },
         {
           "version": "12.0.2",
-          "downloads": 9610
+          "downloads": 9611
         },
         {
           "version": "12.1.0",
-          "downloads": 12169
+          "downloads": 12170
         },
         {
           "version": "12.2.0-rc1",
@@ -1387,7 +1387,7 @@
         },
         {
           "version": "12.2.0",
-          "downloads": 2080
+          "downloads": 2081
         },
         {
           "version": "12.2.1",
@@ -1395,19 +1395,19 @@
         },
         {
           "version": "12.2.1.1",
-          "downloads": 13143
+          "downloads": 13144
         },
         {
           "version": "12.2.3",
-          "downloads": 7725
+          "downloads": 7726
         },
         {
           "version": "12.2.4",
-          "downloads": 291
+          "downloads": 292
         },
         {
           "version": "12.2.5",
-          "downloads": 1078
+          "downloads": 1079
         },
         {
           "version": "13.0.0-rc2",
@@ -1419,79 +1419,79 @@
         },
         {
           "version": "13.0.0",
-          "downloads": 9249
+          "downloads": 9252
         },
         {
           "version": "13.0.1",
-          "downloads": 15044
+          "downloads": 15045
         },
         {
           "version": "13.0.2",
-          "downloads": 1282
+          "downloads": 1284
         },
         {
           "version": "13.1.0",
-          "downloads": 3165
+          "downloads": 3166
         },
         {
           "version": "13.1.1",
-          "downloads": 2407
+          "downloads": 2408
         },
         {
           "version": "13.1.2",
-          "downloads": 1750
+          "downloads": 1751
         },
         {
           "version": "13.1.3",
-          "downloads": 37083
+          "downloads": 37084
         },
         {
           "version": "13.1.4",
-          "downloads": 28120
+          "downloads": 28128
         },
         {
           "version": "13.1.5",
-          "downloads": 26988
+          "downloads": 26990
         },
         {
           "version": "13.1.6",
-          "downloads": 10133
+          "downloads": 10137
         },
         {
           "version": "13.1.7",
-          "downloads": 36691
+          "downloads": 36700
         },
         {
           "version": "13.1.8",
-          "downloads": 58058
+          "downloads": 58066
         },
         {
           "version": "13.1.9",
-          "downloads": 56057
+          "downloads": 56072
         },
         {
           "version": "13.1.10",
-          "downloads": 46651
+          "downloads": 46661
         },
         {
           "version": "13.2.0",
-          "downloads": 6857
+          "downloads": 6859
         },
         {
           "version": "13.2.1",
-          "downloads": 19928
+          "downloads": 19933
         },
         {
           "version": "13.2.2",
-          "downloads": 21960
+          "downloads": 21964
         },
         {
           "version": "13.2.3",
-          "downloads": 46806
+          "downloads": 46827
         },
         {
           "version": "13.2.4",
-          "downloads": 26963
+          "downloads": 27006
         },
         {
           "version": "13.4.0-final",
@@ -1499,7 +1499,7 @@
         },
         {
           "version": "13.4.0",
-          "downloads": 279
+          "downloads": 314
         },
         {
           "version": "14.0.0-preview001",
@@ -1507,11 +1507,11 @@
         },
         {
           "version": "14.2.0",
-          "downloads": 1361
+          "downloads": 1362
         },
         {
           "version": "14.2.1",
-          "downloads": 3223
+          "downloads": 3224
         },
         {
           "version": "15.0.0",
@@ -1519,27 +1519,27 @@
         },
         {
           "version": "15.1.0",
-          "downloads": 1500
+          "downloads": 1501
         },
         {
           "version": "15.1.1",
-          "downloads": 1564
+          "downloads": 1565
         },
         {
           "version": "15.1.2",
-          "downloads": 871
+          "downloads": 872
         },
         {
           "version": "15.1.3",
-          "downloads": 2059
+          "downloads": 2060
         },
         {
           "version": "15.1.4",
-          "downloads": 1959
+          "downloads": 1960
         },
         {
           "version": "15.1.6",
-          "downloads": 6077
+          "downloads": 6080
         },
         {
           "version": "15.1.8",
@@ -1547,47 +1547,47 @@
         },
         {
           "version": "15.1.9",
-          "downloads": 10459
+          "downloads": 10460
         },
         {
           "version": "16.0.0",
-          "downloads": 1413
+          "downloads": 1414
         },
         {
           "version": "16.0.1",
-          "downloads": 752
+          "downloads": 753
         },
         {
           "version": "16.0.2",
-          "downloads": 1073
+          "downloads": 1075
         },
         {
           "version": "16.0.3",
-          "downloads": 1801
+          "downloads": 1802
         },
         {
           "version": "16.0.4",
-          "downloads": 3645
+          "downloads": 3646
         },
         {
           "version": "16.0.5",
-          "downloads": 1511
+          "downloads": 1512
         },
         {
           "version": "16.0.6",
-          "downloads": 2780
+          "downloads": 2781
         },
         {
           "version": "16.1.0",
-          "downloads": 1165
+          "downloads": 1166
         },
         {
           "version": "16.1.1",
-          "downloads": 631
+          "downloads": 633
         },
         {
           "version": "16.1.2",
-          "downloads": 7542
+          "downloads": 7543
         },
         {
           "version": "17.0.0-rc1",
@@ -1603,11 +1603,11 @@
         },
         {
           "version": "17.0.0",
-          "downloads": 4133
+          "downloads": 4135
         },
         {
           "version": "17.0.1",
-          "downloads": 13522
+          "downloads": 13528
         },
         {
           "version": "17.1.0-rc1",
@@ -1615,7 +1615,7 @@
         },
         {
           "version": "17.1.0",
-          "downloads": 437
+          "downloads": 438
         },
         {
           "version": "17.1.1",
@@ -1623,23 +1623,23 @@
         },
         {
           "version": "17.1.2",
-          "downloads": 774
+          "downloads": 775
         },
         {
           "version": "17.1.3",
-          "downloads": 10925
+          "downloads": 10943
         },
         {
           "version": "17.3.0",
-          "downloads": 2686
+          "downloads": 2688
         },
         {
           "version": "17.3.1",
-          "downloads": 4086
+          "downloads": 4091
         },
         {
           "version": "17.3.2",
-          "downloads": 4207
+          "downloads": 4212
         },
         {
           "version": "17.3.3-rc",
@@ -1647,51 +1647,51 @@
         },
         {
           "version": "17.3.4",
-          "downloads": 1373
+          "downloads": 1375
         },
         {
           "version": "17.3.5",
-          "downloads": 657
+          "downloads": 658
         },
         {
           "version": "17.3.6",
-          "downloads": 10005
+          "downloads": 10021
         },
         {
           "version": "17.3.7",
-          "downloads": 1776
+          "downloads": 1781
         },
         {
           "version": "17.3.8",
-          "downloads": 490
+          "downloads": 491
         },
         {
           "version": "17.3.9",
-          "downloads": 11168
+          "downloads": 11174
         },
         {
           "version": "17.3.10",
-          "downloads": 6020
+          "downloads": 6024
         },
         {
           "version": "17.3.11",
-          "downloads": 22659
+          "downloads": 22700
         },
         {
           "version": "17.4.0",
-          "downloads": 4095
+          "downloads": 4124
         },
         {
           "version": "17.4.1",
-          "downloads": 2021
+          "downloads": 2025
         },
         {
           "version": "17.4.2",
-          "downloads": 1114
+          "downloads": 1119
         },
         {
           "version": "17.4.3",
-          "downloads": 5603
+          "downloads": 5606
         },
         {
           "version": "17.5.0-rc1",
@@ -1699,7 +1699,7 @@
         },
         {
           "version": "17.5.0",
-          "downloads": 10147
+          "downloads": 10170
         },
         {
           "version": "17.6.0-rc1",
@@ -1711,39 +1711,39 @@
         },
         {
           "version": "17.6.0",
-          "downloads": 8530
+          "downloads": 8557
         },
         {
           "version": "17.7.0",
-          "downloads": 1062
+          "downloads": 1064
         },
         {
           "version": "17.7.2",
-          "downloads": 11703
+          "downloads": 11854
         },
         {
           "version": "17.8.0",
-          "downloads": 3099
+          "downloads": 3185
         },
         {
           "version": "17.8.1",
-          "downloads": 708
+          "downloads": 787
         },
         {
           "version": "18.0.0",
-          "downloads": 306
+          "downloads": 307
         },
         {
           "version": "18.0.1",
-          "downloads": 294
+          "downloads": 295
         },
         {
           "version": "18.0.3",
-          "downloads": 488
+          "downloads": 489
         },
         {
           "version": "18.1.0",
-          "downloads": 544
+          "downloads": 546
         },
         {
           "version": "18.1.1",
@@ -1751,46 +1751,46 @@
         },
         {
           "version": "18.1.3",
-          "downloads": 524
+          "downloads": 526
         },
         {
           "version": "18.1.4",
-          "downloads": 549
+          "downloads": 551
         },
         {
           "version": "18.2.0",
-          "downloads": 1094
+          "downloads": 1096
         },
         {
           "version": "18.3.0",
-          "downloads": 1284
+          "downloads": 1287
         },
         {
           "version": "18.4.0",
-          "downloads": 254
+          "downloads": 256
         },
         {
           "version": "18.4.1",
-          "downloads": 1449
+          "downloads": 1451
         },
         {
           "version": "18.5.0",
-          "downloads": 683
+          "downloads": 686
         },
         {
           "version": "19.0.0-rc1",
-          "downloads": 138
+          "downloads": 139
         },
         {
           "version": "19.0.0",
-          "downloads": 411
+          "downloads": 448
         }
       ]
     },
     {
       "package": "uSync.Forms",
       "title": "uSync Forms",
-      "totalDownloads": 496676,
+      "totalDownloads": 497043,
       "versions": [
         {
           "version": "8.0.0-rc1",
@@ -1798,31 +1798,31 @@
         },
         {
           "version": "8.0.0",
-          "downloads": 1187
+          "downloads": 1188
         },
         {
           "version": "8.0.1",
-          "downloads": 33633
+          "downloads": 33635
         },
         {
           "version": "9.0.0",
-          "downloads": 3439
+          "downloads": 3440
         },
         {
           "version": "9.0.1",
-          "downloads": 33514
+          "downloads": 33515
         },
         {
           "version": "10.0.0",
-          "downloads": 28030
+          "downloads": 28032
         },
         {
           "version": "10.0.1",
-          "downloads": 53807
+          "downloads": 53808
         },
         {
           "version": "12.0.0",
-          "downloads": 21018
+          "downloads": 21019
         },
         {
           "version": "13.0.0-rc1",
@@ -1830,19 +1830,19 @@
         },
         {
           "version": "13.0.0",
-          "downloads": 19431
+          "downloads": 19432
         },
         {
           "version": "13.2.0",
-          "downloads": 20987
+          "downloads": 20989
         },
         {
           "version": "13.3.0",
-          "downloads": 38347
+          "downloads": 38349
         },
         {
           "version": "13.4.0",
-          "downloads": 4454
+          "downloads": 4456
         },
         {
           "version": "13.4.1",
@@ -1850,23 +1850,23 @@
         },
         {
           "version": "13.4.2",
-          "downloads": 11004
+          "downloads": 11006
         },
         {
           "version": "13.4.4",
-          "downloads": 71444
+          "downloads": 71452
         },
         {
           "version": "13.4.5",
-          "downloads": 6428
+          "downloads": 6430
         },
         {
           "version": "13.4.6",
-          "downloads": 47416
+          "downloads": 47443
         },
         {
           "version": "15.0.0",
-          "downloads": 4475
+          "downloads": 4478
         },
         {
           "version": "15.0.1",
@@ -1878,11 +1878,11 @@
         },
         {
           "version": "16.0.1",
-          "downloads": 4739
+          "downloads": 4740
         },
         {
           "version": "16.0.2",
-          "downloads": 4138
+          "downloads": 4141
         },
         {
           "version": "17.0.0-rc2",
@@ -1894,31 +1894,31 @@
         },
         {
           "version": "17.0.0",
-          "downloads": 24217
+          "downloads": 24254
         },
         {
           "version": "17.1.0",
-          "downloads": 22448
+          "downloads": 22466
         },
         {
           "version": "17.2.0",
-          "downloads": 12317
+          "downloads": 12370
         },
         {
           "version": "17.2.1",
-          "downloads": 4424
+          "downloads": 4560
         },
         {
           "version": "18.0.0",
-          "downloads": 596
+          "downloads": 598
         },
         {
           "version": "18.0.1",
-          "downloads": 3153
+          "downloads": 3184
         },
         {
           "version": "18.1.0",
-          "downloads": 1739
+          "downloads": 1752
         },
         {
           "version": "19.0.0-rc1",
@@ -1926,14 +1926,14 @@
         },
         {
           "version": "19.0.0",
-          "downloads": 318
+          "downloads": 333
         }
       ]
     },
     {
       "package": "uSync.Umbraco.Commerce",
       "title": "uSync Commerce",
-      "totalDownloads": 14426,
+      "totalDownloads": 14448,
       "versions": [
         {
           "version": "12.0.0-rc1",
@@ -1957,7 +1957,7 @@
         },
         {
           "version": "13.3.0-rc1",
-          "downloads": 2274
+          "downloads": 2275
         },
         {
           "version": "17.0.0-rc1",
@@ -1969,43 +1969,43 @@
         },
         {
           "version": "17.1.0",
-          "downloads": 401
+          "downloads": 402
         },
         {
           "version": "17.1.1",
-          "downloads": 474
+          "downloads": 477
         },
         {
           "version": "17.1.2",
-          "downloads": 463
+          "downloads": 465
         },
         {
           "version": "17.2.0",
-          "downloads": 350
+          "downloads": 355
         },
         {
           "version": "17.2.1",
-          "downloads": 129
+          "downloads": 132
         },
         {
           "version": "18.0.0",
-          "downloads": 129
+          "downloads": 131
         },
         {
           "version": "18.0.1",
-          "downloads": 146
+          "downloads": 147
         },
         {
           "version": "18.0.2",
-          "downloads": 146
+          "downloads": 147
         },
         {
           "version": "18.1.0",
-          "downloads": 120
+          "downloads": 121
         },
         {
           "version": "18.1.1",
-          "downloads": 120
+          "downloads": 121
         },
         {
           "version": "19.0.0-rc1",
@@ -2013,38 +2013,38 @@
         },
         {
           "version": "19.0.0",
-          "downloads": 115
+          "downloads": 116
         }
       ]
     },
     {
       "package": "uSync.Cli",
       "title": "uSync CLI",
-      "totalDownloads": 39076,
+      "totalDownloads": 39128,
       "versions": [
         {
           "version": "10.0.0",
-          "downloads": 644
+          "downloads": 645
         },
         {
           "version": "10.0.1",
-          "downloads": 781
+          "downloads": 782
         },
         {
           "version": "10.0.2",
-          "downloads": 595
+          "downloads": 597
         },
         {
           "version": "10.0.3",
-          "downloads": 9168
+          "downloads": 9172
         },
         {
           "version": "10.0.4",
-          "downloads": 1339
+          "downloads": 1341
         },
         {
           "version": "13.1.0",
-          "downloads": 8866
+          "downloads": 8871
         },
         {
           "version": "15.0.0-beta1",
@@ -2060,42 +2060,42 @@
         },
         {
           "version": "16.0.0",
-          "downloads": 5390
+          "downloads": 5392
         },
         {
           "version": "16.1.0",
-          "downloads": 6312
+          "downloads": 6313
         },
         {
           "version": "17.0.0",
-          "downloads": 301
+          "downloads": 304
         },
         {
           "version": "17.1.0",
-          "downloads": 145
+          "downloads": 147
         },
         {
           "version": "17.1.1",
-          "downloads": 1157
+          "downloads": 1181
         },
         {
           "version": "17.2.0",
-          "downloads": 116
+          "downloads": 118
         },
         {
           "version": "17.2.1",
-          "downloads": 124
+          "downloads": 125
         },
         {
           "version": "17.3.0",
-          "downloads": 157
+          "downloads": 159
         }
       ]
     },
     {
       "package": "uSync.Migrations",
       "title": "uSync Migrations",
-      "totalDownloads": 114953,
+      "totalDownloads": 115037,
       "versions": [
         {
           "version": "4.0.0-beta001",
@@ -2111,7 +2111,7 @@
         },
         {
           "version": "4.0.0-beta007",
-          "downloads": 4593
+          "downloads": 4594
         },
         {
           "version": "4.0.0-beta010",
@@ -2127,7 +2127,7 @@
         },
         {
           "version": "4.0.0-beta013",
-          "downloads": 463
+          "downloads": 464
         },
         {
           "version": "4.0.0-beta014",
@@ -2143,35 +2143,35 @@
         },
         {
           "version": "4.0.0-phase.2.1",
-          "downloads": 1965
+          "downloads": 1966
         },
         {
           "version": "4.0.0-phase.2.2",
-          "downloads": 646
+          "downloads": 647
         },
         {
           "version": "4.0.0-phase.3",
-          "downloads": 17124
+          "downloads": 17153
         },
         {
           "version": "4.0.0-phase.4",
-          "downloads": 4978
+          "downloads": 4979
         },
         {
           "version": "4.0.0-phase.4.1",
-          "downloads": 6462
+          "downloads": 6463
         },
         {
           "version": "4.0.0-phase.5",
-          "downloads": 5677
+          "downloads": 5678
         },
         {
           "version": "4.0.0-phase.5.1",
-          "downloads": 46711
+          "downloads": 46722
         },
         {
           "version": "4.0.0-phase.5.2",
-          "downloads": 2389
+          "downloads": 2394
         },
         {
           "version": "17.0.0-rc1",
@@ -2179,19 +2179,19 @@
         },
         {
           "version": "17.0.0",
-          "downloads": 7652
+          "downloads": 7665
         },
         {
           "version": "17.0.2",
-          "downloads": 531
+          "downloads": 533
         },
         {
           "version": "17.0.3",
-          "downloads": 2278
+          "downloads": 2287
         },
         {
           "version": "17.0.4",
-          "downloads": 644
+          "downloads": 651
         }
       ]
     },
@@ -2221,26 +2221,26 @@
     {
       "package": "uSync.AI",
       "title": "uSync AI",
-      "totalDownloads": 733,
+      "totalDownloads": 743,
       "versions": [
         {
           "version": "17.0.0",
-          "downloads": 232
+          "downloads": 233
         },
         {
           "version": "17.0.1",
-          "downloads": 384
+          "downloads": 391
         },
         {
           "version": "19.0.0",
-          "downloads": 117
+          "downloads": 119
         }
       ]
     },
     {
       "package": "uSync.Engage",
       "title": "uSync Engage",
-      "totalDownloads": 743,
+      "totalDownloads": 752,
       "versions": [
         {
           "version": "17.0.0-beta01",
@@ -2248,30 +2248,30 @@
         },
         {
           "version": "17.0.0-beta02",
-          "downloads": 112
+          "downloads": 113
         },
         {
           "version": "17.0.0",
-          "downloads": 129
+          "downloads": 130
         },
         {
           "version": "17.1.0",
-          "downloads": 123
+          "downloads": 124
         },
         {
           "version": "17.1.1",
-          "downloads": 145
+          "downloads": 150
         },
         {
           "version": "19.0.0",
-          "downloads": 123
+          "downloads": 124
         }
       ]
     },
     {
       "package": "Jumoo.TranslationManager",
       "title": "Translation Manager",
-      "totalDownloads": 488454,
+      "totalDownloads": 488798,
       "versions": [
         {
           "version": "2.0.0-Beta2",
@@ -2279,7 +2279,7 @@
         },
         {
           "version": "2.0.1",
-          "downloads": 2043
+          "downloads": 2044
         },
         {
           "version": "2.1.0",
@@ -2291,27 +2291,27 @@
         },
         {
           "version": "2.1.3",
-          "downloads": 1808
+          "downloads": 1809
         },
         {
           "version": "2.1.4",
-          "downloads": 1829
+          "downloads": 1830
         },
         {
           "version": "2.1.5",
-          "downloads": 2260
+          "downloads": 2261
         },
         {
           "version": "2.1.6",
-          "downloads": 2045
+          "downloads": 2046
         },
         {
           "version": "2.1.7.4",
-          "downloads": 1763
+          "downloads": 1764
         },
         {
           "version": "2.2.0",
-          "downloads": 1743
+          "downloads": 1744
         },
         {
           "version": "2.2.1",
@@ -2323,11 +2323,11 @@
         },
         {
           "version": "2.2.3",
-          "downloads": 2292
+          "downloads": 2293
         },
         {
           "version": "2.2.4",
-          "downloads": 7325
+          "downloads": 7326
         },
         {
           "version": "2.2.5",
@@ -2339,19 +2339,19 @@
         },
         {
           "version": "2.3.1",
-          "downloads": 1679
+          "downloads": 1680
         },
         {
           "version": "2.3.2",
-          "downloads": 2048
+          "downloads": 2049
         },
         {
           "version": "2.4.0",
-          "downloads": 2109
+          "downloads": 2110
         },
         {
           "version": "2.4.1",
-          "downloads": 1656
+          "downloads": 1657
         },
         {
           "version": "2.4.2",
@@ -2359,7 +2359,7 @@
         },
         {
           "version": "2.4.3",
-          "downloads": 1559
+          "downloads": 1560
         },
         {
           "version": "2.4.4",
@@ -2367,15 +2367,15 @@
         },
         {
           "version": "2.4.5",
-          "downloads": 1607
+          "downloads": 1608
         },
         {
           "version": "2.4.6",
-          "downloads": 1898
+          "downloads": 1899
         },
         {
           "version": "2.4.7",
-          "downloads": 1611
+          "downloads": 1612
         },
         {
           "version": "2.4.8",
@@ -2383,7 +2383,7 @@
         },
         {
           "version": "2.4.10",
-          "downloads": 1479
+          "downloads": 1481
         },
         {
           "version": "2.4.11",
@@ -2395,15 +2395,15 @@
         },
         {
           "version": "2.4.13",
-          "downloads": 2733
+          "downloads": 2734
         },
         {
           "version": "2.4.15",
-          "downloads": 1402
+          "downloads": 1403
         },
         {
           "version": "2.4.16",
-          "downloads": 4092
+          "downloads": 4093
         },
         {
           "version": "2.4.17",
@@ -2411,15 +2411,15 @@
         },
         {
           "version": "2.4.18",
-          "downloads": 1452
+          "downloads": 1453
         },
         {
           "version": "2.4.19",
-          "downloads": 1437
+          "downloads": 1438
         },
         {
           "version": "2.4.20",
-          "downloads": 1716
+          "downloads": 1717
         },
         {
           "version": "2.4.21",
@@ -2431,11 +2431,11 @@
         },
         {
           "version": "8.0.1",
-          "downloads": 1643
+          "downloads": 1644
         },
         {
           "version": "8.1.0",
-          "downloads": 1590
+          "downloads": 1591
         },
         {
           "version": "8.1.1",
@@ -2443,7 +2443,7 @@
         },
         {
           "version": "8.1.2",
-          "downloads": 1659
+          "downloads": 1660
         },
         {
           "version": "8.1.3-rc",
@@ -2459,7 +2459,7 @@
         },
         {
           "version": "8.1.5",
-          "downloads": 1694
+          "downloads": 1695
         },
         {
           "version": "8.2.0",
@@ -2467,7 +2467,7 @@
         },
         {
           "version": "8.2.1",
-          "downloads": 1644
+          "downloads": 1645
         },
         {
           "version": "8.2.2",
@@ -2479,15 +2479,15 @@
         },
         {
           "version": "8.2.4",
-          "downloads": 1641
+          "downloads": 1642
         },
         {
           "version": "8.2.5",
-          "downloads": 4966
+          "downloads": 4967
         },
         {
           "version": "8.2.6",
-          "downloads": 1594
+          "downloads": 1595
         },
         {
           "version": "8.2.7",
@@ -2495,11 +2495,11 @@
         },
         {
           "version": "8.2.8",
-          "downloads": 2348
+          "downloads": 2350
         },
         {
           "version": "8.2.9",
-          "downloads": 1616
+          "downloads": 1617
         },
         {
           "version": "8.2.10",
@@ -2507,15 +2507,15 @@
         },
         {
           "version": "8.2.10.1",
-          "downloads": 2299
+          "downloads": 2300
         },
         {
           "version": "8.2.12",
-          "downloads": 2125
+          "downloads": 2126
         },
         {
           "version": "8.3.0",
-          "downloads": 1556
+          "downloads": 1557
         },
         {
           "version": "8.3.1",
@@ -2527,7 +2527,7 @@
         },
         {
           "version": "8.3.3",
-          "downloads": 1724
+          "downloads": 1725
         },
         {
           "version": "8.4.0",
@@ -2539,7 +2539,7 @@
         },
         {
           "version": "8.4.2",
-          "downloads": 1943
+          "downloads": 1944
         },
         {
           "version": "8.4.3",
@@ -2547,7 +2547,7 @@
         },
         {
           "version": "8.5.0",
-          "downloads": 4206
+          "downloads": 4207
         },
         {
           "version": "8.5.2",
@@ -2555,7 +2555,7 @@
         },
         {
           "version": "8.5.3",
-          "downloads": 1381
+          "downloads": 1382
         },
         {
           "version": "8.5.3.1",
@@ -2567,11 +2567,11 @@
         },
         {
           "version": "8.6.1",
-          "downloads": 2201
+          "downloads": 2202
         },
         {
           "version": "8.6.2",
-          "downloads": 5312
+          "downloads": 5313
         },
         {
           "version": "8.7.0",
@@ -2579,11 +2579,11 @@
         },
         {
           "version": "8.7.1",
-          "downloads": 3070
+          "downloads": 3071
         },
         {
           "version": "8.7.2",
-          "downloads": 1372
+          "downloads": 1373
         },
         {
           "version": "8.7.3",
@@ -2603,15 +2603,15 @@
         },
         {
           "version": "8.7.7",
-          "downloads": 1324
+          "downloads": 1326
         },
         {
           "version": "8.7.8",
-          "downloads": 1633
+          "downloads": 1634
         },
         {
           "version": "8.7.9",
-          "downloads": 38503
+          "downloads": 38508
         },
         {
           "version": "8.7.10",
@@ -2619,11 +2619,11 @@
         },
         {
           "version": "8.7.11",
-          "downloads": 2159
+          "downloads": 2160
         },
         {
           "version": "8.7.12",
-          "downloads": 1686
+          "downloads": 1687
         },
         {
           "version": "9.0.0-beta002",
@@ -2635,7 +2635,7 @@
         },
         {
           "version": "9.0.0",
-          "downloads": 2222
+          "downloads": 2223
         },
         {
           "version": "9.0.1",
@@ -2651,11 +2651,11 @@
         },
         {
           "version": "9.0.5",
-          "downloads": 1037
+          "downloads": 1038
         },
         {
           "version": "9.0.6",
-          "downloads": 2390
+          "downloads": 2391
         },
         {
           "version": "9.1.0",
@@ -2663,11 +2663,11 @@
         },
         {
           "version": "9.1.1",
-          "downloads": 1039
+          "downloads": 1040
         },
         {
           "version": "9.1.2",
-          "downloads": 2155
+          "downloads": 2156
         },
         {
           "version": "9.1.3",
@@ -2679,23 +2679,23 @@
         },
         {
           "version": "9.1.5",
-          "downloads": 4360
+          "downloads": 4361
         },
         {
           "version": "9.1.6",
-          "downloads": 2424
+          "downloads": 2425
         },
         {
           "version": "9.1.7",
-          "downloads": 1065
+          "downloads": 1066
         },
         {
           "version": "10.0.0",
-          "downloads": 1350
+          "downloads": 1351
         },
         {
           "version": "10.0.1",
-          "downloads": 1264
+          "downloads": 1265
         },
         {
           "version": "10.1.0",
@@ -2703,7 +2703,7 @@
         },
         {
           "version": "10.1.2",
-          "downloads": 1919
+          "downloads": 1920
         },
         {
           "version": "10.1.3",
@@ -2711,7 +2711,7 @@
         },
         {
           "version": "10.1.4",
-          "downloads": 8660
+          "downloads": 8662
         },
         {
           "version": "10.2.0-beta01",
@@ -2719,19 +2719,19 @@
         },
         {
           "version": "10.2.0",
-          "downloads": 3087
+          "downloads": 3088
         },
         {
           "version": "10.3.0",
-          "downloads": 629
+          "downloads": 630
         },
         {
           "version": "10.3.1",
-          "downloads": 1758
+          "downloads": 1759
         },
         {
           "version": "10.3.3",
-          "downloads": 1868
+          "downloads": 1869
         },
         {
           "version": "10.4.1",
@@ -2743,15 +2743,15 @@
         },
         {
           "version": "10.5.2",
-          "downloads": 442
+          "downloads": 443
         },
         {
           "version": "10.5.3",
-          "downloads": 993
+          "downloads": 994
         },
         {
           "version": "10.5.4",
-          "downloads": 664
+          "downloads": 665
         },
         {
           "version": "10.5.5",
@@ -2763,11 +2763,11 @@
         },
         {
           "version": "10.5.7",
-          "downloads": 5445
+          "downloads": 5447
         },
         {
           "version": "10.6.0",
-          "downloads": 581
+          "downloads": 582
         },
         {
           "version": "10.6.1",
@@ -2775,19 +2775,19 @@
         },
         {
           "version": "10.6.2",
-          "downloads": 445
+          "downloads": 446
         },
         {
           "version": "10.6.3",
-          "downloads": 1308
+          "downloads": 1309
         },
         {
           "version": "10.6.4",
-          "downloads": 2664
+          "downloads": 2666
         },
         {
           "version": "11.0.0",
-          "downloads": 1171
+          "downloads": 1172
         },
         {
           "version": "11.0.1",
@@ -2807,7 +2807,7 @@
         },
         {
           "version": "11.3.0",
-          "downloads": 1273
+          "downloads": 1274
         },
         {
           "version": "11.3.1",
@@ -2823,7 +2823,7 @@
         },
         {
           "version": "12.3.1",
-          "downloads": 1422
+          "downloads": 1423
         },
         {
           "version": "12.3.3",
@@ -2839,7 +2839,7 @@
         },
         {
           "version": "12.5.3",
-          "downloads": 453
+          "downloads": 454
         },
         {
           "version": "12.5.4",
@@ -2847,15 +2847,15 @@
         },
         {
           "version": "12.5.5",
-          "downloads": 520
+          "downloads": 521
         },
         {
           "version": "12.5.6",
-          "downloads": 475
+          "downloads": 476
         },
         {
           "version": "12.5.7",
-          "downloads": 477
+          "downloads": 478
         },
         {
           "version": "12.6.0",
@@ -2867,7 +2867,7 @@
         },
         {
           "version": "12.6.2",
-          "downloads": 464
+          "downloads": 465
         },
         {
           "version": "12.6.3",
@@ -2875,11 +2875,11 @@
         },
         {
           "version": "13.0.0",
-          "downloads": 518
+          "downloads": 519
         },
         {
           "version": "13.0.1",
-          "downloads": 807
+          "downloads": 808
         },
         {
           "version": "13.0.2",
@@ -2887,11 +2887,11 @@
         },
         {
           "version": "13.0.3",
-          "downloads": 12844
+          "downloads": 12848
         },
         {
           "version": "13.0.4",
-          "downloads": 1613
+          "downloads": 1614
         },
         {
           "version": "13.0.5",
@@ -2907,23 +2907,23 @@
         },
         {
           "version": "13.1.2",
-          "downloads": 473
+          "downloads": 474
         },
         {
           "version": "13.1.3",
-          "downloads": 10828
+          "downloads": 10829
         },
         {
           "version": "13.1.4",
-          "downloads": 4534
+          "downloads": 4536
         },
         {
           "version": "13.2.4",
-          "downloads": 1259
+          "downloads": 1260
         },
         {
           "version": "13.2.5",
-          "downloads": 495
+          "downloads": 496
         },
         {
           "version": "13.2.5.1",
@@ -2931,7 +2931,7 @@
         },
         {
           "version": "13.2.6",
-          "downloads": 6421
+          "downloads": 6422
         },
         {
           "version": "13.2.7",
@@ -2943,35 +2943,35 @@
         },
         {
           "version": "13.2.9",
-          "downloads": 5193
+          "downloads": 5194
         },
         {
           "version": "13.2.10",
-          "downloads": 1119
+          "downloads": 1120
         },
         {
           "version": "13.2.11",
-          "downloads": 1809
+          "downloads": 1810
         },
         {
           "version": "13.2.12",
-          "downloads": 7219
+          "downloads": 7220
         },
         {
           "version": "13.2.13",
-          "downloads": 2925
+          "downloads": 2926
         },
         {
           "version": "13.2.14",
-          "downloads": 7418
+          "downloads": 7419
         },
         {
           "version": "13.2.16",
-          "downloads": 2811
+          "downloads": 2813
         },
         {
           "version": "13.2.17",
-          "downloads": 650
+          "downloads": 651
         },
         {
           "version": "13.2.18",
@@ -2979,7 +2979,7 @@
         },
         {
           "version": "13.2.19",
-          "downloads": 8585
+          "downloads": 8591
         },
         {
           "version": "13.2.20",
@@ -2987,19 +2987,19 @@
         },
         {
           "version": "13.2.21",
-          "downloads": 588
+          "downloads": 589
         },
         {
           "version": "13.2.23",
-          "downloads": 3094
+          "downloads": 3097
         },
         {
           "version": "14.0.1",
-          "downloads": 578
+          "downloads": 579
         },
         {
           "version": "14.0.4",
-          "downloads": 579
+          "downloads": 580
         },
         {
           "version": "15.0.0",
@@ -3007,7 +3007,7 @@
         },
         {
           "version": "15.0.2",
-          "downloads": 603
+          "downloads": 604
         },
         {
           "version": "15.0.3",
@@ -3015,11 +3015,11 @@
         },
         {
           "version": "15.0.4",
-          "downloads": 1065
+          "downloads": 1066
         },
         {
           "version": "15.0.5",
-          "downloads": 566
+          "downloads": 567
         },
         {
           "version": "15.0.6",
@@ -3031,7 +3031,7 @@
         },
         {
           "version": "16.0.0",
-          "downloads": 1251
+          "downloads": 1252
         },
         {
           "version": "16.0.1",
@@ -3039,11 +3039,11 @@
         },
         {
           "version": "16.0.2",
-          "downloads": 912
+          "downloads": 913
         },
         {
           "version": "16.0.3",
-          "downloads": 413
+          "downloads": 414
         },
         {
           "version": "16.1.0",
@@ -3055,7 +3055,7 @@
         },
         {
           "version": "16.1.3",
-          "downloads": 2486
+          "downloads": 2487
         },
         {
           "version": "17.0.0-rc1",
@@ -3071,7 +3071,7 @@
         },
         {
           "version": "17.0.1",
-          "downloads": 2073
+          "downloads": 2074
         },
         {
           "version": "17.1.0",
@@ -3083,19 +3083,19 @@
         },
         {
           "version": "17.2.0",
-          "downloads": 459
+          "downloads": 460
         },
         {
           "version": "17.2.1",
-          "downloads": 1477
+          "downloads": 1478
         },
         {
           "version": "17.2.2",
-          "downloads": 1048
+          "downloads": 1049
         },
         {
           "version": "17.2.3",
-          "downloads": 783
+          "downloads": 784
         },
         {
           "version": "17.2.4",
@@ -3103,11 +3103,11 @@
         },
         {
           "version": "17.2.5",
-          "downloads": 2788
+          "downloads": 2795
         },
         {
           "version": "17.3.0",
-          "downloads": 1644
+          "downloads": 1645
         },
         {
           "version": "17.3.1",
@@ -3115,27 +3115,27 @@
         },
         {
           "version": "17.3.2",
-          "downloads": 2612
+          "downloads": 2616
         },
         {
           "version": "17.3.3",
-          "downloads": 1198
+          "downloads": 1201
         },
         {
           "version": "17.4.0",
-          "downloads": 824
+          "downloads": 826
         },
         {
           "version": "17.4.1",
-          "downloads": 340
+          "downloads": 341
         },
         {
           "version": "17.4.2",
-          "downloads": 330
+          "downloads": 331
         },
         {
           "version": "17.4.4",
-          "downloads": 276
+          "downloads": 277
         },
         {
           "version": "17.4.5",
@@ -3147,7 +3147,7 @@
         },
         {
           "version": "17.5.0",
-          "downloads": 275
+          "downloads": 276
         },
         {
           "version": "17.5.1",
@@ -3155,19 +3155,19 @@
         },
         {
           "version": "17.5.2",
-          "downloads": 808
+          "downloads": 810
         },
         {
           "version": "17.5.3",
-          "downloads": 1635
+          "downloads": 1642
         },
         {
           "version": "17.6.0",
-          "downloads": 1593
+          "downloads": 1598
         },
         {
           "version": "17.7.0",
-          "downloads": 421
+          "downloads": 422
         },
         {
           "version": "17.7.1",
@@ -3175,7 +3175,7 @@
         },
         {
           "version": "17.7.2",
-          "downloads": 397
+          "downloads": 398
         },
         {
           "version": "17.8.1",
@@ -3183,15 +3183,15 @@
         },
         {
           "version": "17.8.2",
-          "downloads": 438
+          "downloads": 439
         },
         {
           "version": "17.9.0",
-          "downloads": 277
+          "downloads": 278
         },
         {
           "version": "17.9.1",
-          "downloads": 1160
+          "downloads": 1164
         },
         {
           "version": "17.9.2",
@@ -3199,39 +3199,39 @@
         },
         {
           "version": "17.9.3",
-          "downloads": 3452
+          "downloads": 3465
         },
         {
           "version": "17.9.4",
-          "downloads": 227
+          "downloads": 231
         },
         {
           "version": "17.10.0",
-          "downloads": 738
+          "downloads": 739
         },
         {
           "version": "17.11.0",
-          "downloads": 507
+          "downloads": 509
         },
         {
           "version": "17.11.1",
-          "downloads": 1702
+          "downloads": 1739
         },
         {
           "version": "17.12.0",
-          "downloads": 474
+          "downloads": 484
         },
         {
           "version": "17.13.0",
-          "downloads": 189
+          "downloads": 203
         },
         {
           "version": "18.0.0",
-          "downloads": 536
+          "downloads": 537
         },
         {
           "version": "18.1.0",
-          "downloads": 178
+          "downloads": 179
         },
         {
           "version": "18.1.1",
@@ -3239,15 +3239,15 @@
         },
         {
           "version": "18.1.2",
-          "downloads": 215
+          "downloads": 216
         },
         {
           "version": "18.2.0",
-          "downloads": 174
+          "downloads": 175
         },
         {
           "version": "18.2.1",
-          "downloads": 263
+          "downloads": 264
         },
         {
           "version": "18.3.0",
@@ -3255,42 +3255,42 @@
         },
         {
           "version": "18.3.1",
-          "downloads": 325
+          "downloads": 327
         },
         {
           "version": "18.3.2",
-          "downloads": 774
+          "downloads": 775
         },
         {
           "version": "18.4.0",
-          "downloads": 244
+          "downloads": 247
         },
         {
           "version": "18.5.0",
-          "downloads": 1276
+          "downloads": 1278
         },
         {
           "version": "18.6.0",
-          "downloads": 565
+          "downloads": 567
         },
         {
           "version": "18.7.0",
-          "downloads": 97
+          "downloads": 99
         },
         {
           "version": "19.0.0-rc1",
-          "downloads": 114
+          "downloads": 115
         },
         {
           "version": "19.0.1",
-          "downloads": 570
+          "downloads": 624
         }
       ]
     },
     {
       "package": "Jumoo.TranslationManager.AI",
       "title": "AI Connector",
-      "totalDownloads": 41678,
+      "totalDownloads": 41881,
       "versions": [
         {
           "version": "1.0.0-rc2",
@@ -3310,7 +3310,7 @@
         },
         {
           "version": "1.0.0",
-          "downloads": 406
+          "downloads": 407
         },
         {
           "version": "1.0.1",
@@ -3330,23 +3330,23 @@
         },
         {
           "version": "17.0.0",
-          "downloads": 2379
+          "downloads": 2380
         },
         {
           "version": "17.1.0",
-          "downloads": 115
+          "downloads": 116
         },
         {
           "version": "17.1.1",
-          "downloads": 259
+          "downloads": 261
         },
         {
           "version": "17.2.1",
-          "downloads": 915
+          "downloads": 917
         },
         {
           "version": "17.2.2",
-          "downloads": 8208
+          "downloads": 8216
         },
         {
           "version": "17.3.0-rc1",
@@ -3358,23 +3358,23 @@
         },
         {
           "version": "17.3.3",
-          "downloads": 3361
+          "downloads": 3368
         },
         {
           "version": "17.3.4",
-          "downloads": 120
+          "downloads": 121
         },
         {
           "version": "17.3.5",
-          "downloads": 5123
+          "downloads": 5139
         },
         {
           "version": "17.4.0",
-          "downloads": 118
+          "downloads": 119
         },
         {
           "version": "17.4.1",
-          "downloads": 1053
+          "downloads": 1055
         },
         {
           "version": "17.4.2",
@@ -3382,7 +3382,7 @@
         },
         {
           "version": "17.5.0",
-          "downloads": 670
+          "downloads": 673
         },
         {
           "version": "17.6.0-alpha01",
@@ -3394,39 +3394,39 @@
         },
         {
           "version": "17.6.0",
-          "downloads": 1329
+          "downloads": 1335
         },
         {
           "version": "17.6.1",
-          "downloads": 4303
+          "downloads": 4321
         },
         {
           "version": "17.7.0",
-          "downloads": 125
+          "downloads": 126
         },
         {
           "version": "17.7.1",
-          "downloads": 177
+          "downloads": 178
         },
         {
           "version": "17.7.2",
-          "downloads": 111
+          "downloads": 112
         },
         {
           "version": "17.7.3",
-          "downloads": 2093
+          "downloads": 2131
         },
         {
           "version": "17.7.4",
-          "downloads": 85
+          "downloads": 87
         },
         {
           "version": "17.8.0",
-          "downloads": 677
+          "downloads": 699
         },
         {
           "version": "18.0.0",
-          "downloads": 490
+          "downloads": 491
         },
         {
           "version": "18.1.0",
@@ -3434,50 +3434,50 @@
         },
         {
           "version": "18.1.1",
-          "downloads": 228
+          "downloads": 229
         },
         {
           "version": "18.2.0",
-          "downloads": 675
+          "downloads": 678
         },
         {
           "version": "18.3.0",
-          "downloads": 358
+          "downloads": 360
         },
         {
           "version": "18.4.0",
-          "downloads": 522
+          "downloads": 524
         },
         {
           "version": "18.4.1",
-          "downloads": 1050
+          "downloads": 1051
         },
         {
           "version": "18.4.2",
-          "downloads": 101
+          "downloads": 104
         },
         {
           "version": "18.5.0",
-          "downloads": 1649
+          "downloads": 1652
         },
         {
           "version": "18.5.1",
-          "downloads": 351
+          "downloads": 353
         },
         {
           "version": "19.0.0-rc1",
-          "downloads": 84
+          "downloads": 85
         },
         {
           "version": "19.0.0",
-          "downloads": 562
+          "downloads": 611
         }
       ]
     },
     {
       "package": "Jumoo.TranslationManager.CSV",
       "title": "CSV Connector",
-      "totalDownloads": 1364,
+      "totalDownloads": 1373,
       "versions": [
         {
           "version": "17.0.0-beta",
@@ -3489,15 +3489,15 @@
         },
         {
           "version": "17.0.0",
-          "downloads": 114
+          "downloads": 115
         },
         {
           "version": "17.0.1",
-          "downloads": 110
+          "downloads": 111
         },
         {
           "version": "17.0.2",
-          "downloads": 94
+          "downloads": 96
         },
         {
           "version": "18.0.0-beta1",
@@ -3505,23 +3505,23 @@
         },
         {
           "version": "18.0.0",
-          "downloads": 155
+          "downloads": 156
         },
         {
           "version": "18.0.1",
-          "downloads": 125
+          "downloads": 126
         },
         {
           "version": "18.0.2",
-          "downloads": 131
+          "downloads": 132
         },
         {
           "version": "18.0.3",
-          "downloads": 113
+          "downloads": 114
         },
         {
           "version": "19.0.0",
-          "downloads": 111
+          "downloads": 112
         }
       ]
     },
@@ -3567,15 +3567,15 @@
     {
       "package": "Jumoo.TranslationManager.SmartCat",
       "title": "SmartCat Connector",
-      "totalDownloads": 1589,
+      "totalDownloads": 1594,
       "versions": [
         {
           "version": "9.1.0",
-          "downloads": 391
+          "downloads": 392
         },
         {
           "version": "9.1.1",
-          "downloads": 687
+          "downloads": 688
         },
         {
           "version": "17.0.0-rc1",
@@ -3583,22 +3583,22 @@
         },
         {
           "version": "17.0.0",
-          "downloads": 166
+          "downloads": 167
         },
         {
           "version": "17.0.1",
-          "downloads": 125
+          "downloads": 126
         },
         {
           "version": "17.1.0",
-          "downloads": 92
+          "downloads": 93
         }
       ]
     },
     {
       "package": "Jumoo.TranslationManager.Publicis",
       "title": "Publicis Connector",
-      "totalDownloads": 9037,
+      "totalDownloads": 9041,
       "versions": [
         {
           "version": "17.0.0-rc1",
@@ -3618,19 +3618,19 @@
         },
         {
           "version": "17.0.0",
-          "downloads": 124
+          "downloads": 125
         },
         {
           "version": "17.0.1",
-          "downloads": 159
+          "downloads": 160
         },
         {
           "version": "17.0.2",
-          "downloads": 138
+          "downloads": 139
         },
         {
           "version": "17.0.3",
-          "downloads": 131
+          "downloads": 132
         },
         {
           "version": "2.0.1",
@@ -3669,7 +3669,7 @@
     {
       "package": "Jumoo.TranslationManager.DeepL",
       "title": "DeepL Connector",
-      "totalDownloads": 121007,
+      "totalDownloads": 121239,
       "versions": [
         {
           "version": "17.0.0-rc1",
@@ -3681,43 +3681,43 @@
         },
         {
           "version": "17.0.0",
-          "downloads": 2538
+          "downloads": 2539
         },
         {
           "version": "17.0.1",
-          "downloads": 381
+          "downloads": 382
         },
         {
           "version": "17.0.2",
-          "downloads": 5284
+          "downloads": 5292
         },
         {
           "version": "17.0.3",
-          "downloads": 1752
+          "downloads": 1755
         },
         {
           "version": "17.0.5",
-          "downloads": 4989
+          "downloads": 4997
         },
         {
           "version": "17.1.0",
-          "downloads": 797
+          "downloads": 798
         },
         {
           "version": "17.1.1",
-          "downloads": 157
+          "downloads": 159
         },
         {
           "version": "17.1.2",
-          "downloads": 315
+          "downloads": 317
         },
         {
           "version": "17.1.3",
-          "downloads": 5387
+          "downloads": 5401
         },
         {
           "version": "17.2.0",
-          "downloads": 1876
+          "downloads": 1879
         },
         {
           "version": "17.3.0",
@@ -3725,51 +3725,51 @@
         },
         {
           "version": "17.3.1",
-          "downloads": 3614
+          "downloads": 3631
         },
         {
           "version": "17.4.0",
-          "downloads": 1098
+          "downloads": 1101
         },
         {
           "version": "17.4.1",
-          "downloads": 1971
+          "downloads": 2008
         },
         {
           "version": "17.4.2",
-          "downloads": 790
+          "downloads": 807
         },
         {
           "version": "17.5.0",
-          "downloads": 86
+          "downloads": 94
         },
         {
           "version": "18.0.0",
-          "downloads": 797
+          "downloads": 799
         },
         {
           "version": "18.1.0",
-          "downloads": 1105
+          "downloads": 1108
         },
         {
           "version": "18.2.0",
-          "downloads": 1327
+          "downloads": 1329
         },
         {
           "version": "18.2.1",
-          "downloads": 144
+          "downloads": 146
         },
         {
           "version": "18.2.2",
-          "downloads": 625
+          "downloads": 628
         },
         {
           "version": "19.0.0",
-          "downloads": 585
+          "downloads": 634
         },
         {
           "version": "19.1.0",
-          "downloads": 76
+          "downloads": 78
         },
         {
           "version": "9.0.5",
@@ -3785,23 +3785,23 @@
         },
         {
           "version": "9.1.1",
-          "downloads": 1127
+          "downloads": 1128
         },
         {
           "version": "9.1.2",
-          "downloads": 1921
+          "downloads": 1922
         },
         {
           "version": "9.1.3",
-          "downloads": 2627
+          "downloads": 2628
         },
         {
           "version": "9.1.4",
-          "downloads": 1239
+          "downloads": 1240
         },
         {
           "version": "9.1.5",
-          "downloads": 4317
+          "downloads": 4318
         },
         {
           "version": "9.1.5.1",
@@ -3809,15 +3809,15 @@
         },
         {
           "version": "9.1.6",
-          "downloads": 2451
+          "downloads": 2452
         },
         {
           "version": "9.1.7",
-          "downloads": 463
+          "downloads": 464
         },
         {
           "version": "9.1.7.2",
-          "downloads": 932
+          "downloads": 933
         },
         {
           "version": "9.1.8-unsupported.1",
@@ -3825,31 +3825,31 @@
         },
         {
           "version": "10.0.0",
-          "downloads": 1345
+          "downloads": 1346
         },
         {
           "version": "10.0.1",
-          "downloads": 1301
+          "downloads": 1302
         },
         {
           "version": "10.0.1.1",
-          "downloads": 701
+          "downloads": 702
         },
         {
           "version": "10.1.0",
-          "downloads": 2232
+          "downloads": 2233
         },
         {
           "version": "10.1.1",
-          "downloads": 848
+          "downloads": 849
         },
         {
           "version": "10.1.2",
-          "downloads": 1850
+          "downloads": 1851
         },
         {
           "version": "10.1.3",
-          "downloads": 835
+          "downloads": 836
         },
         {
           "version": "10.1.4",
@@ -3861,11 +3861,11 @@
         },
         {
           "version": "10.2.0",
-          "downloads": 3013
+          "downloads": 3014
         },
         {
           "version": "10.3.0",
-          "downloads": 533
+          "downloads": 534
         },
         {
           "version": "10.3.1",
@@ -3877,39 +3877,39 @@
         },
         {
           "version": "10.3.2",
-          "downloads": 321
+          "downloads": 322
         },
         {
           "version": "10.3.2.1",
-          "downloads": 336
+          "downloads": 337
         },
         {
           "version": "10.3.3",
-          "downloads": 1810
+          "downloads": 1811
         },
         {
           "version": "10.4.0",
-          "downloads": 375
+          "downloads": 376
         },
         {
           "version": "10.4.1",
-          "downloads": 361
+          "downloads": 362
         },
         {
           "version": "10.4.2",
-          "downloads": 2219
+          "downloads": 2220
         },
         {
           "version": "11.0.0",
-          "downloads": 1105
+          "downloads": 1106
         },
         {
           "version": "11.0.1",
-          "downloads": 797
+          "downloads": 798
         },
         {
           "version": "11.0.2",
-          "downloads": 2613
+          "downloads": 2614
         },
         {
           "version": "11.2.0-beta01",
@@ -3917,27 +3917,27 @@
         },
         {
           "version": "11.2.0",
-          "downloads": 1995
+          "downloads": 1996
         },
         {
           "version": "11.3.0",
-          "downloads": 1157
+          "downloads": 1158
         },
         {
           "version": "11.3.1",
-          "downloads": 390
+          "downloads": 391
         },
         {
           "version": "11.3.3",
-          "downloads": 361
+          "downloads": 362
         },
         {
           "version": "12.3.0",
-          "downloads": 446
+          "downloads": 447
         },
         {
           "version": "12.3.1",
-          "downloads": 1276
+          "downloads": 1277
         },
         {
           "version": "12.3.2-rc1",
@@ -3949,15 +3949,15 @@
         },
         {
           "version": "12.3.2.1",
-          "downloads": 293
+          "downloads": 294
         },
         {
           "version": "12.3.3",
-          "downloads": 499
+          "downloads": 500
         },
         {
           "version": "12.4.0",
-          "downloads": 311
+          "downloads": 312
         },
         {
           "version": "12.4.1",
@@ -3965,31 +3965,31 @@
         },
         {
           "version": "12.4.2",
-          "downloads": 3158
+          "downloads": 3159
         },
         {
           "version": "12.4.3",
-          "downloads": 365
+          "downloads": 366
         },
         {
           "version": "12.4.4",
-          "downloads": 2062
+          "downloads": 2063
         },
         {
           "version": "12.5.1",
-          "downloads": 1668
+          "downloads": 1670
         },
         {
           "version": "12.5.2",
-          "downloads": 4582
+          "downloads": 4583
         },
         {
           "version": "13.0.0",
-          "downloads": 4902
+          "downloads": 4904
         },
         {
           "version": "15.0.0",
-          "downloads": 493
+          "downloads": 494
         },
         {
           "version": "15.0.1",
@@ -4024,7 +4024,7 @@
     {
       "package": "Jumoo.TranslationManager.Google",
       "title": "Google Connector",
-      "totalDownloads": 293193,
+      "totalDownloads": 293497,
       "versions": [
         {
           "version": "17.0.0-rc1",
@@ -4036,7 +4036,7 @@
         },
         {
           "version": "17.0.0",
-          "downloads": 19688
+          "downloads": 19716
         },
         {
           "version": "17.1.0-beta",
@@ -4044,43 +4044,43 @@
         },
         {
           "version": "17.1.0",
-          "downloads": 1895
+          "downloads": 1899
         },
         {
           "version": "17.1.1",
-          "downloads": 6373
+          "downloads": 6427
         },
         {
           "version": "17.1.2",
-          "downloads": 619
+          "downloads": 641
         },
         {
           "version": "17.1.3",
-          "downloads": 109
+          "downloads": 111
         },
         {
           "version": "18.0.0",
-          "downloads": 1763
+          "downloads": 1765
         },
         {
           "version": "18.0.1",
-          "downloads": 1330
+          "downloads": 1331
         },
         {
           "version": "18.0.2",
-          "downloads": 635
+          "downloads": 639
         },
         {
           "version": "19.0.0",
-          "downloads": 579
+          "downloads": 628
         },
         {
           "version": "8.0.0",
-          "downloads": 40418
+          "downloads": 40422
         },
         {
           "version": "8.1.0",
-          "downloads": 494
+          "downloads": 495
         },
         {
           "version": "9.0.0",
@@ -4092,87 +4092,87 @@
         },
         {
           "version": "9.0.2",
-          "downloads": 1917
+          "downloads": 1919
         },
         {
           "version": "9.0.3",
-          "downloads": 1511
+          "downloads": 1512
         },
         {
           "version": "9.0.4",
-          "downloads": 2185
+          "downloads": 2186
         },
         {
           "version": "9.0.5",
-          "downloads": 1331
+          "downloads": 1332
         },
         {
           "version": "9.0.6",
-          "downloads": 2179
+          "downloads": 2180
         },
         {
           "version": "9.0.6.1",
-          "downloads": 1444
+          "downloads": 1445
         },
         {
           "version": "9.1.0",
-          "downloads": 1872
+          "downloads": 1873
         },
         {
           "version": "9.1.1",
-          "downloads": 1245
+          "downloads": 1246
         },
         {
           "version": "9.1.2",
-          "downloads": 2580
+          "downloads": 2581
         },
         {
           "version": "9.1.3",
-          "downloads": 2765
+          "downloads": 2766
         },
         {
           "version": "9.1.4",
-          "downloads": 1397
+          "downloads": 1398
         },
         {
           "version": "9.1.5",
-          "downloads": 4603
+          "downloads": 4604
         },
         {
           "version": "9.1.6",
-          "downloads": 2529
+          "downloads": 2530
         },
         {
           "version": "9.1.7",
-          "downloads": 1215
+          "downloads": 1216
         },
         {
           "version": "10.0.0",
-          "downloads": 1204
+          "downloads": 1205
         },
         {
           "version": "10.0.1",
-          "downloads": 1408
+          "downloads": 1409
         },
         {
           "version": "10.1.0",
-          "downloads": 2378
+          "downloads": 2380
         },
         {
           "version": "10.1.1",
-          "downloads": 920
+          "downloads": 921
         },
         {
           "version": "10.1.2",
-          "downloads": 2010
+          "downloads": 2011
         },
         {
           "version": "10.1.3",
-          "downloads": 954
+          "downloads": 955
         },
         {
           "version": "10.1.4",
-          "downloads": 9118
+          "downloads": 9119
         },
         {
           "version": "10.2.0-beta01",
@@ -4180,43 +4180,43 @@
         },
         {
           "version": "10.2.0",
-          "downloads": 3071
+          "downloads": 3072
         },
         {
           "version": "10.3.0",
-          "downloads": 626
+          "downloads": 627
         },
         {
           "version": "10.3.1",
-          "downloads": 1796
+          "downloads": 1798
         },
         {
           "version": "10.3.3",
-          "downloads": 1501
+          "downloads": 1502
         },
         {
           "version": "10.4.0",
-          "downloads": 478
+          "downloads": 480
         },
         {
           "version": "10.4.1",
-          "downloads": 409
+          "downloads": 410
         },
         {
           "version": "10.4.2",
-          "downloads": 2127
+          "downloads": 2128
         },
         {
           "version": "10.5.2",
-          "downloads": 483
+          "downloads": 484
         },
         {
           "version": "10.5.3",
-          "downloads": 1002
+          "downloads": 1003
         },
         {
           "version": "10.5.4",
-          "downloads": 699
+          "downloads": 700
         },
         {
           "version": "10.5.5",
@@ -4224,39 +4224,39 @@
         },
         {
           "version": "10.5.6",
-          "downloads": 454
+          "downloads": 455
         },
         {
           "version": "10.5.7",
-          "downloads": 5459
+          "downloads": 5461
         },
         {
           "version": "10.6.0",
-          "downloads": 616
+          "downloads": 617
         },
         {
           "version": "10.6.1",
-          "downloads": 644
+          "downloads": 645
         },
         {
           "version": "10.6.2",
-          "downloads": 464
+          "downloads": 465
         },
         {
           "version": "10.6.3",
-          "downloads": 1337
+          "downloads": 1338
         },
         {
           "version": "10.6.4",
-          "downloads": 2661
+          "downloads": 2664
         },
         {
           "version": "11.0.0",
-          "downloads": 1200
+          "downloads": 1201
         },
         {
           "version": "11.0.1",
-          "downloads": 893
+          "downloads": 894
         },
         {
           "version": "11.0.2",
@@ -4268,71 +4268,71 @@
         },
         {
           "version": "11.2.0",
-          "downloads": 2116
+          "downloads": 2117
         },
         {
           "version": "11.3.0",
-          "downloads": 1239
+          "downloads": 1240
         },
         {
           "version": "11.3.1",
-          "downloads": 561
+          "downloads": 562
         },
         {
           "version": "11.3.3",
-          "downloads": 470
+          "downloads": 471
         },
         {
           "version": "12.3.0",
-          "downloads": 556
+          "downloads": 557
         },
         {
           "version": "12.3.1",
-          "downloads": 1399
+          "downloads": 1400
         },
         {
           "version": "12.3.3",
-          "downloads": 572
+          "downloads": 573
         },
         {
           "version": "12.4.0",
-          "downloads": 418
+          "downloads": 419
         },
         {
           "version": "12.4.1",
-          "downloads": 422
+          "downloads": 423
         },
         {
           "version": "12.4.2",
-          "downloads": 3231
+          "downloads": 3232
         },
         {
           "version": "12.5.2",
-          "downloads": 460
+          "downloads": 461
         },
         {
           "version": "12.5.3",
-          "downloads": 460
+          "downloads": 461
         },
         {
           "version": "12.5.4",
-          "downloads": 1031
+          "downloads": 1032
         },
         {
           "version": "12.5.5",
-          "downloads": 538
+          "downloads": 539
         },
         {
           "version": "12.5.6",
-          "downloads": 480
+          "downloads": 481
         },
         {
           "version": "12.5.7",
-          "downloads": 487
+          "downloads": 488
         },
         {
           "version": "12.6.0",
-          "downloads": 441
+          "downloads": 442
         },
         {
           "version": "12.6.1",
@@ -4340,15 +4340,15 @@
         },
         {
           "version": "12.6.2",
-          "downloads": 462
+          "downloads": 463
         },
         {
           "version": "12.6.3",
-          "downloads": 646
+          "downloads": 648
         },
         {
           "version": "13.0.0",
-          "downloads": 535
+          "downloads": 536
         },
         {
           "version": "13.0.1",
@@ -4356,71 +4356,71 @@
         },
         {
           "version": "13.0.2",
-          "downloads": 484
+          "downloads": 485
         },
         {
           "version": "13.0.3",
-          "downloads": 12877
+          "downloads": 12882
         },
         {
           "version": "13.0.4",
-          "downloads": 1621
+          "downloads": 1622
         },
         {
           "version": "13.0.5",
-          "downloads": 2537
+          "downloads": 2538
         },
         {
           "version": "13.0.6",
-          "downloads": 476
+          "downloads": 477
         },
         {
           "version": "13.0.7",
-          "downloads": 2819
+          "downloads": 2821
         },
         {
           "version": "13.1.0",
-          "downloads": 511
+          "downloads": 512
         },
         {
           "version": "13.1.1",
-          "downloads": 3192
+          "downloads": 3193
         },
         {
           "version": "13.1.2",
-          "downloads": 486
-        },
-        {
-          "version": "13.1.3",
-          "downloads": 10768
-        },
-        {
-          "version": "13.1.4",
-          "downloads": 4479
-        },
-        {
-          "version": "13.2.4",
-          "downloads": 1264
-        },
-        {
-          "version": "13.2.5",
           "downloads": 487
         },
         {
+          "version": "13.1.3",
+          "downloads": 10770
+        },
+        {
+          "version": "13.1.4",
+          "downloads": 4480
+        },
+        {
+          "version": "13.2.4",
+          "downloads": 1265
+        },
+        {
+          "version": "13.2.5",
+          "downloads": 488
+        },
+        {
           "version": "13.2.5.1",
-          "downloads": 1612
+          "downloads": 1614
         },
         {
           "version": "13.2.6",
-          "downloads": 6423
+          "downloads": 6424
         },
         {
           "version": "13.2.7",
-          "downloads": 4092
+          "downloads": 4093
         },
         {
           "version": "13.2.8",
-          "downloads": 1523
+          "downloads": 1524
         },
         {
           "version": "13.2.9",
@@ -4428,43 +4428,43 @@
         },
         {
           "version": "13.2.10",
-          "downloads": 1009
+          "downloads": 1010
         },
         {
           "version": "13.2.11",
-          "downloads": 2030
+          "downloads": 2031
         },
         {
           "version": "13.2.12",
-          "downloads": 7137
+          "downloads": 7138
         },
         {
           "version": "13.2.13",
-          "downloads": 2784
+          "downloads": 2785
         },
         {
           "version": "13.2.14",
-          "downloads": 7343
+          "downloads": 7345
         },
         {
           "version": "13.2.16",
-          "downloads": 2421
+          "downloads": 2423
         },
         {
           "version": "13.2.17",
-          "downloads": 623
+          "downloads": 624
         },
         {
           "version": "13.2.18",
-          "downloads": 887
+          "downloads": 888
         },
         {
           "version": "13.2.19",
-          "downloads": 8460
+          "downloads": 8468
         },
         {
           "version": "13.2.20",
-          "downloads": 1637
+          "downloads": 1638
         },
         {
           "version": "13.2.21",
@@ -4472,79 +4472,79 @@
         },
         {
           "version": "13.2.23",
-          "downloads": 3082
+          "downloads": 3084
         },
         {
           "version": "14.0.0",
-          "downloads": 489
+          "downloads": 491
         },
         {
           "version": "14.0.1",
-          "downloads": 503
+          "downloads": 504
         },
         {
           "version": "14.0.4",
-          "downloads": 575
+          "downloads": 576
         },
         {
           "version": "15.0.0",
-          "downloads": 836
+          "downloads": 837
         },
         {
           "version": "15.0.2",
-          "downloads": 513
+          "downloads": 515
         },
         {
           "version": "15.0.3",
-          "downloads": 476
+          "downloads": 477
         },
         {
           "version": "15.0.4",
-          "downloads": 970
+          "downloads": 971
         },
         {
           "version": "15.0.5",
-          "downloads": 505
+          "downloads": 506
         },
         {
           "version": "15.0.6",
-          "downloads": 621
+          "downloads": 622
         },
         {
           "version": "15.0.7",
-          "downloads": 1007
+          "downloads": 1008
         },
         {
           "version": "16.0.0",
-          "downloads": 1205
+          "downloads": 1206
         },
         {
           "version": "16.0.1",
-          "downloads": 636
+          "downloads": 637
         },
         {
           "version": "16.0.2",
-          "downloads": 893
+          "downloads": 894
         },
         {
           "version": "16.0.3",
-          "downloads": 394
+          "downloads": 395
         },
         {
           "version": "16.1.0",
-          "downloads": 2588
+          "downloads": 2589
         },
         {
           "version": "16.1.1",
-          "downloads": 683
+          "downloads": 684
         },
         {
           "version": "16.1.2",
-          "downloads": 481
+          "downloads": 482
         },
         {
           "version": "16.1.3",
-          "downloads": 2743
+          "downloads": 2744
         },
         {
           "version": "2.0.0-Beta2",
@@ -4559,7 +4559,7 @@
     {
       "package": "Jumoo.TranslationManager.Xliff",
       "title": "Xliff Connector",
-      "totalDownloads": 393096,
+      "totalDownloads": 393408,
       "versions": [
         {
           "version": "17.0.0-rc1",
@@ -4571,39 +4571,39 @@
         },
         {
           "version": "17.0.0",
-          "downloads": 18732
+          "downloads": 18760
         },
         {
           "version": "17.0.1",
-          "downloads": 3000
+          "downloads": 3004
         },
         {
           "version": "17.0.2",
-          "downloads": 4481
+          "downloads": 4498
         },
         {
           "version": "17.0.3",
-          "downloads": 2606
+          "downloads": 2665
         },
         {
           "version": "18.0.0",
-          "downloads": 511
+          "downloads": 512
         },
         {
           "version": "18.0.1",
-          "downloads": 1383
+          "downloads": 1385
         },
         {
           "version": "18.0.2",
-          "downloads": 1307
+          "downloads": 1309
         },
         {
           "version": "18.0.3",
-          "downloads": 662
+          "downloads": 664
         },
         {
           "version": "19.0.0",
-          "downloads": 572
+          "downloads": 620
         },
         {
           "version": "8.0.0-rc1",
@@ -4623,63 +4623,63 @@
         },
         {
           "version": "8.0.3",
-          "downloads": 1612
+          "downloads": 1613
         },
         {
           "version": "8.2.0",
-          "downloads": 1570
+          "downloads": 1571
         },
         {
           "version": "8.2.2",
-          "downloads": 2007
+          "downloads": 2008
         },
         {
           "version": "8.2.4",
-          "downloads": 13628
+          "downloads": 13629
         },
         {
           "version": "8.3.0",
-          "downloads": 5669
+          "downloads": 5670
         },
         {
           "version": "8.5.0",
-          "downloads": 3984
+          "downloads": 3985
         },
         {
           "version": "8.5.1",
-          "downloads": 3740
+          "downloads": 3741
         },
         {
           "version": "8.6.0",
-          "downloads": 5065
+          "downloads": 5066
         },
         {
           "version": "8.7.0",
-          "downloads": 692
+          "downloads": 693
         },
         {
           "version": "8.7.1",
-          "downloads": 2477
+          "downloads": 2478
         },
         {
           "version": "8.7.2",
-          "downloads": 694
+          "downloads": 695
         },
         {
           "version": "8.7.3",
-          "downloads": 38924
+          "downloads": 38929
         },
         {
           "version": "8.7.3.1",
-          "downloads": 995
+          "downloads": 996
         },
         {
           "version": "8.7.10",
-          "downloads": 7472
+          "downloads": 7473
         },
         {
           "version": "8.7.12",
-          "downloads": 952
+          "downloads": 953
         },
         {
           "version": "9.0.0-beta002",
@@ -4691,43 +4691,43 @@
         },
         {
           "version": "9.0.0",
-          "downloads": 2194
+          "downloads": 2195
         },
         {
           "version": "9.0.1",
-          "downloads": 3427
+          "downloads": 3428
         },
         {
           "version": "9.0.2",
-          "downloads": 1907
+          "downloads": 1908
         },
         {
           "version": "9.0.3",
-          "downloads": 1445
+          "downloads": 1446
         },
         {
           "version": "9.0.4",
-          "downloads": 2167
+          "downloads": 2168
         },
         {
           "version": "9.0.5",
-          "downloads": 1255
+          "downloads": 1256
         },
         {
           "version": "9.0.6",
-          "downloads": 2637
+          "downloads": 2638
         },
         {
           "version": "9.1.0",
-          "downloads": 1867
+          "downloads": 1868
         },
         {
           "version": "9.1.1",
-          "downloads": 1237
+          "downloads": 1238
         },
         {
           "version": "9.1.2",
-          "downloads": 2510
+          "downloads": 2511
         },
         {
           "version": "9.1.3",
@@ -4735,47 +4735,47 @@
         },
         {
           "version": "9.1.4",
-          "downloads": 1342
+          "downloads": 1343
         },
         {
           "version": "9.1.5",
-          "downloads": 4536
+          "downloads": 4537
         },
         {
           "version": "9.1.6",
-          "downloads": 2522
+          "downloads": 2523
         },
         {
           "version": "9.1.7",
-          "downloads": 1158
+          "downloads": 1159
         },
         {
           "version": "10.0.0",
-          "downloads": 1460
+          "downloads": 1461
         },
         {
           "version": "10.0.1",
-          "downloads": 1418
+          "downloads": 1419
         },
         {
           "version": "10.1.0",
-          "downloads": 2454
+          "downloads": 2455
         },
         {
           "version": "10.1.1",
-          "downloads": 964
+          "downloads": 965
         },
         {
           "version": "10.1.2",
-          "downloads": 1988
+          "downloads": 1989
         },
         {
           "version": "10.1.3",
-          "downloads": 979
+          "downloads": 980
         },
         {
           "version": "10.1.4",
-          "downloads": 8955
+          "downloads": 8956
         },
         {
           "version": "10.2.0-beta01",
@@ -4783,87 +4783,87 @@
         },
         {
           "version": "10.2.0",
-          "downloads": 3136
+          "downloads": 3137
         },
         {
           "version": "10.3.0",
-          "downloads": 632
+          "downloads": 633
         },
         {
           "version": "10.3.1",
-          "downloads": 1814
+          "downloads": 1815
         },
         {
           "version": "10.3.3",
-          "downloads": 1558
+          "downloads": 1559
         },
         {
           "version": "10.4.0",
-          "downloads": 487
+          "downloads": 488
         },
         {
           "version": "10.4.1",
-          "downloads": 452
+          "downloads": 453
         },
         {
           "version": "10.4.2",
-          "downloads": 2082
+          "downloads": 2083
         },
         {
           "version": "10.5.2",
-          "downloads": 481
+          "downloads": 482
         },
         {
           "version": "10.5.3",
-          "downloads": 995
+          "downloads": 996
         },
         {
           "version": "10.5.4",
-          "downloads": 699
+          "downloads": 700
         },
         {
           "version": "10.5.5",
-          "downloads": 885
+          "downloads": 886
         },
         {
           "version": "10.5.6",
-          "downloads": 515
+          "downloads": 516
         },
         {
           "version": "10.5.7",
-          "downloads": 5474
+          "downloads": 5476
         },
         {
           "version": "10.6.0",
-          "downloads": 630
+          "downloads": 632
         },
         {
           "version": "10.6.1",
-          "downloads": 682
+          "downloads": 683
         },
         {
           "version": "10.6.2",
-          "downloads": 509
+          "downloads": 511
         },
         {
           "version": "10.6.3",
-          "downloads": 1374
+          "downloads": 1375
         },
         {
           "version": "10.6.4",
-          "downloads": 2707
+          "downloads": 2710
         },
         {
           "version": "11.0.0",
-          "downloads": 1221
+          "downloads": 1222
         },
         {
           "version": "11.0.1",
-          "downloads": 905
+          "downloads": 906
         },
         {
           "version": "11.0.2",
-          "downloads": 2710
+          "downloads": 2711
         },
         {
           "version": "11.2.0-beta01",
@@ -4871,15 +4871,15 @@
         },
         {
           "version": "11.2.0",
-          "downloads": 2115
+          "downloads": 2116
         },
         {
           "version": "11.3.0",
-          "downloads": 1229
+          "downloads": 1230
         },
         {
           "version": "11.3.1",
-          "downloads": 515
+          "downloads": 516
         },
         {
           "version": "11.3.3",
@@ -4887,91 +4887,91 @@
         },
         {
           "version": "12.3.0",
-          "downloads": 590
+          "downloads": 591
         },
         {
           "version": "12.3.1",
-          "downloads": 1410
+          "downloads": 1411
         },
         {
           "version": "12.3.3",
-          "downloads": 570
+          "downloads": 571
         },
         {
           "version": "12.4.0",
-          "downloads": 448
+          "downloads": 450
         },
         {
           "version": "12.4.1",
-          "downloads": 440
+          "downloads": 441
         },
         {
           "version": "12.4.2",
-          "downloads": 3251
+          "downloads": 3253
         },
         {
           "version": "12.5.2",
-          "downloads": 477
+          "downloads": 478
         },
         {
           "version": "12.5.3",
-          "downloads": 487
+          "downloads": 488
         },
         {
           "version": "12.5.4",
-          "downloads": 991
+          "downloads": 992
         },
         {
           "version": "12.5.5",
-          "downloads": 533
+          "downloads": 534
         },
         {
           "version": "12.5.6",
-          "downloads": 462
+          "downloads": 463
         },
         {
           "version": "12.5.7",
-          "downloads": 515
+          "downloads": 516
         },
         {
           "version": "12.6.0",
-          "downloads": 475
+          "downloads": 476
         },
         {
           "version": "12.6.1",
-          "downloads": 475
+          "downloads": 476
         },
         {
           "version": "12.6.2",
-          "downloads": 487
+          "downloads": 488
         },
         {
           "version": "12.6.3",
-          "downloads": 665
+          "downloads": 666
         },
         {
           "version": "13.0.0",
-          "downloads": 574
+          "downloads": 575
         },
         {
           "version": "13.0.1",
-          "downloads": 800
+          "downloads": 801
         },
         {
           "version": "13.0.2",
-          "downloads": 471
+          "downloads": 472
         },
         {
           "version": "13.0.3",
-          "downloads": 12878
+          "downloads": 12882
         },
         {
           "version": "13.0.4",
-          "downloads": 1672
+          "downloads": 1673
         },
         {
           "version": "13.0.5",
-          "downloads": 2388
+          "downloads": 2389
         },
         {
           "version": "13.0.6",
@@ -4979,95 +4979,95 @@
         },
         {
           "version": "13.0.7",
-          "downloads": 2870
+          "downloads": 2871
         },
         {
           "version": "13.1.0",
-          "downloads": 534
+          "downloads": 535
         },
         {
           "version": "13.1.1",
-          "downloads": 3205
+          "downloads": 3206
         },
         {
           "version": "13.1.2",
-          "downloads": 491
+          "downloads": 492
         },
         {
           "version": "13.1.3",
-          "downloads": 10698
+          "downloads": 10700
         },
         {
           "version": "13.1.4",
-          "downloads": 4449
+          "downloads": 4450
         },
         {
           "version": "13.2.4",
-          "downloads": 1265
+          "downloads": 1266
         },
         {
           "version": "13.2.5",
-          "downloads": 502
+          "downloads": 503
         },
         {
           "version": "13.2.5.1",
-          "downloads": 1647
+          "downloads": 1648
         },
         {
           "version": "13.2.6",
-          "downloads": 6312
+          "downloads": 6313
         },
         {
           "version": "13.2.7",
-          "downloads": 4115
+          "downloads": 4116
         },
         {
           "version": "13.2.8",
-          "downloads": 1550
+          "downloads": 1551
         },
         {
           "version": "13.2.9",
-          "downloads": 5014
+          "downloads": 5015
         },
         {
           "version": "13.2.10",
-          "downloads": 1025
+          "downloads": 1026
         },
         {
           "version": "13.2.11",
-          "downloads": 2051
+          "downloads": 2052
         },
         {
           "version": "13.2.12",
-          "downloads": 7097
+          "downloads": 7098
         },
         {
           "version": "13.2.13",
-          "downloads": 2877
+          "downloads": 2878
         },
         {
           "version": "13.2.14",
-          "downloads": 7334
+          "downloads": 7335
         },
         {
           "version": "13.2.16",
-          "downloads": 2530
+          "downloads": 2532
         },
         {
           "version": "13.2.17",
-          "downloads": 620
+          "downloads": 622
         },
         {
           "version": "13.2.18",
-          "downloads": 891
+          "downloads": 892
         },
         {
           "version": "13.2.19",
-          "downloads": 8481
+          "downloads": 8488
         },
         {
           "version": "13.2.20",
-          "downloads": 1628
+          "downloads": 1629
         },
         {
           "version": "13.2.21",
@@ -5075,23 +5075,23 @@
         },
         {
           "version": "13.2.23",
-          "downloads": 3061
+          "downloads": 3063
         },
         {
           "version": "14.0.0",
-          "downloads": 484
+          "downloads": 485
         },
         {
           "version": "14.0.1",
-          "downloads": 502
+          "downloads": 503
         },
         {
           "version": "14.0.4",
-          "downloads": 586
+          "downloads": 587
         },
         {
           "version": "15.0.0",
-          "downloads": 884
+          "downloads": 885
         },
         {
           "version": "15.0.2",
@@ -5099,55 +5099,55 @@
         },
         {
           "version": "15.0.3",
-          "downloads": 497
-        },
-        {
-          "version": "15.0.4",
-          "downloads": 1011
-        },
-        {
-          "version": "15.0.5",
           "downloads": 498
         },
         {
+          "version": "15.0.4",
+          "downloads": 1012
+        },
+        {
+          "version": "15.0.5",
+          "downloads": 499
+        },
+        {
           "version": "15.0.6",
-          "downloads": 637
+          "downloads": 638
         },
         {
           "version": "15.0.7",
-          "downloads": 981
+          "downloads": 982
         },
         {
           "version": "16.0.0",
-          "downloads": 1228
+          "downloads": 1229
         },
         {
           "version": "16.0.1",
-          "downloads": 648
+          "downloads": 649
         },
         {
           "version": "16.0.2",
-          "downloads": 877
+          "downloads": 878
         },
         {
           "version": "16.0.3",
-          "downloads": 380
+          "downloads": 381
         },
         {
           "version": "16.1.0",
-          "downloads": 2584
+          "downloads": 2585
         },
         {
           "version": "16.1.1",
-          "downloads": 663
+          "downloads": 664
         },
         {
           "version": "16.1.2",
-          "downloads": 467
+          "downloads": 468
         },
         {
           "version": "16.1.3",
-          "downloads": 2764
+          "downloads": 2765
         },
         {
           "version": "2.0.0-Beta2",
@@ -5179,7 +5179,7 @@
         },
         {
           "version": "2.3.3",
-          "downloads": 1657
+          "downloads": 1658
         },
         {
           "version": "2.3.4",
@@ -5195,7 +5195,7 @@
         },
         {
           "version": "2.3.7",
-          "downloads": 7971
+          "downloads": 7972
         },
         {
           "version": "2.5.0",
@@ -5210,7 +5210,7 @@
     {
       "package": "Jumoo.TranslationManager.Microsoft",
       "title": "Microsoft Connector",
-      "totalDownloads": 266847,
+      "totalDownloads": 267131,
       "versions": [
         {
           "version": "17.0.0-rc1",
@@ -5222,11 +5222,11 @@
         },
         {
           "version": "17.0.0",
-          "downloads": 15670
+          "downloads": 15684
         },
         {
           "version": "17.0.1",
-          "downloads": 3583
+          "downloads": 3596
         },
         {
           "version": "17.0.2",
@@ -5242,11 +5242,11 @@
         },
         {
           "version": "17.2.0",
-          "downloads": 1876
+          "downloads": 1879
         },
         {
           "version": "17.2.1",
-          "downloads": 6764
+          "downloads": 6838
         },
         {
           "version": "18.0.0",
@@ -5258,15 +5258,15 @@
         },
         {
           "version": "18.2.0",
-          "downloads": 868
+          "downloads": 869
         },
         {
           "version": "18.2.1",
-          "downloads": 2239
+          "downloads": 2242
         },
         {
           "version": "19.0.0",
-          "downloads": 579
+          "downloads": 626
         },
         {
           "version": "8.0.0-rc1",
@@ -5286,91 +5286,91 @@
         },
         {
           "version": "8.0.5",
-          "downloads": 2135
+          "downloads": 2136
         },
         {
           "version": "8.1.0",
-          "downloads": 3139
+          "downloads": 3140
         },
         {
           "version": "9.0.0",
-          "downloads": 1493
+          "downloads": 1494
         },
         {
           "version": "9.0.1",
-          "downloads": 3013
+          "downloads": 3014
         },
         {
           "version": "9.0.2",
-          "downloads": 1253
+          "downloads": 1254
         },
         {
           "version": "9.0.3",
-          "downloads": 1213
+          "downloads": 1214
         },
         {
           "version": "9.0.4",
-          "downloads": 2080
+          "downloads": 2081
         },
         {
           "version": "9.0.5",
-          "downloads": 1284
+          "downloads": 1285
         },
         {
           "version": "9.0.6",
-          "downloads": 2616
+          "downloads": 2617
         },
         {
           "version": "9.1.0",
-          "downloads": 1788
+          "downloads": 1789
         },
         {
           "version": "9.1.1",
-          "downloads": 1196
+          "downloads": 1197
         },
         {
           "version": "9.1.2",
-          "downloads": 2441
+          "downloads": 2442
         },
         {
           "version": "9.1.3",
-          "downloads": 3179
+          "downloads": 3180
         },
         {
           "version": "9.1.4",
-          "downloads": 1341
+          "downloads": 1342
         },
         {
           "version": "9.1.5",
-          "downloads": 4553
+          "downloads": 4554
         },
         {
           "version": "9.1.6",
-          "downloads": 2499
+          "downloads": 2500
         },
         {
           "version": "9.1.7",
-          "downloads": 1087
+          "downloads": 1088
         },
         {
           "version": "10.0.0",
-          "downloads": 1424
+          "downloads": 1425
         },
         {
           "version": "10.0.1",
-          "downloads": 1436
+          "downloads": 1437
         },
         {
           "version": "10.1.0",
-          "downloads": 2280
+          "downloads": 2281
         },
         {
           "version": "10.1.1",
-          "downloads": 929
+          "downloads": 930
         },
         {
           "version": "10.1.2",
-          "downloads": 1994
+          "downloads": 1995
         },
         {
           "version": "10.1.3",
@@ -5378,7 +5378,7 @@
         },
         {
           "version": "10.1.4",
-          "downloads": 8924
+          "downloads": 8925
         },
         {
           "version": "10.2.0-beta01",
@@ -5386,87 +5386,87 @@
         },
         {
           "version": "10.2.0",
-          "downloads": 3083
+          "downloads": 3084
         },
         {
           "version": "10.3.0",
-          "downloads": 563
+          "downloads": 564
         },
         {
           "version": "10.3.1",
-          "downloads": 1827
+          "downloads": 1828
         },
         {
           "version": "10.3.3",
-          "downloads": 1494
+          "downloads": 1495
         },
         {
           "version": "10.4.0",
-          "downloads": 421
+          "downloads": 422
         },
         {
           "version": "10.4.1",
-          "downloads": 400
+          "downloads": 401
         },
         {
           "version": "10.4.2",
-          "downloads": 2079
+          "downloads": 2080
         },
         {
           "version": "10.5.2",
-          "downloads": 444
+          "downloads": 445
         },
         {
           "version": "10.5.3",
-          "downloads": 961
+          "downloads": 962
         },
         {
           "version": "10.5.4",
-          "downloads": 671
+          "downloads": 672
         },
         {
           "version": "10.5.5",
-          "downloads": 874
+          "downloads": 875
         },
         {
           "version": "10.5.6",
-          "downloads": 452
+          "downloads": 453
         },
         {
           "version": "10.5.7",
-          "downloads": 5408
+          "downloads": 5410
         },
         {
           "version": "10.6.0",
-          "downloads": 566
+          "downloads": 567
         },
         {
           "version": "10.6.1",
-          "downloads": 620
+          "downloads": 621
         },
         {
           "version": "10.6.2",
-          "downloads": 435
+          "downloads": 436
         },
         {
           "version": "10.6.3",
-          "downloads": 1303
+          "downloads": 1304
         },
         {
           "version": "10.6.4",
-          "downloads": 2650
+          "downloads": 2653
         },
         {
           "version": "11.0.0",
-          "downloads": 1193
+          "downloads": 1194
         },
         {
           "version": "11.0.1",
-          "downloads": 868
+          "downloads": 869
         },
         {
           "version": "11.0.2",
-          "downloads": 2773
+          "downloads": 2774
         },
         {
           "version": "11.2.0-beta01",
@@ -5474,39 +5474,39 @@
         },
         {
           "version": "11.2.0",
-          "downloads": 2110
+          "downloads": 2111
         },
         {
           "version": "11.3.0",
-          "downloads": 1220
+          "downloads": 1221
         },
         {
           "version": "11.3.1",
-          "downloads": 475
+          "downloads": 476
         },
         {
           "version": "11.3.3",
-          "downloads": 427
+          "downloads": 428
         },
         {
           "version": "12.3.0",
-          "downloads": 549
+          "downloads": 550
         },
         {
           "version": "12.3.1",
-          "downloads": 1373
+          "downloads": 1374
         },
         {
           "version": "12.3.3",
-          "downloads": 575
+          "downloads": 576
         },
         {
           "version": "12.4.0",
-          "downloads": 417
+          "downloads": 418
         },
         {
           "version": "12.4.1",
-          "downloads": 414
+          "downloads": 415
         },
         {
           "version": "12.4.2",
@@ -5514,31 +5514,31 @@
         },
         {
           "version": "12.5.2",
-          "downloads": 450
+          "downloads": 451
         },
         {
           "version": "12.5.3",
-          "downloads": 433
+          "downloads": 434
         },
         {
           "version": "12.5.4",
-          "downloads": 966
+          "downloads": 967
         },
         {
           "version": "12.5.5",
-          "downloads": 489
+          "downloads": 490
         },
         {
           "version": "12.5.6",
-          "downloads": 433
+          "downloads": 435
         },
         {
           "version": "12.5.7",
-          "downloads": 475
+          "downloads": 476
         },
         {
           "version": "12.6.0",
-          "downloads": 397
+          "downloads": 398
         },
         {
           "version": "12.6.1",
@@ -5546,31 +5546,31 @@
         },
         {
           "version": "12.6.2",
-          "downloads": 443
+          "downloads": 444
         },
         {
           "version": "12.6.3",
-          "downloads": 608
+          "downloads": 609
         },
         {
           "version": "13.0.0",
-          "downloads": 520
+          "downloads": 521
         },
         {
           "version": "13.0.1",
-          "downloads": 808
+          "downloads": 809
         },
         {
           "version": "13.0.2",
-          "downloads": 462
+          "downloads": 463
         },
         {
           "version": "13.0.3",
-          "downloads": 12834
+          "downloads": 12839
         },
         {
           "version": "13.0.4",
-          "downloads": 1575
+          "downloads": 1576
         },
         {
           "version": "13.0.5",
@@ -5578,55 +5578,55 @@
         },
         {
           "version": "13.0.6",
-          "downloads": 434
+          "downloads": 435
         },
         {
           "version": "13.0.7",
-          "downloads": 2770
+          "downloads": 2771
         },
         {
           "version": "13.1.0",
-          "downloads": 486
+          "downloads": 487
         },
         {
           "version": "13.1.1",
-          "downloads": 3140
+          "downloads": 3141
         },
         {
           "version": "13.1.2",
-          "downloads": 441
+          "downloads": 442
         },
         {
           "version": "13.1.3",
-          "downloads": 10667
+          "downloads": 10669
         },
         {
           "version": "13.1.4",
-          "downloads": 4390
+          "downloads": 4391
         },
         {
           "version": "13.2.4",
-          "downloads": 1225
+          "downloads": 1226
         },
         {
           "version": "13.2.5",
-          "downloads": 477
+          "downloads": 478
         },
         {
           "version": "13.2.5.1",
-          "downloads": 1603
+          "downloads": 1604
         },
         {
           "version": "13.2.6",
-          "downloads": 6344
+          "downloads": 6345
         },
         {
           "version": "13.2.7",
-          "downloads": 4087
+          "downloads": 4088
         },
         {
           "version": "13.2.8",
-          "downloads": 1494
+          "downloads": 1495
         },
         {
           "version": "13.2.9",
@@ -5634,43 +5634,43 @@
         },
         {
           "version": "13.2.10",
-          "downloads": 995
+          "downloads": 996
         },
         {
           "version": "13.2.11",
-          "downloads": 1979
+          "downloads": 1980
         },
         {
           "version": "13.2.12",
-          "downloads": 7078
+          "downloads": 7079
         },
         {
           "version": "13.2.13",
-          "downloads": 2749
+          "downloads": 2750
         },
         {
           "version": "13.2.14",
-          "downloads": 7311
+          "downloads": 7312
         },
         {
           "version": "13.2.16",
-          "downloads": 2416
+          "downloads": 2418
         },
         {
           "version": "13.2.17",
-          "downloads": 621
+          "downloads": 622
         },
         {
           "version": "13.2.18",
-          "downloads": 895
+          "downloads": 896
         },
         {
           "version": "13.2.19",
-          "downloads": 8431
+          "downloads": 8439
         },
         {
           "version": "13.2.20",
-          "downloads": 1611
+          "downloads": 1612
         },
         {
           "version": "13.2.21",
@@ -5678,79 +5678,79 @@
         },
         {
           "version": "13.2.23",
-          "downloads": 3069
+          "downloads": 3071
         },
         {
           "version": "14.0.0",
-          "downloads": 460
+          "downloads": 461
         },
         {
           "version": "14.0.1",
-          "downloads": 495
+          "downloads": 496
         },
         {
           "version": "14.0.4",
-          "downloads": 538
+          "downloads": 539
         },
         {
           "version": "15.0.0",
-          "downloads": 827
+          "downloads": 828
         },
         {
           "version": "15.0.2",
-          "downloads": 485
+          "downloads": 486
         },
         {
           "version": "15.0.3",
-          "downloads": 412
+          "downloads": 413
         },
         {
           "version": "15.0.4",
-          "downloads": 959
+          "downloads": 961
         },
         {
           "version": "15.0.5",
-          "downloads": 490
+          "downloads": 491
         },
         {
           "version": "15.0.6",
-          "downloads": 579
+          "downloads": 580
         },
         {
           "version": "15.0.7",
-          "downloads": 953
+          "downloads": 954
         },
         {
           "version": "16.0.0",
-          "downloads": 1156
+          "downloads": 1157
         },
         {
           "version": "16.0.1",
-          "downloads": 609
+          "downloads": 610
         },
         {
           "version": "16.0.2",
-          "downloads": 864
+          "downloads": 865
         },
         {
           "version": "16.0.3",
-          "downloads": 342
+          "downloads": 343
         },
         {
           "version": "16.1.0",
-          "downloads": 2553
+          "downloads": 2554
         },
         {
           "version": "16.1.1",
-          "downloads": 671
+          "downloads": 672
         },
         {
           "version": "16.1.2",
-          "downloads": 464
+          "downloads": 465
         },
         {
           "version": "16.1.3",
-          "downloads": 2772
+          "downloads": 2773
         },
         {
           "version": "2.0.0-Beta2",
@@ -5789,7 +5789,7 @@
     {
       "package": "Jumoo.TranslationManager.Passthrough",
       "title": "Passthrough Connector",
-      "totalDownloads": 263622,
+      "totalDownloads": 263910,
       "versions": [
         {
           "version": "17.0.0-rc1",
@@ -5801,23 +5801,23 @@
         },
         {
           "version": "17.0.0",
-          "downloads": 21397
+          "downloads": 21427
         },
         {
           "version": "17.0.1",
-          "downloads": 6766
+          "downloads": 6839
         },
         {
           "version": "18.0.0",
-          "downloads": 1724
+          "downloads": 1725
         },
         {
           "version": "18.0.1",
-          "downloads": 1824
+          "downloads": 1827
         },
         {
           "version": "19.0.0",
-          "downloads": 573
+          "downloads": 620
         },
         {
           "version": "8.0.0",
@@ -5825,11 +5825,11 @@
         },
         {
           "version": "8.7.10",
-          "downloads": 4253
+          "downloads": 4254
         },
         {
           "version": "8.7.12",
-          "downloads": 888
+          "downloads": 889
         },
         {
           "version": "9.0.0",
@@ -5837,87 +5837,87 @@
         },
         {
           "version": "9.0.1",
-          "downloads": 3019
+          "downloads": 3020
         },
         {
           "version": "9.0.2",
-          "downloads": 1396
+          "downloads": 1397
         },
         {
           "version": "9.0.3",
-          "downloads": 1292
+          "downloads": 1293
         },
         {
           "version": "9.0.4",
-          "downloads": 2141
+          "downloads": 2142
         },
         {
           "version": "9.0.5",
-          "downloads": 1359
+          "downloads": 1360
         },
         {
           "version": "9.0.6",
-          "downloads": 2618
+          "downloads": 2619
         },
         {
           "version": "9.1.0",
-          "downloads": 1841
+          "downloads": 1842
         },
         {
           "version": "9.1.1",
-          "downloads": 1269
+          "downloads": 1270
         },
         {
           "version": "9.1.2",
-          "downloads": 2513
+          "downloads": 2514
         },
         {
           "version": "9.1.3",
-          "downloads": 2744
+          "downloads": 2745
         },
         {
           "version": "9.1.4",
-          "downloads": 1381
+          "downloads": 1382
         },
         {
           "version": "9.1.5",
-          "downloads": 4546
+          "downloads": 4547
         },
         {
           "version": "9.1.6",
-          "downloads": 2566
+          "downloads": 2567
         },
         {
           "version": "9.1.7",
-          "downloads": 1168
+          "downloads": 1169
         },
         {
           "version": "10.0.0",
-          "downloads": 1473
+          "downloads": 1474
         },
         {
           "version": "10.0.1",
-          "downloads": 1424
+          "downloads": 1425
         },
         {
           "version": "10.1.0",
-          "downloads": 2375
+          "downloads": 2377
         },
         {
           "version": "10.1.1",
-          "downloads": 966
+          "downloads": 967
         },
         {
           "version": "10.1.2",
-          "downloads": 2002
+          "downloads": 2003
         },
         {
           "version": "10.1.3",
-          "downloads": 964
+          "downloads": 965
         },
         {
           "version": "10.1.4",
-          "downloads": 8913
+          "downloads": 8914
         },
         {
           "version": "10.2.0-beta01",
@@ -5925,43 +5925,43 @@
         },
         {
           "version": "10.2.0",
-          "downloads": 3159
+          "downloads": 3160
         },
         {
           "version": "10.3.0",
-          "downloads": 680
+          "downloads": 681
         },
         {
           "version": "10.3.1",
-          "downloads": 1778
+          "downloads": 1780
         },
         {
           "version": "10.3.3",
-          "downloads": 1600
+          "downloads": 1601
         },
         {
           "version": "10.4.0",
-          "downloads": 481
+          "downloads": 482
         },
         {
           "version": "10.4.1",
-          "downloads": 423
+          "downloads": 424
         },
         {
           "version": "10.4.2",
-          "downloads": 2075
+          "downloads": 2076
         },
         {
           "version": "10.5.2",
-          "downloads": 469
+          "downloads": 470
         },
         {
           "version": "10.5.3",
-          "downloads": 1010
+          "downloads": 1011
         },
         {
           "version": "10.5.4",
-          "downloads": 692
+          "downloads": 693
         },
         {
           "version": "10.5.5",
@@ -5969,39 +5969,39 @@
         },
         {
           "version": "10.5.6",
-          "downloads": 476
+          "downloads": 477
         },
         {
           "version": "10.5.7",
-          "downloads": 5449
+          "downloads": 5451
         },
         {
           "version": "10.6.0",
-          "downloads": 646
+          "downloads": 647
         },
         {
           "version": "10.6.1",
-          "downloads": 652
+          "downloads": 653
         },
         {
           "version": "10.6.2",
-          "downloads": 463
+          "downloads": 464
         },
         {
           "version": "10.6.3",
-          "downloads": 1321
+          "downloads": 1322
         },
         {
           "version": "10.6.4",
-          "downloads": 2658
+          "downloads": 2661
         },
         {
           "version": "11.0.0",
-          "downloads": 1199
+          "downloads": 1200
         },
         {
           "version": "11.0.1",
-          "downloads": 898
+          "downloads": 899
         },
         {
           "version": "11.0.2",
@@ -6013,87 +6013,87 @@
         },
         {
           "version": "11.2.0",
-          "downloads": 2129
+          "downloads": 2130
         },
         {
           "version": "11.3.0",
-          "downloads": 1240
+          "downloads": 1241
         },
         {
           "version": "11.3.1",
-          "downloads": 493
-        },
-        {
-          "version": "11.3.3",
-          "downloads": 505
-        },
-        {
-          "version": "12.3.0",
-          "downloads": 584
-        },
-        {
-          "version": "12.3.1",
-          "downloads": 1448
-        },
-        {
-          "version": "12.3.3",
-          "downloads": 617
-        },
-        {
-          "version": "12.4.0",
-          "downloads": 468
-        },
-        {
-          "version": "12.4.1",
-          "downloads": 432
-        },
-        {
-          "version": "12.4.2",
-          "downloads": 3235
-        },
-        {
-          "version": "12.5.2",
-          "downloads": 466
-        },
-        {
-          "version": "12.5.3",
           "downloads": 494
         },
         {
-          "version": "12.5.4",
-          "downloads": 1060
+          "version": "11.3.3",
+          "downloads": 506
         },
         {
-          "version": "12.5.5",
-          "downloads": 546
+          "version": "12.3.0",
+          "downloads": 585
         },
         {
-          "version": "12.5.6",
+          "version": "12.3.1",
+          "downloads": 1449
+        },
+        {
+          "version": "12.3.3",
+          "downloads": 618
+        },
+        {
+          "version": "12.4.0",
+          "downloads": 469
+        },
+        {
+          "version": "12.4.1",
+          "downloads": 433
+        },
+        {
+          "version": "12.4.2",
+          "downloads": 3236
+        },
+        {
+          "version": "12.5.2",
           "downloads": 467
         },
         {
+          "version": "12.5.3",
+          "downloads": 495
+        },
+        {
+          "version": "12.5.4",
+          "downloads": 1061
+        },
+        {
+          "version": "12.5.5",
+          "downloads": 547
+        },
+        {
+          "version": "12.5.6",
+          "downloads": 468
+        },
+        {
           "version": "12.5.7",
-          "downloads": 486
+          "downloads": 487
         },
         {
           "version": "12.6.0",
-          "downloads": 448
+          "downloads": 449
         },
         {
           "version": "12.6.1",
-          "downloads": 462
+          "downloads": 463
         },
         {
           "version": "12.6.2",
-          "downloads": 444
+          "downloads": 445
         },
         {
           "version": "12.6.3",
-          "downloads": 675
+          "downloads": 677
         },
         {
           "version": "13.0.0",
-          "downloads": 515
+          "downloads": 517
         },
         {
           "version": "13.0.1",
@@ -6101,31 +6101,31 @@
         },
         {
           "version": "13.0.2",
-          "downloads": 462
+          "downloads": 463
         },
         {
           "version": "13.0.3",
-          "downloads": 12904
+          "downloads": 12909
         },
         {
           "version": "13.0.4",
-          "downloads": 1612
+          "downloads": 1613
         },
         {
           "version": "13.0.5",
-          "downloads": 2427
+          "downloads": 2428
         },
         {
           "version": "13.0.6",
-          "downloads": 454
+          "downloads": 455
         },
         {
           "version": "13.0.7",
-          "downloads": 2817
+          "downloads": 2819
         },
         {
           "version": "13.1.0",
-          "downloads": 524
+          "downloads": 525
         },
         {
           "version": "13.1.1",
@@ -6133,83 +6133,83 @@
         },
         {
           "version": "13.1.2",
-          "downloads": 480
+          "downloads": 481
         },
         {
           "version": "13.1.3",
-          "downloads": 10742
+          "downloads": 10744
         },
         {
           "version": "13.1.4",
-          "downloads": 4447
+          "downloads": 4448
         },
         {
           "version": "13.2.4",
-          "downloads": 1253
+          "downloads": 1254
         },
         {
           "version": "13.2.5",
-          "downloads": 490
+          "downloads": 491
         },
         {
           "version": "13.2.5.1",
-          "downloads": 1639
+          "downloads": 1641
         },
         {
           "version": "13.2.6",
-          "downloads": 6430
+          "downloads": 6431
         },
         {
           "version": "13.2.7",
-          "downloads": 4113
+          "downloads": 4114
         },
         {
           "version": "13.2.8",
-          "downloads": 1518
+          "downloads": 1519
         },
         {
           "version": "13.2.9",
-          "downloads": 5022
+          "downloads": 5023
         },
         {
           "version": "13.2.10",
-          "downloads": 993
+          "downloads": 994
         },
         {
           "version": "13.2.11",
-          "downloads": 1998
+          "downloads": 1999
         },
         {
           "version": "13.2.12",
-          "downloads": 7102
+          "downloads": 7103
         },
         {
           "version": "13.2.13",
-          "downloads": 2788
+          "downloads": 2789
         },
         {
           "version": "13.2.14",
-          "downloads": 7340
+          "downloads": 7342
         },
         {
           "version": "13.2.16",
-          "downloads": 2390
+          "downloads": 2392
         },
         {
           "version": "13.2.17",
-          "downloads": 603
+          "downloads": 604
         },
         {
           "version": "13.2.18",
-          "downloads": 863
+          "downloads": 864
         },
         {
           "version": "13.2.19",
-          "downloads": 8424
+          "downloads": 8432
         },
         {
           "version": "13.2.20",
-          "downloads": 1602
+          "downloads": 1603
         },
         {
           "version": "13.2.21",
@@ -6217,31 +6217,31 @@
         },
         {
           "version": "13.2.23",
-          "downloads": 3082
+          "downloads": 3084
         },
         {
           "version": "14.0.0",
-          "downloads": 495
+          "downloads": 497
         },
         {
           "version": "14.0.1",
-          "downloads": 524
+          "downloads": 525
         },
         {
           "version": "14.0.4",
-          "downloads": 574
+          "downloads": 575
         },
         {
           "version": "15.0.0",
-          "downloads": 826
+          "downloads": 828
         },
         {
           "version": "15.0.2",
-          "downloads": 495
+          "downloads": 496
         },
         {
           "version": "15.0.3",
-          "downloads": 442
+          "downloads": 443
         },
         {
           "version": "15.0.4",
@@ -6249,94 +6249,94 @@
         },
         {
           "version": "15.0.5",
-          "downloads": 503
+          "downloads": 504
         },
         {
           "version": "15.0.6",
-          "downloads": 613
+          "downloads": 614
         },
         {
           "version": "15.0.7",
-          "downloads": 976
+          "downloads": 977
         },
         {
           "version": "16.0.0",
-          "downloads": 1181
+          "downloads": 1182
         },
         {
           "version": "16.0.1",
-          "downloads": 624
+          "downloads": 625
         },
         {
           "version": "16.0.2",
-          "downloads": 888
+          "downloads": 889
         },
         {
           "version": "16.0.3",
-          "downloads": 363
+          "downloads": 364
         },
         {
           "version": "16.1.0",
-          "downloads": 2573
+          "downloads": 2574
         },
         {
           "version": "16.1.1",
-          "downloads": 644
+          "downloads": 645
         },
         {
           "version": "16.1.2",
-          "downloads": 462
+          "downloads": 463
         },
         {
           "version": "16.1.3",
-          "downloads": 2653
+          "downloads": 2654
         }
       ]
     },
     {
       "package": "Jumoo.TranslationManager.CrowdIn",
       "title": "CrowdIn Connector",
-      "totalDownloads": 14632,
+      "totalDownloads": 14668,
       "versions": [
         {
           "version": "9.0.0",
-          "downloads": 735
+          "downloads": 736
         },
         {
           "version": "9.0.1",
-          "downloads": 730
+          "downloads": 731
         },
         {
           "version": "9.0.3",
-          "downloads": 680
+          "downloads": 681
         },
         {
           "version": "9.0.4",
-          "downloads": 588
+          "downloads": 590
         },
         {
           "version": "9.0.5",
-          "downloads": 598
+          "downloads": 600
         },
         {
           "version": "9.0.6",
-          "downloads": 539
+          "downloads": 540
         },
         {
           "version": "9.0.7",
-          "downloads": 894
+          "downloads": 896
         },
         {
           "version": "9.0.9",
-          "downloads": 1706
+          "downloads": 1708
         },
         {
           "version": "9.0.10",
-          "downloads": 4117
+          "downloads": 4118
         },
         {
           "version": "16.0.0",
-          "downloads": 329
+          "downloads": 330
         },
         {
           "version": "16.0.1",
@@ -6352,7 +6352,7 @@
         },
         {
           "version": "17.0.0",
-          "downloads": 195
+          "downloads": 196
         },
         {
           "version": "17.1.0",
@@ -6360,54 +6360,54 @@
         },
         {
           "version": "17.1.1",
-          "downloads": 148
+          "downloads": 149
         },
         {
           "version": "17.2.0",
-          "downloads": 138
+          "downloads": 139
         },
         {
           "version": "17.2.1",
-          "downloads": 184
+          "downloads": 185
         },
         {
           "version": "17.2.2",
-          "downloads": 115
+          "downloads": 117
         },
         {
           "version": "17.2.3",
-          "downloads": 177
+          "downloads": 180
         },
         {
           "version": "18.0.0",
-          "downloads": 176
+          "downloads": 178
         },
         {
           "version": "18.1.0",
-          "downloads": 137
+          "downloads": 141
         },
         {
           "version": "18.1.1",
-          "downloads": 114
+          "downloads": 116
         },
         {
           "version": "18.1.2",
-          "downloads": 159
+          "downloads": 160
         },
         {
           "version": "19.0.0",
-          "downloads": 110
+          "downloads": 112
         }
       ]
     },
     {
       "package": "Jumoo.TranslationManager.LanguageWire",
       "title": "LanguageWire Connector",
-      "totalDownloads": 32286,
+      "totalDownloads": 32324,
       "versions": [
         {
           "version": "9.1.1",
-          "downloads": 660
+          "downloads": 661
         },
         {
           "version": "9.1.2",
@@ -6415,23 +6415,23 @@
         },
         {
           "version": "9.1.3",
-          "downloads": 573
+          "downloads": 574
         },
         {
           "version": "9.2.0",
-          "downloads": 559
+          "downloads": 560
         },
         {
           "version": "9.2.1",
-          "downloads": 3225
+          "downloads": 3227
         },
         {
           "version": "9.2.3",
-          "downloads": 2497
+          "downloads": 2498
         },
         {
           "version": "9.2.4",
-          "downloads": 304
+          "downloads": 305
         },
         {
           "version": "9.2.5",
@@ -6439,15 +6439,15 @@
         },
         {
           "version": "10.0.0",
-          "downloads": 346
+          "downloads": 348
         },
         {
           "version": "10.0.1",
-          "downloads": 378
+          "downloads": 379
         },
         {
           "version": "10.0.2",
-          "downloads": 4489
+          "downloads": 4495
         },
         {
           "version": "11.0.0",
@@ -6455,7 +6455,7 @@
         },
         {
           "version": "11.0.1",
-          "downloads": 3694
+          "downloads": 3696
         },
         {
           "version": "11.0.2",
@@ -6463,7 +6463,7 @@
         },
         {
           "version": "16.0.0",
-          "downloads": 897
+          "downloads": 899
         },
         {
           "version": "17.0.0-rc1",
@@ -6475,98 +6475,98 @@
         },
         {
           "version": "17.0.1",
-          "downloads": 171
+          "downloads": 173
         },
         {
           "version": "17.1.0",
-          "downloads": 149
-        },
-        {
-          "version": "17.1.1",
-          "downloads": 193
-        },
-        {
-          "version": "17.1.2",
-          "downloads": 195
-        },
-        {
-          "version": "17.1.3",
-          "downloads": 118
-        },
-        {
-          "version": "17.1.4",
-          "downloads": 124
-        },
-        {
-          "version": "17.1.5",
-          "downloads": 117
-        },
-        {
-          "version": "18.0.0",
-          "downloads": 125
-        },
-        {
-          "version": "18.0.1",
-          "downloads": 119
-        },
-        {
-          "version": "18.0.2",
-          "downloads": 134
-        },
-        {
-          "version": "18.0.3",
           "downloads": 150
         },
         {
+          "version": "17.1.1",
+          "downloads": 194
+        },
+        {
+          "version": "17.1.2",
+          "downloads": 196
+        },
+        {
+          "version": "17.1.3",
+          "downloads": 119
+        },
+        {
+          "version": "17.1.4",
+          "downloads": 126
+        },
+        {
+          "version": "17.1.5",
+          "downloads": 118
+        },
+        {
+          "version": "18.0.0",
+          "downloads": 127
+        },
+        {
+          "version": "18.0.1",
+          "downloads": 120
+        },
+        {
+          "version": "18.0.2",
+          "downloads": 136
+        },
+        {
+          "version": "18.0.3",
+          "downloads": 152
+        },
+        {
           "version": "18.0.4",
-          "downloads": 129
+          "downloads": 130
         },
         {
           "version": "19.0.0",
-          "downloads": 110
+          "downloads": 111
         }
       ]
     },
     {
       "package": "Jumoo.TranslationManager.GlobalLink",
       "title": "GlobalLink Connector",
-      "totalDownloads": 10140,
+      "totalDownloads": 10167,
       "versions": [
         {
           "version": "9.0.0",
-          "downloads": 556
+          "downloads": 557
         },
         {
           "version": "9.0.1",
-          "downloads": 567
+          "downloads": 568
         },
         {
           "version": "9.0.2",
-          "downloads": 532
+          "downloads": 533
         },
         {
           "version": "9.1.0",
-          "downloads": 272
+          "downloads": 274
         },
         {
           "version": "9.1.1",
-          "downloads": 406
+          "downloads": 407
         },
         {
           "version": "9.1.2",
-          "downloads": 331
+          "downloads": 333
         },
         {
           "version": "9.1.3",
-          "downloads": 311
+          "downloads": 313
         },
         {
           "version": "9.1.4",
-          "downloads": 290
+          "downloads": 291
         },
         {
           "version": "9.1.5",
-          "downloads": 395
+          "downloads": 397
         },
         {
           "version": "17.0.0-rc1",
@@ -6582,43 +6582,43 @@
         },
         {
           "version": "17.1.2",
-          "downloads": 113
+          "downloads": 114
         },
         {
           "version": "17.1.3",
-          "downloads": 128
+          "downloads": 129
         },
         {
           "version": "17.1.4",
-          "downloads": 110
+          "downloads": 111
         },
         {
           "version": "17.2.0",
-          "downloads": 95
+          "downloads": 97
         },
         {
           "version": "18.0.0",
-          "downloads": 117
+          "downloads": 119
         },
         {
           "version": "18.0.1",
-          "downloads": 124
+          "downloads": 125
         },
         {
           "version": "18.0.2",
-          "downloads": 124
+          "downloads": 126
         },
         {
           "version": "18.0.3",
-          "downloads": 123
+          "downloads": 124
         },
         {
           "version": "18.1.0",
-          "downloads": 86
+          "downloads": 88
         },
         {
           "version": "19.0.0",
-          "downloads": 114
+          "downloads": 115
         },
         {
           "version": "8.0.3",
@@ -6641,66 +6641,66 @@
     {
       "package": "Umbraco.Community.LinkedPages",
       "title": "Linked Pages",
-      "totalDownloads": 2636,
+      "totalDownloads": 2652,
       "versions": [
         {
           "version": "17.0.0",
-          "downloads": 1019
+          "downloads": 1020
         },
         {
           "version": "17.0.1",
-          "downloads": 236
+          "downloads": 240
         },
         {
           "version": "17.1.0",
-          "downloads": 124
+          "downloads": 125
         },
         {
           "version": "18.0.0",
-          "downloads": 167
+          "downloads": 168
         },
         {
           "version": "18.0.1",
-          "downloads": 146
+          "downloads": 147
         },
         {
           "version": "18.0.2",
-          "downloads": 154
+          "downloads": 155
         },
         {
           "version": "18.0.3",
-          "downloads": 156
+          "downloads": 157
         },
         {
           "version": "18.0.4",
-          "downloads": 178
+          "downloads": 179
         },
         {
           "version": "18.0.5",
-          "downloads": 109
+          "downloads": 110
         },
         {
           "version": "18.0.6",
-          "downloads": 111
+          "downloads": 113
         },
         {
           "version": "18.0.7",
-          "downloads": 134
+          "downloads": 135
         },
         {
           "version": "19.0.0",
-          "downloads": 102
+          "downloads": 103
         }
       ]
     },
     {
       "package": "Our.Umbraco.MaintenanceMode",
       "title": "Maintenance Mode",
-      "totalDownloads": 87096,
+      "totalDownloads": 87187,
       "versions": [
         {
           "version": "2.0.1",
-          "downloads": 630
+          "downloads": 632
         },
         {
           "version": "3.0.0",
@@ -6708,23 +6708,23 @@
         },
         {
           "version": "10.0.0",
-          "downloads": 4766
+          "downloads": 4778
         },
         {
           "version": "10.1.0",
-          "downloads": 565
+          "downloads": 566
         },
         {
           "version": "10.1.1",
-          "downloads": 20003
+          "downloads": 20008
         },
         {
           "version": "10.2.0",
-          "downloads": 9151
+          "downloads": 9152
         },
         {
           "version": "10.2.1",
-          "downloads": 11188
+          "downloads": 11191
         },
         {
           "version": "14.0.0-beta001",
@@ -6736,7 +6736,7 @@
         },
         {
           "version": "14.0.0",
-          "downloads": 569
+          "downloads": 570
         },
         {
           "version": "15.0.0",
@@ -6744,15 +6744,15 @@
         },
         {
           "version": "15.0.1",
-          "downloads": 582
+          "downloads": 584
         },
         {
           "version": "16.0.0",
-          "downloads": 650
+          "downloads": 651
         },
         {
           "version": "16.0.1",
-          "downloads": 5847
+          "downloads": 5849
         },
         {
           "version": "17.0.0-rc4",
@@ -6760,19 +6760,19 @@
         },
         {
           "version": "17.0.0",
-          "downloads": 251
+          "downloads": 252
         },
         {
           "version": "17.1.0",
-          "downloads": 9551
+          "downloads": 9557
         },
         {
           "version": "17.1.4",
-          "downloads": 2647
+          "downloads": 2649
         },
         {
           "version": "17.2.0",
-          "downloads": 2089
+          "downloads": 2091
         },
         {
           "version": "17.2.1",
@@ -6780,15 +6780,15 @@
         },
         {
           "version": "17.3.0",
-          "downloads": 169
+          "downloads": 170
         },
         {
           "version": "17.3.1",
-          "downloads": 1059
+          "downloads": 1061
         },
         {
           "version": "17.3.2",
-          "downloads": 831
+          "downloads": 851
         },
         {
           "version": "17.3.3",
@@ -6796,7 +6796,7 @@
         },
         {
           "version": "18.0.0",
-          "downloads": 272
+          "downloads": 274
         },
         {
           "version": "18.1.0",
@@ -6804,31 +6804,31 @@
         },
         {
           "version": "18.1.1",
-          "downloads": 204
+          "downloads": 206
         },
         {
           "version": "18.2.0",
-          "downloads": 226
+          "downloads": 231
         },
         {
           "version": "18.2.1",
-          "downloads": 198
+          "downloads": 200
         },
         {
           "version": "18.2.2",
-          "downloads": 151
+          "downloads": 153
         },
         {
           "version": "18.2.3",
-          "downloads": 186
+          "downloads": 188
         },
         {
           "version": "18.2.4",
-          "downloads": 587
+          "downloads": 593
         },
         {
           "version": "18.2.5",
-          "downloads": 75
+          "downloads": 76
         },
         {
           "version": "19.0.0-beta01",
@@ -6844,18 +6844,18 @@
         },
         {
           "version": "19.0.0",
-          "downloads": 122
+          "downloads": 123
         },
         {
           "version": "19.0.1",
-          "downloads": 73
+          "downloads": 74
         }
       ]
     },
     {
       "package": "uSync.Automate",
       "title": "uSync Automate",
-      "totalDownloads": 1947,
+      "totalDownloads": 1962,
       "versions": [
         {
           "version": "17.0.0-beta1",
@@ -6863,22 +6863,22 @@
         },
         {
           "version": "17.0.0",
-          "downloads": 1040
+          "downloads": 1041
         },
         {
           "version": "17.0.1",
-          "downloads": 637
+          "downloads": 650
         },
         {
           "version": "19.0.0",
-          "downloads": 123
+          "downloads": 124
         }
       ]
     },
     {
       "package": "Jumoo.TranslationManager.Automate",
       "title": "Translation Manager Automate",
-      "totalDownloads": 509,
+      "totalDownloads": 512,
       "versions": [
         {
           "version": "17.0.0-rc1",
@@ -6886,22 +6886,22 @@
         },
         {
           "version": "17.0.0",
-          "downloads": 144
+          "downloads": 145
         },
         {
           "version": "17.0.1",
-          "downloads": 134
+          "downloads": 135
         },
         {
           "version": "19.0.0",
-          "downloads": 107
+          "downloads": 108
         }
       ]
     },
     {
       "package": "Umbraco.Community.PowerToys",
       "title": "PowerToys",
-      "totalDownloads": 1330,
+      "totalDownloads": 1335,
       "versions": [
         {
           "version": "17.0.0-rc1",
@@ -6937,18 +6937,18 @@
         },
         {
           "version": "17.5.0",
-          "downloads": 193
+          "downloads": 198
         }
       ]
     },
     {
       "package": "Jumoo.Processing",
       "title": "Jumoo.Processing",
-      "totalDownloads": 248832,
+      "totalDownloads": 249605,
       "versions": [
         {
           "version": "1.0.6",
-          "downloads": 982
+          "downloads": 983
         },
         {
           "version": "1.0.7",
@@ -6960,31 +6960,31 @@
         },
         {
           "version": "2.1.0",
-          "downloads": 1811
+          "downloads": 1813
         },
         {
           "version": "2.2.0",
-          "downloads": 2853
+          "downloads": 2854
         },
         {
           "version": "2.2.1",
-          "downloads": 18744
+          "downloads": 18745
         },
         {
           "version": "16.0.0",
-          "downloads": 10744
+          "downloads": 10746
         },
         {
           "version": "16.0.3",
-          "downloads": 1376
+          "downloads": 1377
         },
         {
           "version": "16.0.4",
-          "downloads": 3351
+          "downloads": 3352
         },
         {
           "version": "16.0.5",
-          "downloads": 7906
+          "downloads": 7907
         },
         {
           "version": "17.0.0-beta",
@@ -7000,31 +7000,31 @@
         },
         {
           "version": "17.0.0-rc4",
-          "downloads": 1118
+          "downloads": 1120
         },
         {
           "version": "17.0.0",
-          "downloads": 37850
+          "downloads": 37883
         },
         {
           "version": "17.3.0",
-          "downloads": 10245
+          "downloads": 10256
         },
         {
           "version": "17.3.1",
-          "downloads": 9125
+          "downloads": 9136
         },
         {
           "version": "17.3.2",
-          "downloads": 30454
+          "downloads": 30486
         },
         {
           "version": "17.3.3",
-          "downloads": 4607
+          "downloads": 4621
         },
         {
           "version": "17.3.4",
-          "downloads": 24855
+          "downloads": 24902
         },
         {
           "version": "17.4.0-rc1",
@@ -7032,15 +7032,15 @@
         },
         {
           "version": "17.4.0",
-          "downloads": 18451
+          "downloads": 18512
         },
         {
           "version": "17.4.1",
-          "downloads": 159
+          "downloads": 160
         },
         {
           "version": "17.4.2",
-          "downloads": 10732
+          "downloads": 10757
         },
         {
           "version": "17.5.0-rc1",
@@ -7052,39 +7052,39 @@
         },
         {
           "version": "17.5.0",
-          "downloads": 9973
+          "downloads": 10002
         },
         {
           "version": "17.5.1",
-          "downloads": 118
+          "downloads": 120
         },
         {
           "version": "17.5.2",
-          "downloads": 128
+          "downloads": 130
         },
         {
           "version": "17.5.3",
-          "downloads": 1214
+          "downloads": 1215
         },
         {
           "version": "17.5.4",
-          "downloads": 1948
+          "downloads": 1985
         },
         {
           "version": "17.6.0",
-          "downloads": 12143
+          "downloads": 12306
         },
         {
           "version": "17.6.1",
-          "downloads": 106
+          "downloads": 107
         },
         {
           "version": "17.6.2",
-          "downloads": 4501
+          "downloads": 4700
         },
         {
           "version": "18.0.0",
-          "downloads": 1439
+          "downloads": 1440
         },
         {
           "version": "18.0.1",
@@ -7096,7 +7096,7 @@
         },
         {
           "version": "18.1.0",
-          "downloads": 917
+          "downloads": 919
         },
         {
           "version": "18.1.1",
@@ -7104,39 +7104,39 @@
         },
         {
           "version": "18.2.0",
-          "downloads": 1519
+          "downloads": 1520
         },
         {
           "version": "18.3.0",
-          "downloads": 2535
+          "downloads": 2541
         },
         {
           "version": "18.3.1",
-          "downloads": 141
+          "downloads": 143
         },
         {
           "version": "18.3.2",
-          "downloads": 352
+          "downloads": 354
         },
         {
           "version": "18.3.3",
-          "downloads": 155
+          "downloads": 156
         },
         {
           "version": "18.3.4",
-          "downloads": 1005
+          "downloads": 1007
         },
         {
           "version": "18.4.0",
-          "downloads": 244
+          "downloads": 246
         },
         {
           "version": "18.4.1",
-          "downloads": 135
+          "downloads": 137
         },
         {
           "version": "18.4.2",
-          "downloads": 1333
+          "downloads": 1345
         },
         {
           "version": "19.0.0-rc2",
@@ -7148,14 +7148,14 @@
         },
         {
           "version": "19.0.0",
-          "downloads": 992
+          "downloads": 1051
         }
       ]
     },
     {
       "package": "Jumoo.Json",
       "title": "Jumoo.Json",
-      "totalDownloads": 286640,
+      "totalDownloads": 288457,
       "versions": [
         {
           "version": "1.0.0-rc2",
@@ -7163,7 +7163,7 @@
         },
         {
           "version": "16.0.0",
-          "downloads": 22530
+          "downloads": 22531
         },
         {
           "version": "17.0.0-beta",
@@ -7179,43 +7179,43 @@
         },
         {
           "version": "17.0.0-rc4",
-          "downloads": 1174
+          "downloads": 1176
         },
         {
           "version": "17.0.0",
-          "downloads": 55573
+          "downloads": 55623
         },
         {
           "version": "17.0.1",
-          "downloads": 33905
+          "downloads": 33944
         },
         {
           "version": "17.0.2",
-          "downloads": 74429
+          "downloads": 74780
         },
         {
           "version": "17.0.3",
-          "downloads": 4600
+          "downloads": 4807
         },
         {
           "version": "17.0.4",
-          "downloads": 73
+          "downloads": 74
         },
         {
           "version": "18.0.0",
-          "downloads": 1823
+          "downloads": 1824
         },
         {
           "version": "18.0.1",
-          "downloads": 1277
+          "downloads": 1278
         },
         {
           "version": "18.0.3",
-          "downloads": 76980
+          "downloads": 77720
         },
         {
           "version": "18.0.4",
-          "downloads": 8623
+          "downloads": 8874
         },
         {
           "version": "19.0.0-beta1",
@@ -7223,7 +7223,7 @@
         },
         {
           "version": "19.0.0-rc1",
-          "downloads": 1020
+          "downloads": 1021
         },
         {
           "version": "19.0.0-rc2",
@@ -7231,18 +7231,18 @@
         },
         {
           "version": "19.0.0",
-          "downloads": 2335
+          "downloads": 2504
         },
         {
           "version": "19.0.1",
-          "downloads": 78
+          "downloads": 81
         }
       ]
     },
     {
       "package": "uSync.Portal",
       "title": "uSync Portal",
-      "totalDownloads": 260,
+      "totalDownloads": 261,
       "versions": [
         {
           "version": "0.1.0-alpha",
@@ -7258,7 +7258,7 @@
         },
         {
           "version": "0.2.0-beta",
-          "downloads": 65
+          "downloads": 66
         }
       ]
     }
