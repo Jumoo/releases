@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:30:50.956Z",
+  "generatedAt": "2026-12-23T12:18:27.111Z",
   "packages": [
     {
       "package": "uSync",
@@ -22,8 +22,8 @@
       "lastReleaseTag": "release/v17.8.1",
       "lastReleaseDate": "2026-12-12T08:04:47Z",
       "lastReleaseUrl": "https://github.com/Jumoo/uSync.Complete.Issues/releases/tag/v17.8.1",
-      "commitsSince": 58,
-      "lastCommitDate": "2026-12-16T20:52:53Z"
+      "commitsSince": 61,
+      "lastCommitDate": "2026-12-23T11:57:02Z"
     },
     {
       "package": "uSync.Forms",
@@ -118,8 +118,8 @@
       "lastReleaseTag": "v17.13.0",
       "lastReleaseDate": "2026-12-14T10:13:33Z",
       "lastReleaseUrl": "https://github.com/Jumoo/Jumoo.TranslationManager.Issues/releases/tag/v17.13.0",
-      "commitsSince": 25,
-      "lastCommitDate": "2026-12-22T12:42:37Z"
+      "commitsSince": 34,
+      "lastCommitDate": "2026-12-23T11:10:03Z"
     },
     {
       "package": "Jumoo.TranslationManager.AI",
@@ -346,8 +346,8 @@
       "lastReleaseTag": "release/v17.6.2",
       "lastReleaseDate": "2026-11-23T12:18:37Z",
       "lastReleaseUrl": null,
-      "commitsSince": 52,
-      "lastCommitDate": "2026-12-16T16:45:40Z"
+      "commitsSince": 54,
+      "lastCommitDate": "2026-12-23T11:37:27Z"
     },
     {
       "package": "Jumoo.Json",
